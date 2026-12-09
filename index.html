@@ -37,6 +37,7 @@ input,textarea{font-family:inherit;font-size:inherit}
 .btn-out{background:transparent!important}
 /* Inputs */
 .inp{width:100%;border-radius:10px;padding:10px 12px;border:2px solid #DCE5E8;background:#fff;outline:none;margin-top:4px;margin-bottom:10px}
+.ec-sel{font:inherit;font-weight:700;font-size:.82rem;color:#1C2434;background:#FFF8E6;border:2px solid #FF9F1C;border-radius:8px;padding:3px 4px;margin:0 2px;max-width:100%}
 .inp:focus{border-color:#1773B0}.inp.ok{border-color:#2E7D5B}
 /* Alerts */
 .al{border-radius:10px;padding:10px 12px;font-size:.82rem;margin:8px 0}
@@ -95,11 +96,11 @@ const CFG = {
   P1_DEBUT: "2026-08-20", P1_FIN: "2026-12-31",   // Période 1 : d'août à décembre
   P2_DEBUT: "2027-02-01", P2_FIN: "2027-03-31",   // Période 2 : du 1er février à fin mars
   P3_DEBUT: "2027-04-01", P3_FIN: "2027-05-31",   // Période 3 : du 1er avril à fin mai
-  EXAM_DATE: "2027-06-15", // ← Date de l'épreuve écrite (format AAAA-MM-JJ) — à ajuster dès publication du calendrier officiel
+  EXAM_DATE: "2027-06-16", // ← Date de l'épreuve écrite (format AAAA-MM-JJ) — à ajuster dès publication du calendrier officiel
 };
 
 const C = {t1:"#1773B0",t2:"#B07900",t3:"#C03221",ok:"#2E7D5B",ko:"#C03221",gold:"#FDC500",mute:"#5C6B76",calcBg:"#14110F",calcTx:"#FF9F1C"};
-const EXAM = "Épreuve écrite MSDGN · juin 2027 · 4 h · coefficient 16";
+const EXAM = "Épreuve écrite MSDGN · 16 juin 2027 · 4 h · coefficient 16";
 
 const BLOOM = {
   C1:{label:"Connaître",v:"citer · identifier · définir",bg:"#E8EBEE",tx:"#44505A"},
@@ -1136,6 +1137,94 @@ plan:["1. La rémunération reste un facteur de motivation, notamment pour sécu
 {qBac:"Les nouvelles attentes des consommateurs obligent-elles les organisations à changer leur communication ?",
 plan:["1. Les consommateurs attendent davantage de transparence, d'authenticité et d'engagement (RSE, éthique)","2. Les organisations adaptent leur communication (réseaux sociaux, influence, storytelling responsable) pour y répondre","3. Nuance : cette adaptation ne doit pas se limiter à l'image, sous peine de greenwashing — elle doit s'appuyer sur des actions réelles"]},
 ]},
+{id:"fin",titre:"Financer l'organisation : équilibre et investissement",th:1,centre:"Ressources financières",
+noeuds:[{t:"Équilibre financier : FRNG · BFR · trésorerie",st:"1.2"},{t:"Investir : choisir un financement",st:"1.2"},{t:"Autofinancement · emprunt · apports",st:"1.2"},{t:"Rentabilité et risque",st:"1.3"}],
+premiere:["Résultat, bilan et trésorerie (SDGN 1re)","Indicateurs de performance financière (SDGN 1re)"],
+questions:[
+{qBac:"Une organisation rentable est-elle nécessairement en équilibre financier ?",
+plan:["1. La rentabilité mesure la capacité à dégager un résultat ; l'équilibre financier mesure la capacité à payer ses dettes à temps (FRNG, BFR, trésorerie)","2. Une organisation peut être rentable mais manquer de trésorerie (délais de paiement clients, stocks élevés, investissements importants)","3. Nuance : les deux dimensions se complètent, l'organisation doit piloter son résultat et sa trésorerie en même temps"]},
+{qBac:"L'emprunt est-il toujours la meilleure solution pour financer un investissement ?",
+plan:["1. L'emprunt apporte des fonds importants et préserve l'indépendance de l'organisation, mais il coûte des intérêts et alourdit l'endettement","2. D'autres sources existent : autofinancement, apports des associés, subventions, crédit-bail, chacune avec des avantages et des limites","3. Nuance : le choix dépend de la capacité de remboursement, du coût du financement et du degré d'indépendance recherché"]},
+{qBac:"Un fonds de roulement net global positif suffit-il à garantir la bonne santé financière ?",
+plan:["1. Un FRNG positif signifie que les ressources stables financent les emplois stables, avec une marge de sécurité","2. Mais il faut le comparer au BFR : si le BFR le dépasse, la trésorerie est négative","3. Nuance : l'analyse doit être complétée par la rentabilité et par l'évolution dans le temps des indicateurs"]},
+]},
+{id:"mkt",titre:"Comprendre le client : besoin, marché, démarche marketing",th:1,centre:"Démarche marketing",
+noeuds:[{t:"Besoin · demande · marché",st:"1.1"},{t:"Étude de marché",st:"1.1"},{t:"Segmentation · ciblage · positionnement",st:"1.1"},{t:"Mix marketing",st:"1.1"}],
+premiere:["Besoin, demande et marché (Management 1re)","Valeur perçue par le client (SDGN 1re)"],
+questions:[
+{qBac:"Une organisation doit-elle toujours adapter son offre aux attentes de ses clients ?",
+plan:["1. S'adapter aux attentes permet de répondre au besoin, de fidéliser et de se différencier de la concurrence","2. Mais adapter l'offre a un coût et peut compliquer la production ; certaines attentes sont contradictoires ou changeantes","3. Nuance : l'organisation arbitre selon son positionnement, ses ressources et la taille des segments concernés"]},
+{qBac:"L'étude de marché garantit-elle le succès d'un nouveau produit ?",
+plan:["1. L'étude de marché réduit l'incertitude : besoins, taille du marché, concurrence, prix acceptable","2. Mais elle repose sur des échantillons et sur des déclarations qui ne se traduisent pas toujours en achats","3. Nuance : c'est une aide à la décision, à compléter par un test du produit et un suivi après le lancement"]},
+{qBac:"Segmenter le marché est-il toujours avantageux pour une organisation ?",
+plan:["1. Segmenter permet de cibler des clients aux besoins proches, d'adapter le mix marketing et d'améliorer la valeur perçue","2. Mais cela suppose des études, plusieurs offres ou messages, donc des coûts supplémentaires, avec un risque de se couper d'autres clients","3. Nuance : l'intérêt dépend de la taille de la cible et de la capacité de l'organisation à la servir rentablement"]},
+]},
+{id:"prod",titre:"Produire : productivité, flexibilité, qualité",th:1,centre:"Production",
+noeuds:[{t:"Productivité",st:"1.3"},{t:"Flexibilité de la production",st:"1.3"},{t:"Qualité · normes · labels",st:"1.3"},{t:"Choix : produire ou externaliser",st:"1.3"}],
+premiere:["Processus de production (Management 1re)","Coûts et marges (SDGN 1re)"],
+questions:[
+{qBac:"Améliorer la productivité suffit-il à améliorer la performance de l'organisation ?",
+plan:["1. Produire plus avec les mêmes ressources réduit le coût unitaire et peut améliorer la marge","2. Mais la recherche de productivité peut dégrader la qualité, la motivation des salariés ou la flexibilité","3. Nuance : la productivité est un levier parmi d'autres, à équilibrer avec la qualité et les conditions de travail"]},
+{qBac:"La qualité est-elle un coût ou un avantage concurrentiel ?",
+plan:["1. La qualité coûte : contrôles, formation, matières premières, certifications","2. Elle réduit aussi les coûts de non-qualité (retours, réclamations) et renforce la valeur perçue, l'image et la fidélité","3. Nuance : bien pilotée, la qualité est un investissement rentable à moyen terme"]},
+{qBac:"Une production flexible est-elle adaptée à toutes les organisations ?",
+plan:["1. La flexibilité permet de s'adapter aux variations de la demande et à la personnalisation de l'offre","2. Elle suppose des investissements, des salariés polyvalents et une organisation plus complexe, souvent plus coûteuse en production de masse","3. Nuance : le choix dépend du type de demande, du produit et des ressources de l'organisation"]},
+]},
+{id:"couts",titre:"Maîtriser les coûts pour piloter la rentabilité",th:1,centre:"Coûts et rentabilité",
+noeuds:[{t:"Coûts fixes · coûts variables",st:"1.3"},{t:"Coût de revient · marge",st:"1.3"},{t:"Seuil de rentabilité",st:"1.3"},{t:"Choix de prix",st:"1.3"}],
+premiere:["Coûts, marges et seuil de rentabilité (SDGN 1re)","Résultat (SDGN 1re)"],
+questions:[
+{qBac:"Réduire les coûts est-il toujours la meilleure façon d'améliorer la rentabilité ?",
+plan:["1. Réduire les coûts augmente la marge à prix constant et abaisse le seuil de rentabilité","2. Mais couper dans certains coûts (qualité, formation, innovation) peut diminuer la valeur perçue et pénaliser l'avenir","3. Nuance : mieux vaut cibler les coûts inutiles et agir aussi sur le prix et le volume de ventes"]},
+{qBac:"Baisser son prix est-il un bon moyen d'augmenter ses profits ?",
+plan:["1. Un prix plus bas peut attirer de nouveaux clients et augmenter les volumes","2. Mais il réduit la marge unitaire, peut dégrader l'image du produit et déclencher une guerre des prix","3. Nuance : l'effet dépend de la sensibilité des clients au prix et de la structure de coûts de l'organisation"]},
+{qBac:"Le seuil de rentabilité est-il un indicateur suffisant pour décider de lancer un produit ?",
+plan:["1. Le seuil de rentabilité indique le niveau d'activité à partir duquel l'organisation couvre ses charges","2. Mais il ne dit rien de la probabilité de l'atteindre ni de la valeur perçue, de la concurrence ou du délai de retour","3. Nuance : il se combine avec une étude de marché et des prévisions de ventes réalistes"]},
+]},
+{id:"rh",titre:"Les ressources humaines : compétences et flexibilité",th:2,centre:"Ressources humaines",
+noeuds:[{t:"GEPP : gestion des emplois et des parcours",st:"1.2"},{t:"Compétences · formation",st:"1.2"},{t:"Flexibilité du travail",st:"1.2"},{t:"Qualité de vie au travail",st:"2.1"}],
+premiere:["Ressources humaines et compétences (Management 1re)","Performance sociale (Management 1re)"],
+questions:[
+{qBac:"La formation des salariés est-elle un coût ou un investissement ?",
+plan:["1. La formation représente un coût immédiat : budget, temps de travail non productif","2. Elle développe les compétences, améliore la productivité et la qualité, et renforce motivation et fidélisation","3. Nuance : bien ciblée, la formation est un investissement rentable à moyen terme"]},
+{qBac:"La flexibilité du travail est-elle toujours favorable aux salariés ?",
+plan:["1. La flexibilité (horaires, télétravail, polyvalence) peut améliorer l'équilibre de vie et l'autonomie","2. Elle peut aussi fragiliser les salariés : contrats précaires, intensification, frontière brouillée entre vie privée et travail","3. Nuance : l'effet dépend de la nature de la flexibilité et du degré de choix laissé au salarié"]},
+{qBac:"La GEPP concerne-t-elle uniquement les grandes entreprises ?",
+plan:["1. La GEPP anticipe les besoins en emplois et en compétences et accompagne les parcours : utile dans toutes les organisations","2. Les grandes entreprises ont des services RH dédiés, tandis que les petites s'appuient sur des démarches plus informelles, avec moins de moyens","3. Nuance : l'enjeu est le même (adapter les compétences aux évolutions), les outils changent selon la taille"]},
+]},
+{id:"orga",titre:"Organiser et coordonner le travail",th:2,centre:"Organisation du travail",
+noeuds:[{t:"Division du travail · spécialisation",st:"1.2"},{t:"Polyvalence · autonomie",st:"1.2"},{t:"Coordination : réunions, outils numériques",st:"2.1"},{t:"Style de management",st:"2.1"}],
+premiere:["Organisation du travail et structure (Management 1re)","Management et style de direction (Management 1re)"],
+questions:[
+{qBac:"La division du travail est-elle toujours efficace ?",
+plan:["1. Elle augmente l'efficacité : spécialisation, gain de temps, meilleure maîtrise des tâches","2. Mais elle peut démotiver (tâches répétitives), rendre l'organisation rigide et compliquer la coordination","3. Nuance : l'organisation combine spécialisation et polyvalence selon son activité"]},
+{qBac:"Les outils numériques de travail collaboratif suppriment-ils les difficultés de coordination ?",
+plan:["1. Ils facilitent la communication, le partage de documents et le suivi des tâches, y compris à distance","2. Mais ils ne remplacent pas le dialogue : surcharge d'informations, difficulté d'usage, tensions mal repérées","3. Nuance : l'outil est efficace s'il s'accompagne d'une organisation claire et d'une formation des utilisateurs"]},
+{qBac:"Un management participatif est-il adapté à toutes les situations ?",
+plan:["1. Il favorise l'implication, la motivation et la qualité des décisions, car les salariés sont consultés","2. Mais il ralentit la décision et suppose des salariés autonomes et compétents ; en urgence, un style plus directif peut s'imposer","3. Nuance : le style dépend de la situation, des équipes et de la culture de l'organisation"]},
+]},
+{id:"cli",titre:"La relation client à l'ère du numérique",th:1,centre:"Relation client",
+noeuds:[{t:"CRM : connaître et fidéliser",st:"1.4"},{t:"Omnicanal",st:"1.4"},{t:"Personnalisation et données",st:"1.4"},{t:"Protection des données personnelles",st:"1.4"}],
+premiere:["Relation client et fidélisation (Management 1re)","Système d'information (SDGN 1re)"],
+questions:[
+{qBac:"Collecter des données sur les clients améliore-t-il toujours la relation client ?",
+plan:["1. Les données permettent de personnaliser l'offre, d'anticiper les besoins et de fidéliser","2. Mais elles posent des risques : respect de la vie privée, RGPD, perte de confiance, sécurité","3. Nuance : la collecte doit être transparente et proportionnée pour rester un atout"]},
+{qBac:"L'omnicanal est-il un atout pour toutes les organisations ?",
+plan:["1. Il offre au client un parcours fluide entre magasin, site et application, et améliore la satisfaction","2. Mais il suppose un système d'information intégré, des investissements et des équipes formées, difficiles à financer pour une petite structure","3. Nuance : l'intérêt dépend des habitudes des clients et des moyens de l'organisation"]},
+{qBac:"Le numérique rend-il la fidélisation des clients plus facile ?",
+plan:["1. Il fournit des outils : CRM, programmes de fidélité, offres personnalisées, relation en ligne","2. Mais il facilite aussi la comparaison et le changement de fournisseur, et l'e-réputation devient un risque","3. Nuance : la fidélité repose toujours sur la qualité de l'offre et de la relation, que le numérique amplifie"]},
+]},
+{id:"rse",titre:"Organisations, RSE et société",th:3,centre:"RSE et société",
+noeuds:[{t:"Développement durable",st:"3.1"},{t:"RSE : démarche volontaire",st:"3.1"},{t:"Greenwashing",st:"3.1"},{t:"Normes et labels",st:"3.1"}],
+premiere:["Parties prenantes (Management 1re)","Performance globale (Management 1re)"],
+questions:[
+{qBac:"La RSE est-elle seulement un outil de communication pour les organisations ?",
+plan:["1. La RSE améliore l'image et peut servir d'argument commercial, parfois de façon opportuniste (greenwashing)","2. Mais une démarche sincère se traduit par des actions mesurables : réduction des émissions, conditions de travail, achats responsables","3. Nuance : ce sont les actions et les preuves (labels, indicateurs) qui distinguent la RSE du simple affichage"]},
+{qBac:"Une PME peut-elle mettre en place une démarche RSE aussi bien qu'une grande entreprise ?",
+plan:["1. Les PME ont moins de moyens financiers et humains, ce qui limite certaines actions","2. Mais leur proximité avec les salariés et les clients, et leur souplesse, facilitent des actions concrètes et rapides","3. Nuance : la démarche est proportionnée à la taille ; sa crédibilité tient à sa sincérité plutôt qu'à son ampleur"]},
+{qBac:"Les consommateurs peuvent-ils contraindre les organisations à devenir plus responsables ?",
+plan:["1. Leurs attentes (produits durables, transparence) orientent les choix des organisations, sous la menace d'un boycott ou d'une mauvaise réputation","2. Mais leur pouvoir est limité par le prix, le manque d'information et l'écart entre intentions et achats","3. Nuance : ils agissent avec d'autres acteurs (État, ONG, médias), qui renforcent la pression"]},
+]},
 ];
 
 /* ---------- STOCKAGE localStorage ---------- */
@@ -1177,8 +1266,14 @@ function mastery(prog){
   const qAvg=Math.round(qs.reduce((a,b)=>a+b,0)/ST_KEYS.length);
   const cs=CALCS.map(c=>prog.calc[c.id]?prog.calc[c.id].best:0);
   const cAvg=Math.round(cs.reduce((a,b)=>a+b,0)/CALCS.length);
-  return{mastery:Math.round(qAvg*0.6+cAvg*0.4),qAvg,cAvg,
-    qDone:qs.filter(x=>x>0).length,cDone:cs.filter(x=>x>0).length};
+  const ecr=prog.ecr||{};
+  const ats=EC_AT.map(a=>ecr[a.id]?ecr[a.id].best:0),txs=EC_TX.map(t=>ecr["tx_"+t.id]?ecr["tx_"+t.id].best:0);
+  const atAvg=Math.round(ats.reduce((a,b)=>a+b,0)/EC_AT.length),txAvg=Math.round(txs.reduce((a,b)=>a+b,0)/EC_TX.length);
+  const eAvg=Math.round((atAvg+txAvg)/2);
+  const pDone=INFOG.filter(g=>prog.infogDone&&prog.infogDone[g.id]).length,pAvg=Math.round(pDone/INFOG.length*100);
+  /* pondération : QCM 35 % · calculs 25 % · écrire juste 25 % · plan de réponse 15 % */
+  return{mastery:Math.round(qAvg*0.35+cAvg*0.25+eAvg*0.25+pAvg*0.15),qAvg,cAvg,eAvg,atAvg,txAvg,pAvg,pDone,pTotal:INFOG.length,
+    qDone:qs.filter(x=>x>0).length,cDone:cs.filter(x=>x>0).length,atDone:ats.filter(x=>x>0).length,txDone:txs.filter(x=>x>0).length};
 }
 
 /* ---------- ENVOI DU BILAN PAR RUBRIQUE (Google Sheets, si CFG.API) ---------- */
@@ -1292,6 +1387,7 @@ function pageBoot(){
   </div>`;}
 
 /* ---- ONBOARD ---- */
+const MENTION=`<div style="font-size:.6rem;line-height:1.5;color:#7B8A94;text-align:center;margin-top:16px;padding:0 6px">© 2026 Murielle CAMANA<br>Professeure d'économie-gestion et de marketing – LGT<br>Outil de révision réservé aux élèves de la classe de TSTMG. Reproduction et diffusion interdites sans autorisation de l'auteure.</div>`;
 function pageOnboard(){
   return `<div class="ob-wrap"><div class="ob-box">
     <div style="font-size:3rem;margin-bottom:8px">🌀</div>
@@ -1312,9 +1408,10 @@ function pageOnboard(){
       <div id="ob-err" style="color:#C03221;font-size:.78rem;margin-top:6px;display:none"></div>
     `)}
     <p style="font-size:.65rem;color:#5C6B76;margin-top:8px">${CFG.API
-      ?"Seuls ton pseudo et tes scores par rubrique (QCM, calculs, infographies, flashcards) sont transmis à ton professeur pour suivre ta progression. Aucune autre donnée personnelle n'est collectée (ni nom, ni e-mail, ni classe)."
+      ?"Seuls ton pseudo et tes scores par rubrique (QCM, calculs, plans de réponse, flashcards) sont transmis à ton professeur pour suivre ta progression. Aucune autre donnée personnelle n'est collectée (ni nom, ni e-mail, ni classe)."
       :"Cette application ne collecte aucune donnée : ton pseudo et ta progression restent uniquement sur ton appareil."}</p>
     ${CFG.API?`<button onclick="setState({page:'teacher'})" style="font-size:.72rem;font-weight:700;color:#5C6B76;margin-top:10px;display:block">👩‍🏫 Espace professeur</button>`:""}
+    ${MENTION}
   </div></div>`;}
 
 /* ---- WAITING ---- */
@@ -1503,12 +1600,15 @@ function pageAccueil(){
     ${examBanner()}
     ${plAccueilCard()}
     <div class="card" style="border-left:4px solid #1773B0;cursor:pointer;display:flex;align-items:center;gap:12px" onclick="nav('notions')"><div style="font-size:1.6rem">📋</div><div style="flex:1"><div style="font-weight:900;font-size:.9rem">Notions à réviser</div><div style="font-size:.72rem;color:#5C6B76">${ntCounts().ok}/${ntCounts().total} acquises · Première + Terminale</div></div><div style="font-weight:900;color:#1773B0">→</div></div>
+    <div class="card" style="border-left:4px solid #2E7D5B;cursor:pointer;display:flex;align-items:center;gap:12px" onclick="ecHome();nav('ecrit')"><div style="font-size:1.6rem">✍️</div><div style="flex:1"><div style="font-weight:900;font-size:.9rem">Écrire juste</div><div style="font-size:.72rem;color:#5C6B76">${ecDoneTx()}/${EC_TX.length} textes à trous · ${ecDoneAt()}/${EC_AT.length} ateliers · 2 points de maîtrise de la langue</div></div><div style="font-weight:900;color:#2E7D5B">→</div></div>
     ${card(`<div style="display:flex;align-items:center;gap:14px">
       ${spiralSVG(m.mastery,110)}
       <div style="flex:1">
         <div style="font-size:.65rem;font-weight:900;text-transform:uppercase;letter-spacing:.08em;color:#5C6B76">Maîtrise globale</div>
         <div style="font-size:.82rem;margin-top:4px">QCM : <b>${m.qAvg} %</b> <span style="color:#5C6B76">(${m.qDone}/8)</span></div>
         <div style="font-size:.82rem">Calculs : <b>${m.cAvg} %</b> <span style="color:#5C6B76">(${m.cDone}/${CALCS.length})</span></div>
+        <div style="font-size:.82rem">Plan de réponse : <b>${m.pAvg} %</b> <span style="color:#5C6B76">(${m.pDone}/${m.pTotal})</span></div>
+        <div style="font-size:.82rem">Écrire juste : <b>${m.eAvg} %</b> <span style="color:#5C6B76">(ateliers ${m.atAvg} % · textes ${m.txAvg} %)</span></div>
         <div style="font-size:.72rem;font-weight:700;margin-top:4px;color:${m.mastery>=90?C.gold:C.mute}">
           ${m.mastery>=90?"🏅 Diplôme débloqué ! Touche « Plus ».":`Objectif 90 % — encore ${90-m.mastery} points`}
         </div>
@@ -1519,10 +1619,12 @@ function pageAccueil(){
       <div class="tile" style="border-color:#1773B0" onclick="nav('qcm')"><div class="ic">✅</div><div class="nm">QCM</div><div class="ds">${totalQ} questions · Bloom · remédiation</div></div>
       <div class="tile" style="border-color:#FF9F1C" onclick="nav('calc')"><div class="ic">🧮</div><div class="nm">Calculs</div><div class="ds">Données aléatoires · SR, FRNG, TVA…</div></div>
       <div class="tile" style="border-color:#B07900" onclick="nav('flash')"><div class="ic">🗂️</div><div class="nm">Flashcards</div><div class="ds">${totalFlash} notions essentielles</div></div>
-      <div class="tile" style="border-color:#C03221" onclick="nav('infog')"><div class="ic">🧭</div><div class="nm">Infographies</div><div class="ds">Relier les thèmes</div></div>
+      <div class="tile" style="border-color:#C03221" onclick="nav('infog')"><div class="ic">🧭</div><div class="nm">Plan de réponse</div><div class="ds">Structurer ma réponse</div></div>
+      <div class="tile" style="border-color:#2B5C8F" onclick="IGS.id=null;nav('infos')"><div class="ic">🖼️</div><div class="nm">Infographies</div><div class="ds">Réviser en images</div></div>
       ${CFG.API?`<div class="tile" style="border-color:#2E7D5B" onclick="nav('class')"><div class="ic">📊</div><div class="nm">Classement</div><div class="ds">Se situer par rapport aux autres</div></div>`:""}
       <div class="tile" style="border-color:#5C6B76" onclick="nav('meth')"><div class="ic">🎓</div><div class="nm">Méthode</div><div class="ds">🛠️ Atelier montrer / démontrer</div></div>
     </div>
+    ${MENTION}
   </div>
   ${bnav()}</div>`;}
 
@@ -1792,6 +1894,9 @@ function redoInfog(id){
   render();
 }
 function pageInfog(){
+  const intro=card(`<div style="font-weight:900;font-size:1rem">Structurer une réponse rédigée</div>
+    <div style="font-size:.78rem;line-height:1.5;margin-top:6px">À l'épreuve, la question à 15 points demande une réponse construite d'une dizaine de lignes. Ici, tu t'entraînes à <b>préparer ton plan avant d'écrire</b> :<br>
+    <b>1.</b> lis la question type bac ; <b>2.</b> note 2 idées ; <b>3.</b> compare avec le plan en 3 points ; <b>4.</b> rédige ensuite ta réponse dans l'Atelier « montrer / démontrer ».</div>`,{style:"border-top:4px solid #C03221;margin-bottom:12px"});
   const cards=INFOG.map(g=>{
     const th=TH[g.th],noeuds=g.noeuds.map(n=>`<span style="display:inline-block;background:${th.bg};color:${th.c};border-radius:8px;padding:3px 8px;font-size:.72rem;font-weight:700;margin:2px">${esc(n.t)}</span>`).join(" ");
     const doneInfo=S.prog.infogDone&&S.prog.infogDone[g.id];
@@ -1807,7 +1912,7 @@ function pageInfog(){
         <button onclick="redoInfog('${g.id}')" style="font-size:.68rem;font-weight:700;color:#5C6B76;text-decoration:underline;background:none;margin-top:4px">↺ Recommencer avec une autre question</button>`
       :`<div class="al al-w" style="margin-top:8px">💭 <b>Réfléchis d'abord, comme à l'épreuve.</b> Formule au moins <b>2 idées de réponse</b> à la question type bac. Le plan ne s'affichera qu'ensuite.</div>
         <input class="inp${st.idea1.trim().length>=8?" ok":""}" id="ig-${g.id}-1" placeholder="Idée 1 — ce que je pense répondre…" value="${esc(st.idea1)}" oninput="onInfogInput('${g.id}')">
-        <input class="inp${st.idea2.trim().length>=8?" ok":""}" id="ig-${g.id}-2" placeholder="Idée 2 — un argument, un exemple, une notion liée…" value="${esc(st.idea2)}" oninput="onInfogInput('${g.id}')">
+        <input class="inp${st.idea2.trim().length>=8?" ok":""}" id="ig-${g.id}-2" placeholder="Idée 2 — une explication, un exemple, une notion liée…" value="${esc(st.idea2)}" oninput="onInfogInput('${g.id}')">
         <button id="ig-btn-${g.id}" class="btn" data-color="${th.c}" style="background:${filled?th.c:"#DCE5E8"};color:${filled?"#fff":"#5C6B76"}" onclick="revealInfog('${g.id}')" ${filled?"":"disabled"}>
           ${filled?"Voir le plan corrigé →":"Note tes 2 idées pour débloquer le plan 🔒"}
         </button>`;
@@ -1825,8 +1930,8 @@ function pageInfog(){
   }).join("");
   return `<div class="page"><div class="hdr">
     <button onclick="nav('accueil')" style="font-weight:700;color:#5C6B76">← Accueil</button>
-    <div class="hdr-logo">🧭 Infographies</div><div></div>
-  </div><div class="wrap" style="padding-top:14px">${cards}</div>${bnav("plus")}</div>`;}
+    <div class="hdr-logo">🧭 Plan de réponse</div><div></div>
+  </div><div class="wrap" style="padding-top:14px">${intro}${cards}</div>${bnav("plus")}</div>`;}
 
 /* ---- CLASSEMENT ---- */
 async function loadClassement(){
@@ -1913,7 +2018,7 @@ function pageMemo(){
       <div style="font-size:.82rem;margin-bottom:8px">Quatre moments suffisent à transformer une notion fragile en savoir durable :</div>
       <div style="font-size:.82rem"><b>🗂️ J+1</b> (le lendemain) — la réactivation la plus importante, c'est là que l'oubli va le plus vite : relis les flashcards du sous-thème.<br><br>
       <b>✅ J+7</b> (une semaine après) — refais le QCM du même sous-thème.<br><br>
-      <b>🧭 J+30</b> (un mois après) — retravaille l'infographie transversale qui relie cette notion à d'autres.<br><br>
+      <b>🧭 J+30</b> (un mois après) — refais un plan de réponse transversal qui relie cette notion à d'autres.<br><br>
       <b>🎓 Avant l'épreuve</b> — bilan spiralaire complet, tous sous-thèmes mélangés.</div>
       <div class="al al-w" style="margin-top:10px;font-size:.78rem">💡 C'est exactement le principe de la progression spiralaire de l'année : chaque notion est revisitée plusieurs fois, à des niveaux de complexité croissants — pas appris une fois pour toutes puis oublié.</div>`)}
     ${card(`<div style="font-weight:900;font-size:1rem;margin-bottom:8px">Astuces pour apprendre efficacement</div>
@@ -1924,11 +2029,11 @@ function pageMemo(){
       <b>4. Associe des images aux informations.</b> Visualiser une notion abstraite sous forme d'image mentale, même absurde, la rend plus facile à retrouver que le mot seul.<br><br>
       <b>5. La technique du palais de mémoire.</b> Range mentalement les notions à des endroits précis d'un lieu que tu connais bien (ta chambre, le trajet vers le lycée) : parcourir ce lieu dans ta tête t'aide à les retrouver dans l'ordre.<br><br>
       <b>6. Explique à voix haute.</b> Si tu n'arrives pas à expliquer une notion simplement à quelqu'un, c'est qu'elle n'est pas encore maîtrisée.<br><br>
-      <b>7. Relie les notions entre elles.</b> Un schéma ou une carte mentale (comme les infographies) ancre mieux qu'une liste de phrases isolées.<br><br>
+      <b>7. Relie les notions entre elles.</b> Un schéma, une carte mentale ou un plan de réponse ancre mieux qu'une liste de phrases isolées.<br><br>
       <b>8. Des séances courtes et concentrées.</b> 20 à 25 minutes sans téléphone, puis une vraie pause, valent mieux qu'une longue séance diluée.<br><br>
       <b>9. Teste-toi avant de revoir le cours</b>, pas après — l'effort de récupération est ce qui ancre la mémoire.</div>`)}
     ${card(`<div style="font-weight:900;font-size:1rem;margin-bottom:6px">Le par cœur et ses bienfaits</div>
-      <div style="font-size:.82rem;color:#5C6B76;margin-bottom:8px">Apprendre certaines définitions ou formules par cœur n'est pas dépassé : c'est un vrai outil cognitif, à condition de l'associer à la compréhension — c'est tout l'esprit des QCM et infographies de l'appli.</div>
+      <div style="font-size:.82rem;color:#5C6B76;margin-bottom:8px">Apprendre certaines définitions ou formules par cœur n'est pas dépassé : c'est un vrai outil cognitif, à condition de l'associer à la compréhension — c'est tout l'esprit des QCM et plans de réponse de l'appli.</div>
       <div style="font-size:.82rem">
       📢 Améliore l'expression orale<br><br>
       🧠 Améliore la mémoire<br><br>
@@ -1954,7 +2059,7 @@ function pageDiplome(){
   </div><div class="wrap" style="padding-top:40px;text-align:center">
     <div style="font-size:3rem">🔒</div>
     <div style="font-weight:900;font-size:1.1rem;margin:10px 0">Diplôme verrouillé</div>
-    <div style="font-size:.85rem;color:#5C6B76">Atteins 90 % de maîtrise globale pour débloquer ton diplôme.<br>Il te reste <b>${90-m.mastery} points</b>.</div>
+    <div style="font-size:.85rem;color:#5C6B76">Atteins 90 % de maîtrise globale pour débloquer ton diplôme.<br><span style="font-size:.74rem">La maîtrise globale réunit les QCM (35 %), les calculs (25 %), « Écrire juste » (25 %) et les plans de réponse (15 %).</span><br>Il te reste <b>${90-m.mastery} points</b>.</div>
     ${spiralSVG(m.mastery,100)}
   </div>${bnav("plus")}</div>`;
   return `<div class="page"><div class="hdr">
@@ -1969,7 +2074,7 @@ function pageDiplome(){
       <div style="font-size:1.4rem;font-weight:900;color:#1C2434;margin:4px 0">${esc(p.pseudo)}</div>
       ${p.classe?`<div style="font-size:.82rem;color:#5C6B76">${esc(p.classe)}</div>`:""}
       <div style="font-size:2rem;font-weight:900;color:${C.gold};margin:10px 0">${m.mastery} %</div>
-      <div style="font-size:.75rem;color:#5C6B76">QCM : ${m.qAvg} % · Calculs : ${m.cAvg} %</div>
+      <div style="font-size:.75rem;color:#5C6B76">QCM : ${m.qAvg} % · Calculs : ${m.cAvg} % · Plan de réponse : ${m.pAvg} % · Écrire juste : ${m.eAvg} %</div>
       <div style="font-size:.72rem;color:#5C6B76;margin-top:4px">${new Date().toLocaleDateString("fr-FR")}</div>
       <div style="font-size:.65rem;font-weight:700;color:${C.gold};margin-top:10px;letter-spacing:.08em">✦ Académie de La Réunion · Terminale STMG ✦</div>
     </div>
@@ -1986,10 +2091,12 @@ function pagePlus(){
     <div class="hdr-logo">➕ Plus</div><div></div><div></div>
   </div><div class="wrap" style="padding-top:16px">
     <div class="grid2">
-      <div class="tile" onclick="nav('infog')"><div class="ic">🧭</div><div class="nm">Infographies</div></div>
+      <div class="tile" onclick="nav('infog')"><div class="ic">🧭</div><div class="nm">Plan de réponse</div></div>
       ${CFG.API?`<div class="tile" onclick="nav('class')"><div class="ic">📊</div><div class="nm">Classement</div></div>`:""}
       <div class="tile" onclick="nav('meth')"><div class="ic">🎓</div><div class="nm">Méthode bac · 🛠️ Atelier</div></div>
       <div class="tile" onclick="PL.p=null;nav('plan')"><div class="ic">🗓️</div><div class="nm">Mon plan de révision</div></div>
+      <div class="tile" onclick="IGS.id=null;nav('infos')"><div class="ic">🖼️</div><div class="nm">Infographies</div></div>
+      <div class="tile" onclick="ecHome();nav('ecrit')"><div class="ic">✍️</div><div class="nm">Écrire juste</div></div>
       <div class="tile" onclick="nav('notions')"><div class="ic">📋</div><div class="nm">Notions à réviser</div></div>
       <div class="tile" onclick="nav('memo')"><div class="ic">🧠</div><div class="nm">Mémorisation</div></div>
       <div class="tile" onclick="nav('diplome')"><div class="ic">🏅</div><div class="nm">Diplôme</div></div>
@@ -2037,7 +2144,7 @@ const NOTIONS=[
 {niv:"Première STMG — Sciences de gestion et numérique (SDGN)",c:"#1773B0",items:[
 {id:"s1",t:"Performance globale, performance commerciale, performance sociale et performance environnementale",
  f:"La performance globale résulte d'un équilibre entre plusieurs dimensions : organisationnelle, commerciale, financière, sociale, environnementale. Commerciale : CA, part de marché, fidélité. Sociale : bilan social (absentéisme, turnover, formation). Environnementale : déchets, énergie, empreinte.",
- go:[["✅ QCM",'startQcm(\'P1\')'],["🗂️ Flashcards",'startFlash(\'P1\')'],["🧭 Infographie performance","nav('infog')"]]},
+ go:[["✅ QCM",'startQcm(\'P1\')'],["🗂️ Flashcards",'startFlash(\'P1\')'],["🧭 Plan de réponse : performance","nav('infog')"]]},
 {id:"s2",t:"Indicateurs quantitatifs et qualitatifs, chiffre d'affaires, part de marché, satisfaction et fidélité",
  f:"Quantitatif : chiffré (CA, part de marché = CA entreprise ÷ CA marché × 100, nombre de clients). Qualitatif : appréciation (avis, image, climat). Fidélité : taux de réachat ou de fidélisation. Satisfaction : enquêtes, notes. Toujours comparer dans le temps et dans l'espace.",
  go:[["✅ QCM",'startQcm(\'P1\')'],["🧮 Clientèle & fidélisation",'startCalc(\'fidel\')'],["🧮 Part de marché",'startCalc(\'pmcv\')']]},
@@ -2075,7 +2182,7 @@ const NOTIONS=[
  go:[["✅ QCM",'startQcm(\'P2\')'],["🗂️ Flashcards",'startFlash(\'P2\')']]},
 {id:"m7",t:"Responsabilité sociétale des entreprises (RSE), parties prenantes, dimensions sociale, environnementale et éthique",
  f:"RSE : intégration volontaire d'enjeux sociaux, environnementaux et éthiques dans l'activité et les relations avec les parties prenantes. Parties prenantes internes (salariés, dirigeants, associés) et externes (clients, fournisseurs, riverains, État…).",
- go:[["✅ QCM",'startQcm(\'P2\')'],["✅ QCM RSE (Terminale)",'startQcm(\'3.1\')'],["🧭 Infographie acteurs","nav('infog')"]]},
+ go:[["✅ QCM",'startQcm(\'P2\')'],["✅ QCM RSE (Terminale)",'startQcm(\'3.1\')'],["🧭 Plan de réponse : acteurs","nav('infog')"]]},
 {id:"m8",t:"Développement de l'entreprise",
  f:"Modes de développement : croissance interne, croissance externe (rachat, fusion), partenariats, internationalisation. Pour une association : pérenniser ses ressources humaines et financières.",
  go:[["✅ QCM",'startQcm(\'P2\')'],["🗂️ Flashcards",'startFlash(\'P2\')']]}
@@ -2101,7 +2208,7 @@ const NOTIONS=[
  go:[["✅ QCM",'startQcm(\'1.2\')'],["🧮 Financement d'investissement",'startCalc(\'financement\')'],["🧮 Autonomie financière",'startCalc(\'autonomie\')']]},
 {id:"t7",t:"Transformation numérique, digitalisation de la relation client, commerce en ligne, connaissance client, interactivité et fidélisation",
  f:"Le numérique multiplie les canaux et les données : interactivité (échanges dans les deux sens), connaissance client, personnalisation, fidélisation. Limites : RGPD, perception intrusive, e-réputation.",
- go:[["✅ QCM",'startQcm(\'1.4\')'],["🗂️ Flashcards",'startFlash(\'1.4\')'],["🧭 Infographie numérique","nav('infog')"]]},
+ go:[["✅ QCM",'startQcm(\'1.4\')'],["🗂️ Flashcards",'startFlash(\'1.4\')'],["🧭 Plan de réponse : numérique","nav('infog')"]]},
 {id:"t8",t:"Gestion de la relation client (GRC ou CRM)",
  f:"La GRC (CRM) centralise les données clients pour suivre chaque client, personnaliser l'offre, fidéliser et mesurer (taux de conversion, taux de fidélisation).",
  go:[["✅ QCM",'startQcm(\'1.4\')'],["🗂️ Flashcards",'startFlash(\'1.4\')'],["🧮 Clientèle & fidélisation",'startCalc(\'fidel\')']]},
@@ -2469,7 +2576,7 @@ const pgQ=(k,l)=>["✅ "+(l||"QCM "+k),"startQcm('"+k+"')"];
 const pgF=(k,l)=>["🗂️ "+(l||"Flashcards "+k),"startFlash('"+k+"')"];
 const pgC=(id,l)=>["🧮 "+l,"startCalc('"+id+"')"];
 const pgN=l=>["📋 "+(l||"Notions à réviser"),"nav('notions')"];
-const pgI=l=>["🧭 "+(l||"Infographies"),"nav('infog')"];
+const pgI=l=>["🧭 "+(l||"Plan de réponse"),"nav('infog')"];
 const pgA=()=>["🛠️ Atelier montrer / démontrer","atHome()"];
 const pgM=()=>["🎓 Méthode","nav('meth')"];
 /* cov : 2 = exercices dédiés dans l'app · 1 = exercices proches · 0 = pas d'exercice dédié (cours) */
@@ -2477,7 +2584,7 @@ const PL_RUB=[
 /* ---------- PÉRIODE 1 (d'après le cahier de textes) ---------- */
 {p:"t1",id:"r1",titre:"Besoin, marché et démarche marketing",th:"Thème 1 · Q1 « Quels produits ou services pour quels besoins ? »",vu:"20/08 → 01/09",cas:"Réuni'Cycle · IKEA · Back Market · Oté Gran Mèr (Tradition 974)",qk:"1.1",items:[
  {t:"Caractériser une organisation : nature, statut, activité, finalités, ressources, champ géographique",cov:1,go:[pgQ("1.1"),pgF("1.1")]},
- {t:"Organisation, valeur et performance globale ; parties prenantes",cov:1,go:[pgI("Infographies valeur / performance"),pgQ("P1","QCM performance (Première)")]},
+ {t:"Organisation, valeur et performance globale ; parties prenantes",cov:1,go:[pgI("Plan de réponse : valeur / performance"),pgQ("P1","QCM performance (Première)")]},
  {t:"Donnée, information, connaissance ; qualité de l'information ; système d'information",cov:1,go:[pgQ("P1","QCM Première SDGN"),pgN()]},
  {t:"Marché et ses composantes ; besoin exprimé ou non ; opportunités (ex. marché de la seconde main)",cov:2,go:[pgQ("1.1"),pgF("1.1")]},
  {t:"Méthodes de collecte ponctuelles : enquête quantitative et enquête qualitative",cov:2,go:[pgQ("1.1"),pgF("1.1")]},
@@ -2507,7 +2614,7 @@ const PL_RUB=[
  {t:"Adaptation des RH à la stratégie : mobilité, aménagement de fin de carrière, licenciement",cov:0,go:[]},
  {t:"Recours au recrutement et adaptation des compétences ; formation",cov:1,go:[pgC("formation","Budget de formation"),pgQ("1.2","QCM ressources")]},
  {t:"Flexibilité : temps de travail, compétences, effectif, lieu de travail",cov:0,go:[]},
- {t:"Question à 15 points : en quoi la GEPP contribue-t-elle à la performance globale ? (une dizaine de lignes)",cov:1,go:[pgA(),pgI("Infographie performance")]}
+ {t:"Question à 15 points : en quoi la GEPP contribue-t-elle à la performance globale ? (une dizaine de lignes)",cov:1,go:[pgA(),pgI("Plan de réponse : performance")]}
 ]},
 {p:"t1",id:"r5",titre:"Ressources financières : équilibre, investissement, financement",th:"Thème 1 · Q2 « Quelles ressources pour produire ? » · ressources financières",vu:"01/10 → 29/10",cas:"Hello Gliss (parc aquatique) · Saveurs et Voile",qk:"1.2",items:[
  {t:"Cycle d'exploitation ; bilan comptable → bilan condensé",cov:2,go:[pgN("Notions : bilan fonctionnel"),pgQ("1.2")]},
@@ -2541,7 +2648,7 @@ const PL_RUB=[
  {t:"Planifier la production : PGI, écosystème d'affaires",cov:2,go:[pgQ("1.4"),pgF("1.4")]},
  {t:"Workflow et informatique en nuage (cloud computing) : intérêt",cov:1,go:[pgQ("1.4")]},
  {t:"Réactivité, agilité ; gains de productivité ; performance, efficacité, efficience",cov:0,go:[]},
- {t:"IA et exploitation des données pour optimiser et personnaliser la production",cov:1,go:[pgN("Notions : transformation numérique"),pgQ("1.4"),pgI("Infographie numérique")]},
+ {t:"IA et exploitation des données pour optimiser et personnaliser la production",cov:1,go:[pgN("Notions : transformation numérique"),pgQ("1.4"),pgI("Plan de réponse : numérique")]},
  {t:"Question à 15 points : exploitation des données + IA → avantage concurrentiel (avantage, moyen 1, moyen 2, conclusion)",cov:1,go:[pgA()]},
  {t:"Question à 15 points : transformation digitale et processus de production en amont et en aval",cov:1,go:[pgA()]}
 ]},
@@ -2553,7 +2660,7 @@ const PL_RUB=[
  {t:"Lire la consigne : verbes (montrer, analyser, apprécier…) et niveau attendu",cov:2,go:[pgM()]},
  {t:"Répondre à une question à 15 points : cadrage → définition → phrase de lien → 2e notion → comment / pourquoi → conclusion",cov:2,go:[pgA()]},
  {t:"Reprendre le DS du 13/11 avec ta correction (stratégie et compétences ; équilibre financier et financement)",cov:1,go:[pgQ("1.2","QCM ressources")]},
- {t:"Écrire juste : accords sujet-verbe, homophones (a/à, et/est, son/sont, ces/ses, c'est/s'est)",cov:0,go:[]}
+ {t:"Écrire juste : accords sujet-verbe, homophones (a/à, et/est, son/sont, ces/ses, c'est/s'est)",cov:2,go:[["✍️ Écrire juste","ecHome();nav('ecrit')"]]}
 ]},
 {p:"t1",id:"r11",titre:"Pré-requis de Première rappelés en cours",th:"Management et SDGN de Première",vu:"",cas:"",items:[
  {t:"Avantage concurrentiel, ressource stratégique, compétences clés, domination par les coûts, facteurs internes et externes",cov:2,go:[pgQ("P2","QCM Première Management"),pgF("P2","Flashcards Première Management"),pgN()]},
@@ -2590,16 +2697,16 @@ const PL_RUB=[
 /* ---------- PÉRIODE 3 · AVANT LE JOUR J ---------- */
 {p:"j",id:"r16",titre:"Les organisations et la société",th:"Thème 3 · 3.1, 3.2, 3.4",vu:"",cas:"",qk:"3.1",items:[
  {t:"Éthique : définition, origine ; déontologie ; éthique dans les affaires",cov:2,go:[pgQ("3.1")]},
- {t:"RSE, développement durable, parties prenantes externes, greenwashing, performance globale",cov:2,go:[pgQ("3.1"),pgF("3.1"),pgI("Infographie performance")]},
+ {t:"RSE, développement durable, parties prenantes externes, greenwashing, performance globale",cov:2,go:[pgQ("3.1"),pgF("3.1"),pgI("Plan de réponse : performance")]},
  {t:"Rapport au travail : temps, lieu, mode d'organisation ; télétravail",cov:2,go:[pgQ("3.2")]},
  {t:"Économie de plateforme, économie circulaire, consommation responsable, sobriété numérique",cov:2,go:[pgQ("3.2"),pgF("3.2")]},
  {t:"Stratégie d'implantation, écosystème d'affaires, grappe d'entreprises (cluster)",cov:0,go:[]}
 ]},
 {p:"j",id:"r17",titre:"Relier les thèmes : entrées transversales",th:"Révision par fils conducteurs",vu:"",cas:"",items:[
- {t:"Valeur : du besoin à la performance",cov:2,go:[pgI("Infographie « valeur »")]},
- {t:"La performance globale : bien plus que le profit",cov:2,go:[pgI("Infographie « performance »")]},
- {t:"Le numérique, fil conducteur du programme",cov:2,go:[pgI("Infographie « numérique »")]},
- {t:"Acteurs, pouvoir et société",cov:2,go:[pgI("Infographie « acteurs »")]}
+ {t:"Valeur : du besoin à la performance",cov:2,go:[pgI("Plan de réponse « valeur »")]},
+ {t:"La performance globale : bien plus que le profit",cov:2,go:[pgI("Plan de réponse « performance »")]},
+ {t:"Le numérique, fil conducteur du programme",cov:2,go:[pgI("Plan de réponse « numérique »")]},
+ {t:"Acteurs, pouvoir et société",cov:2,go:[pgI("Plan de réponse « acteurs »")]}
 ]},
 {p:"j",id:"r18",titre:"Pré-requis de Première",th:"Management et SDGN de Première (au programme de l'épreuve)",vu:"",cas:"",items:[
  {t:"Première SDGN : performance, indicateurs, taux d'évolution, qualité–coût–marge, système d'information",cov:2,go:[pgQ("P1","QCM Première SDGN"),pgF("P1","Flashcards"),pgN()]},
@@ -2618,7 +2725,8 @@ const PL_RUB=[
  {t:"Atelier montrer / démontrer : refaire les cas jusqu'à rédiger un cadrage et une réponse sans modèle",cov:2,go:[pgA()]},
  {t:"Méthode : verbes de consigne, niveaux attendus, gestion du temps",cov:2,go:[pgM()]},
  {t:"Faire au moins un sujet officiel en temps réel (4 h), puis le corriger",cov:1,go:[pgN("Sujets officiels (liens)")]},
- {t:"Reprendre les notions ratées dans le sujet et les marquer dans « Notions à réviser »",cov:2,go:[pgN()]}
+ {t:"Reprendre les notions ratées dans le sujet et les marquer dans « Notions à réviser »",cov:2,go:[pgN()]},
+ {t:"Écrire juste : refaire les ateliers d'orthographe et de grammaire et relire sa copie avant de la rendre",cov:2,go:[["✍️ Écrire juste","ecHome();nav('ecrit')"]]}
 ]},
 {p:"j",id:"r21",titre:"Sprint final",th:"Dernières semaines",vu:"",cas:"",items:[
  {t:"Un mois avant : sujet complet en 4 h, correction, liste des notions fragiles",cov:0,go:[]},
@@ -2731,6 +2839,1065 @@ function plAccueilCard(){
   return `<div class="card" style="border-left:4px solid ${p.c};cursor:pointer;display:flex;align-items:center;gap:12px" onclick="PL.p=null;nav('plan')"><div style="font-size:1.6rem">🗓️</div><div style="flex:1"><div style="font-weight:900;font-size:.9rem">Mon plan de révision</div><div style="font-size:.72rem;color:#5C6B76;margin-top:2px">En ce moment : ${p.ic} ${p.nom} · ${st.d}/${st.n} points révisés</div></div><div style="font-weight:900;color:${p.c}">›</div></div>`;
 }
 
+/* ===== MAÎTRISER L'ÉCRIT ===== */
+/* Chaque item : [phrase avec ___, bonne réponse, "choix1|choix2|…", remarque courte] */
+const EC_AT=[
+{id:"aa",titre:"a / à",astuce:"Remplace par « avait » : si la phrase garde un sens, c'est « a » (verbe avoir). Sinon, c'est « à » (préposition).",items:[
+["L'entreprise ___ recruté dix salariés.","a","a|à","« avait recruté » est possible : verbe avoir."],
+["Elle propose ses produits ___ une clientèle jeune.","à","a|à","« avait » est impossible : préposition."],
+["Cette organisation ___ pour objectif de créer de la valeur.","a","a|à","« avait pour objectif » : verbe avoir."],
+["Le chef d'entreprise pense ___ l'avenir de ses salariés.","à","a|à","On pense à quelque chose : préposition."],
+["Le directeur ___ fixé de nouveaux objectifs.","a","a|à","« avait fixé » : verbe avoir."],
+["La logistique contribue ___ la création de valeur.","à","a|à","On contribue à quelque chose : préposition."],
+["Cette PME ___ innové dans son procédé de production.","a","a|à","« avait innové » : verbe avoir."],
+["Le produit est vendu ___ un prix inférieur à son coût.","à","a|à","« avait » est impossible : préposition."],
+["Il ___ fallu adapter les compétences des salariés.","a","a|à","« Il avait fallu » : verbe avoir."],
+["Le numérique permet ___ l'entreprise de gagner du temps.","à","a|à","Permettre à quelqu'un : préposition."],
+["L'association ___ besoin de bénévoles.","a","a|à","« avait besoin » : verbe avoir."],
+["Qui ___ pris la décision de produire en série ?","a","a|à","« Qui avait pris » : verbe avoir."],
+["Les élèves révisent ___ la maison pendant les vacances.","à","a|à","Complément de lieu : préposition."]
+]},
+{id:"et",titre:"est / et",astuce:"Remplace par « était » : si c'est possible, c'est « est » (verbe être). Sinon, c'est « et » (conjonction, = « et puis »).",items:[
+["L'entreprise ___ performante sur son marché.","est","est|et","« était performante » est possible."],
+["Les salariés ___ les dirigeants ont des intérêts parfois divergents.","et","est|et","« était » est impossible : il relie deux groupes."],
+["La qualité ___ un enjeu concurrentiel majeur.","est","est|et","« était un enjeu » est possible."],
+["Le BFR ___ le FRNG sont des indicateurs financiers.","et","est|et","Il relie deux indicateurs."],
+["Ce produit ___ vendu en ligne et en magasin.","est","est|et","« était vendu » est possible."],
+["La production est flexible ___ de qualité.","et","est|et","Il relie deux adjectifs."],
+["Le client ___ au cœur de la démarche marketing.","est","est|et","« était au cœur » est possible."],
+["L'innovation est une source d'avantage concurrentiel ___ de croissance.","et","est|et","Il relie deux compléments."],
+["Elle ___ responsable du service qualité.","est","est|et","« était responsable » est possible."],
+["Le seuil de rentabilité ___ atteint quand le résultat est nul.","est","est|et","« était atteint » est possible."],
+["Les ressources humaines ___ financières sont indispensables.","et","est|et","Il relie deux types de ressources."],
+["La marge ___ la différence entre le prix de vente et le coût d'achat.","est","est|et","« était la différence » est possible."],
+["Le service client répond aux questions ___ traite les réclamations.","et","est|et","Il relie deux actions."]
+]},
+{id:"on",titre:"on / ont",astuce:"Remplace par « il » ou « elle » : possible → « on » (pronom). Remplace par « avaient » : possible → « ont » (verbe avoir).",items:[
+["Les salariés ___ participé à la formation.","ont","on|ont","« avaient participé » est possible."],
+["Au bilan, ___ constate une hausse du chiffre d'affaires.","on","on|ont","« il constate » est possible : pronom."],
+["Les entreprises ___ intérêt à innover.","ont","on|ont","« avaient intérêt » est possible."],
+["Dans cette organisation, ___ prend les décisions de manière collective.","on","on|ont","« il prend » est possible."],
+["Les dirigeants ___ choisi un style de direction participatif.","ont","on|ont","« avaient choisi » est possible."],
+["Quand ___ analyse le bilan, il faut commencer par le FRNG.","on","on|ont","« quand il analyse » est possible."],
+["Les clients ___ exprimé un besoin non satisfait.","ont","on|ont","« avaient exprimé » est possible."],
+["Ils ___ décidé d'investir dans de nouvelles machines.","ont","on|ont","« avaient décidé » est possible."],
+["En classe, ___ a étudié le modèle économique de Spotify.","on","on|ont","« il a étudié » est possible."],
+["Les parties prenantes ___ des attentes différentes.","ont","on|ont","« avaient des attentes » est possible."],
+["Dans ce cas, ___ peut choisir l'emprunt ou l'autofinancement.","on","on|ont","« il peut choisir » est possible."],
+["Les salariés ___ besoin de reconnaissance.","ont","on|ont","« avaient besoin » est possible."]
+]},
+{id:"so",titre:"son / sont",astuce:"Remplace par « étaient » : possible → « sont » (verbe être). Remplace par « mon » : possible → « son » (déterminant).",items:[
+["Les ressources de l'entreprise ___ limitées.","sont","son|sont","« étaient limitées » est possible."],
+["L'entreprise cherche à améliorer ___ image.","son","son|sont","« mon image » : déterminant."],
+["Les salariés ___ motivés par la rémunération.","sont","son|sont","« étaient motivés » est possible."],
+["Le directeur présente ___ projet aux actionnaires.","son","son|sont","« mon projet » : déterminant."],
+["Les besoins des clients ___ en évolution constante.","sont","son|sont","« étaient en évolution » est possible."],
+["Cette association finance ___ activité grâce aux dons.","son","son|sont","« mon activité » : déterminant."],
+["Les produits ___ vendus à un prix inférieur au coût.","sont","son|sont","« étaient vendus » est possible."],
+["Le chef de projet a organisé ___ équipe.","son","son|sont","« mon équipe » : déterminant."],
+["Les objectifs ___ clairs et mesurables.","sont","son|sont","« étaient clairs » est possible."],
+["L'organisation adapte ___ offre à la demande.","son","son|sont","« mon offre » : déterminant."],
+["Les données personnelles ___ protégées par le RGPD.","sont","son|sont","« étaient protégées » est possible."],
+["Chaque salarié connaît ___ rôle dans l'organisation.","son","son|sont","« mon rôle » : déterminant."]
+]},
+{id:"ou",titre:"ou / où",astuce:"Remplace par « ou bien » : possible → « ou » (choix). Si on parle d'un lieu ou d'un moment → « où » (accent).",items:[
+["L'entreprise choisit de produire en série ___ à l'unité.","ou","ou|où","« ou bien » est possible : choix."],
+["Le marché ___ l'entreprise vend ses produits est très concurrentiel.","où","ou|où","Il désigne un lieu : le marché."],
+["Faut-il investir ___ emprunter ?","ou","ou|où","« ou bien » est possible."],
+["Au moment ___ le client passe commande, le stock diminue.","où","ou|où","Il désigne un moment."],
+["L'organisation est une entreprise ___ une association.","ou","ou|où","« ou bien » est possible."],
+["Voici le site ___ travaillent deux cents salariés.","où","ou|où","Il désigne un lieu."],
+["Les clients achètent en magasin ___ sur internet.","ou","ou|où","« ou bien » est possible."],
+["La période ___ les ventes sont les plus fortes est décembre.","où","ou|où","Il désigne une période."],
+["Le coût est-il fixe ___ variable ?","ou","ou|où","« ou bien » est possible."],
+["Il faut savoir ___ se trouvent les clients potentiels.","où","ou|où","Il désigne un lieu."],
+["L'entreprise choisit l'emprunt ___ l'autofinancement.","ou","ou|où","« ou bien » est possible."],
+["C'est une situation ___ la trésorerie devient négative.","où","ou|où","Il reprend « situation » (un cas, un moment)."]
+]},
+{id:"la",titre:"la / là / l'a",astuce:"« l'a » = « l'avait » (verbe avoir). « là » = « ici, à cet endroit » (accent). « la » = article ou pronom (« une », « cette »).",items:[
+["Ce fournisseur, l'entreprise ___ choisi pour sa qualité.","l'a","la|là|l'a","« l'avait choisi » est possible."],
+["Pour l'entreprise, ___ qualité est un enjeu concurrentiel.","la","la|là|l'a","Article devant un nom : « une qualité »."],
+["C'est ___ que se trouve le siège social.","là","la|là|l'a","Il signifie « à cet endroit »."],
+["Cette salariée, le directeur ___ informée de la décision.","l'a","la|là|l'a","« l'avait informée » est possible."],
+["Les clients veulent ___ livraison gratuite.","la","la|là|l'a","Article devant un nom."],
+["Cette offre, le service marketing ___ conçue pour les jeunes.","l'a","la|là|l'a","« l'avait conçue » est possible."],
+["Ce n'est pas ___ qu'il faut chercher la réponse.","là","la|là|l'a","Il signifie « à cet endroit »."],
+["Il faut analyser ___ situation financière de l'entreprise.","la","la|là|l'a","Article devant un nom."],
+["Cette idée, l'équipe ___ proposée au directeur.","l'a","la|là|l'a","« l'avait proposée » est possible."],
+["Regardez ___, dans le tableau de répartition.","là","la|là|l'a","Il signifie « à cet endroit »."],
+["La marge, on ___ calculée en classe.","l'a","la|là|l'a","« on l'avait calculée » est possible."],
+["Le directeur présente ___ stratégie de l'organisation.","la","la|là|l'a","Article devant un nom."]
+]},
+{id:"ma",titre:"ma / m'a — ta / t'a",astuce:"« m'a » = « m'avait » et « t'a » = « t'avait » (verbe avoir). « ma » et « ta » = déterminants, devant un nom.",items:[
+["Mon professeur ___ expliqué la méthode.","m'a","ma|m'a","« m'avait expliqué » est possible."],
+["J'ai relu ___ copie avant de la rendre.","ma","ma|m'a","« ma copie » : déterminant devant un nom."],
+["Cette réponse ___ rapporté dix points.","t'a","ta|t'a","« t'avait rapporté » est possible."],
+["Tu as oublié ___ calculatrice.","ta","ta|t'a","« ta calculatrice » : déterminant."],
+["Ce cours ___ aidé à comprendre le BFR.","m'a","ma|m'a","« m'avait aidé » est possible."],
+["Ton camarade ___ prêté ses notes.","t'a","ta|t'a","« t'avait prêté » est possible."],
+["J'ai terminé ___ fiche de révision.","ma","ma|m'a","« ma fiche » : déterminant."],
+["Qui ___ montré comment calculer le seuil de rentabilité ?","t'a","ta|t'a","« Qui t'avait montré » est possible."],
+["Voici ___ réponse à la question de cours.","ma","ma|m'a","« ma réponse » : déterminant."],
+["L'atelier ___ permis de progresser.","m'a","ma|m'a","« m'avait permis » est possible."],
+["Pense à relire ___ conclusion.","ta","ta|t'a","« ta conclusion » : déterminant."],
+["Cette méthode ___ fait gagner du temps.","t'a","ta|t'a","« t'avait fait gagner » est possible."]
+]},
+{id:"ce",titre:"ces / ses",astuce:"Remplace par « mes » : possible → « ses » (= à lui, à elle). Si on montre ou désigne (« ces » = « ceux-ci ») → « ces ».",items:[
+["L'entreprise a présenté ___ résultats aux actionnaires.","ses","ces|ses","« ses résultats » = ceux de l'entreprise."],
+["Au cours de ___ dernières années, la demande a fortement augmenté.","ces","ces|ses","On désigne des années : « ces années-ci »."],
+["Le dirigeant motive ___ salariés.","ses","ces|ses","« ses salariés » = ses propres salariés."],
+["Dans ___ conditions, l'entreprise ne peut pas investir.","ces","ces|ses","On désigne des conditions précises."],
+["L'association développe ___ activités grâce aux bénévoles.","ses","ces|ses","« ses activités » = les siennes."],
+["Les organisations doivent s'adapter à ___ évolutions numériques.","ces","ces|ses","On désigne des évolutions."],
+["Le directeur a convoqué ___ collaborateurs.","ses","ces|ses","« ses collaborateurs » = les siens."],
+["Parmi ___ produits, lequel est le plus rentable ?","ces","ces|ses","On désigne des produits montrés."],
+["L'entreprise respecte ___ engagements envers les parties prenantes.","ses","ces|ses","« ses engagements » = les siens."],
+["Pour comprendre ___ chiffres, il faut lire le bilan.","ces","ces|ses","On désigne des chiffres sous les yeux."],
+["Chaque salarié connaît ___ droits et ses devoirs.","ses","ces|ses","« ses droits » : à lui, comme « ses devoirs »."],
+["Avec ___ nouvelles machines, la productivité progresse.","ces","ces|ses","On désigne des machines."]
+]},
+{id:"dm",titre:"ce / cet / cette / ces (adjectifs démonstratifs)",astuce:"Masculin singulier : « ce » (« cet » devant une voyelle ou un h muet). Féminin singulier : « cette ». Pluriel : « ces ».",items:[
+["Dans ___ entreprise, les salariés participent aux décisions.","cette","ce|cet|cette|ces","« entreprise » est féminin singulier."],
+["Il faut analyser ___ indicateur avec précaution.","cet","ce|cet|cette|ces","« indicateur » est masculin et commence par une voyelle."],
+["Je retiens ___ résultat pour le calcul.","ce","ce|cet|cette|ces","« résultat » est masculin singulier, consonne."],
+["On observe ___ évolution depuis trois ans.","cette","ce|cet|cette|ces","« évolution » est féminin singulier."],
+["Pour ___ organisation, la RSE est prioritaire.","cette","ce|cet|cette|ces","« organisation » est féminin singulier."],
+["Regardez ___ graphique : le chiffre d'affaires baisse.","ce","ce|cet|cette|ces","« graphique » est masculin singulier, consonne."],
+["Quel est l'intérêt de ___ innovation ?","cette","ce|cet|cette|ces","« innovation » est féminin singulier."],
+["Dans ___ atelier, les élèves travaillent en équipe.","cet","ce|cet|cette|ces","« atelier » est masculin et commence par une voyelle."],
+["Pour ___ raisons, l'entreprise externalise sa production.","ces","ce|cet|cette|ces","« raisons » est pluriel."],
+["Il a conclu ___ accord avec un fournisseur.","cet","ce|cet|cette|ces","« accord » est masculin et commence par une voyelle."],
+["Comment justifier ___ choix stratégique ?","ce","ce|cet|cette|ces","« choix » est masculin singulier, consonne."],
+["Pour ___ élèves, la méthode est essentielle.","ces","ce|cet|cette|ces","« élèves » est pluriel."]
+]},
+{id:"qu",titre:"quel / quelle / quels / quelles",astuce:"« quel » s'accorde avec le nom (genre et nombre) : quel (masc. sing.), quelle (fém. sing.), quels (masc. plur.), quelles (fém. plur.).",items:[
+["Dis-moi ___ est le mode de production choisi.","quel","quel|quelle|quels|quelles","« mode » est masculin singulier."],
+["À ___ besoins répond ce produit ?","quels","quel|quelle|quels|quelles","« besoins » est masculin pluriel."],
+["Dans ___ situation financière se trouve l'entreprise ?","quelle","quel|quelle|quels|quelles","« situation » est féminin singulier."],
+["Par ___ moyens l'entreprise peut-elle innover ?","quels","quel|quelle|quels|quelles","« moyens » est masculin pluriel."],
+["Connais-tu ___ sont les parties prenantes ?","quelles","quel|quelle|quels|quelles","« parties prenantes » est féminin pluriel."],
+["Pour ___ raison l'entreprise a-t-elle externalisé ?","quelle","quel|quelle|quels|quelles","« raison » est féminin singulier."],
+["De ___ ressources dispose cette association ?","quelles","quel|quelle|quels|quelles","« ressources » est féminin pluriel."],
+["Il faut déterminer ___ est le coût de revient.","quel","quel|quelle|quels|quelles","« coût » est masculin singulier."],
+["Sur ___ marché cette PME vend-elle ses produits ?","quel","quel|quelle|quels|quelles","« marché » est masculin singulier."],
+["Voici ___ ont été les résultats de l'année.","quels","quel|quelle|quels|quelles","« résultats » est masculin pluriel."],
+["Dans ___ cas faut-il emprunter ?","quel","quel|quelle|quels|quelles","« cas » est masculin singulier."],
+["Explique ___ sont les enjeux de la qualité.","quels","quel|quelle|quels|quelles","« enjeux » est masculin pluriel."]
+]},
+{id:"to",titre:"tout / tous / toute / toutes",astuce:"Devant un nom, « tout » s'accorde : tout, toute, tous, toutes. Comme pronom (« ils sont tous là »), on écrit « tous » (le s se prononce). « Tout à fait » est invariable.",items:[
+["Dans cette entreprise, ___ les salariés sont formés.","tous","tout|tous|toute|toutes","« les salariés » est masculin pluriel."],
+["L'entreprise s'adapte à ___ les évolutions du marché.","toutes","tout|tous|toute|toutes","« les évolutions » est féminin pluriel."],
+["Il a travaillé ___ la journée sur le dossier.","toute","tout|tous|toute|toutes","« la journée » est féminin singulier."],
+["Elle a lu ___ le dossier avant le cours.","tout","tout|tous|toute|toutes","« le dossier » est masculin singulier."],
+["Les parties prenantes sont ___ concernées par la décision.","toutes","tout|tous|toute|toutes","« tout » s'accorde devant un adjectif féminin qui commence par une consonne."],
+["Les actionnaires sont ___ d'accord pour investir.","tous","tout|tous|toute|toutes","Ils sont tous d'accord : masculin pluriel."],
+["Elle est ___ à fait capable de présenter la démarche.","tout","tout|tous|toute|toutes","« tout à fait » est invariable."],
+["Pour ___ question à 15 points, il faut un cadrage.","toute","tout|tous|toute|toutes","« question » est féminin singulier."],
+["Il révise ___ les soirs avant l'examen.","tous","tout|tous|toute|toutes","« les soirs » est masculin pluriel."],
+["On a ___ les éléments pour répondre.","tous","tout|tous|toute|toutes","« les éléments » est masculin pluriel."],
+["Elle a répondu à ___ les questions.","toutes","tout|tous|toute|toutes","« les questions » est féminin pluriel."],
+["Nous avons ___ réussi à terminer le dossier.","tous","tout|tous|toute|toutes","Pronom : « nous tous »."]
+]},
+{id:"qd",titre:"quand / quant / qu'en",astuce:"« quand » = lorsque (le temps). « quant à » = en ce qui concerne. « qu'en » = « que » + « en » (« Qu'en pensez-vous ? »).",items:[
+["L'entreprise réalise un bénéfice ___ le seuil de rentabilité est dépassé.","quand","quand|quant|qu'en","« lorsque » est possible : le temps."],
+["Les salariés sont motivés ; ___ aux dirigeants, ils sont satisfaits.","quant","quand|quant|qu'en","« en ce qui concerne » les dirigeants."],
+["Les clients sont satisfaits ; ___ pensent les salariés ?","qu'en","quand|quant|qu'en","« Que pensent-ils de cela ? » : que + en."],
+["Il faut intervenir ___ la qualité baisse.","quand","quand|quant|qu'en","« lorsque » est possible."],
+["L'entreprise vise la croissance ; ___ à l'association, elle poursuit une finalité sociale.","quant","quand|quant|qu'en","« en ce qui concerne » l'association."],
+["Le directeur a présenté le projet. ___ pensez-vous ?","qu'en","quand|quant|qu'en","« Que pensez-vous de cela ? »"],
+["On observe une hausse des ventes ___ le prix baisse.","quand","quand|quant|qu'en","« lorsque » est possible."],
+["___ à la qualité, elle est reconnue par les clients.","quant","quand|quant|qu'en","« En ce qui concerne la qualité »."],
+["Vous avez lu le cas ; ___ retenez-vous ?","qu'en","quand|quant|qu'en","« Que retenez-vous de cela ? »"],
+["___ elle a présenté son projet, tout le monde a applaudi.","quand","quand|quant|qu'en","« Lorsqu'elle a présenté »."],
+["Tu as étudié ce cas ; ___ conclus-tu ?","qu'en","quand|quant|qu'en","« Que conclus-tu de cela ? »"],
+["Pour les salariés, c'est une chance ; ___ à nous, nous restons prudents.","quant","quand|quant|qu'en","« en ce qui nous concerne »."]
+]},
+{id:"na",titre:"on a / on n'a",astuce:"« on n'a » = « on ne l'a pas » : si tu peux écrire « ne … pas » (ou « jamais », « plus », « rien »), c'est « on n'a ». Sinon, c'est « on a ».",items:[
+["Dans cette PME, ___ pas assez de trésorerie.","on n'a","on a|on n'a","Le sens est négatif (pas)."],
+["En classe, ___ étudié le modèle économique de Spotify.","on a","on a|on n'a","Le sens est positif."],
+["___ jamais vu un tel niveau de qualité.","on n'a","on a|on n'a","« jamais » : négation."],
+["___ besoin de comprendre la démarche marketing.","on a","on a|on n'a","Le sens est positif."],
+["Avec ces résultats, ___ aucune raison d'investir.","on n'a","on a|on n'a","« aucune » : négation."],
+["___ fixé les objectifs pour l'année.","on a","on a|on n'a","Le sens est positif."],
+["Malheureusement, ___ plus de stock disponible.","on n'a","on a|on n'a","« plus » : négation."],
+["___ calculé le taux de marge avec la bonne formule.","on a","on a|on n'a","Le sens est positif."],
+["Pour l'instant, ___ pas encore atteint le seuil de rentabilité.","on n'a","on a|on n'a","« pas encore » : négation."],
+["Dans ce cas, ___ trois solutions de financement.","on a","on a|on n'a","Le sens est positif."],
+["___ rien à reprocher à ce fournisseur.","on n'a","on a|on n'a","« rien » : négation."],
+["___ analysé le bilan avant de décider.","on a","on a|on n'a","Le sens est positif."]
+]},
+{id:"nb",titre:"vingt, cent, mille",astuce:"« vingt » et « cent » prennent un s s'ils sont multipliés ET ne sont pas suivis d'un autre nombre (quatre-vingts, deux cents ; mais quatre-vingt-trois, deux cent trente). « mille » est toujours invariable.",items:[
+["L'entreprise emploie quatre-___ salariés.","vingts","vingt|vingts","Multiplié (4 × 20) et non suivi d'un nombre."],
+["L'usine compte quatre-___-trois salariés.","vingt","vingt|vingts","Suivi d'un autre nombre : pas de s."],
+["Le chiffre d'affaires atteint deux ___ mille euros.","cent","cent|cents","« cent » est suivi de « mille » : pas de s."],
+["L'association compte trois ___ adhérents.","cents","cent|cents","Multiplié (3 × 100) et non suivi d'un nombre."],
+["Le coût de production est de deux ___ trente euros.","cent","cent|cents","Suivi d'un autre nombre : pas de s."],
+["Cette entreprise emploie trois ___ salariés.","mille","mille|milles","« mille » est invariable."],
+["Le stock est de six ___ unités.","cents","cent|cents","Multiplié (6 × 100) et non suivi d'un nombre."],
+["Le prix de revient est de ___ vingt euros.","cent","cent|cents","Non multiplié : pas de s."],
+["L'entreprise vend huit ___ produits par an.","mille","mille|milles","« mille » est invariable."],
+["La production atteint deux ___ unités.","cents","cent|cents","Multiplié (2 × 100) et non suivi d'un nombre."],
+["L'association a organisé quatre-___ ateliers.","vingts","vingt|vingts","Multiplié (4 × 20) et non suivi d'un nombre."],
+["Le chiffre d'affaires s'élève à neuf ___ euros.","cents","cent|cents","Multiplié (9 × 100) et non suivi d'un nombre."]
+]},
+{id:"sv",titre:"Accord du verbe avec son sujet",astuce:"Repère le sujet (pose la question « qui est-ce qui ? ») : le verbe s'accorde avec lui, pas avec le mot le plus proche.",items:[
+["Les salariés de l'entreprise ___ une formation.","reçoivent","reçoit|reçoivent","Sujet : « les salariés » (pluriel)."],
+["Le choix des fournisseurs ___ la qualité du produit.","détermine","détermine|déterminent","Sujet : « le choix » (singulier)."],
+["La direction et les salariés ___ des intérêts parfois divergents.","ont","a|ont","Deux sujets reliés par « et » : pluriel."],
+["Le service qualité, composé de cinq personnes, ___ les produits.","contrôle","contrôle|contrôlent","Sujet : « le service » (singulier)."],
+["Les ressources que l'entreprise ___ sont limitées.","possède","possède|possèdent","Sujet de « possède » : « l'entreprise »."],
+["Les innovations qui ___ dans cette entreprise améliorent la productivité.","apparaissent","apparaît|apparaissent","« qui » reprend « les innovations » (pluriel)."],
+["Chacun des salariés ___ concerné.","est","est|sont","Sujet : « chacun » (singulier)."],
+["Les clients, que le service marketing ___, expriment des attentes nouvelles.","étudie","étudie|étudient","Sujet de « étudie » : « le service marketing »."],
+["Les objectifs de l'organisation ___ clairement définis.","sont","est|sont","Sujet : « les objectifs » (pluriel)."],
+["Le numérique et l'intelligence artificielle ___ les processus.","transforment","transforme|transforment","Deux sujets reliés par « et » : pluriel."],
+["La plupart des entreprises ___ le numérique.","utilisent","utilise|utilisent","Après « la plupart de », le verbe se met au pluriel."],
+["Chaque année, l'entreprise ___ son bilan.","publie","publie|publient","Sujet : « l'entreprise » (singulier)."],
+["Dans ce secteur, peu d'entreprises ___ rentables.","sont","est|sont","Après « peu de », le verbe se met au pluriel."]
+]},
+{id:"adj",titre:"Accord des adjectifs qualificatifs",astuce:"L'adjectif s'accorde en genre et en nombre avec le nom auquel il se rapporte.",items:[
+["Les ressources financières sont ___.","limitées","limité|limitées|limités|limitée","« ressources » : féminin pluriel."],
+["Une organisation ___ répond aux attentes de la société.","responsable","responsable|responsables","« organisation » : singulier ; « responsable » ne varie pas au féminin."],
+["Les salariés sont ___ de leur travail.","satisfaits","satisfait|satisfaits|satisfaite|satisfaites","« salariés » : masculin pluriel."],
+["La production est ___ et de bonne qualité.","flexible","flexible|flexibles","« production » : singulier."],
+["Les entreprises ___ investissent dans le numérique.","innovantes","innovant|innovantes|innovants|innovante","« entreprises » : féminin pluriel."],
+["Cette stratégie est ___ pour l'entreprise.","avantageuse","avantageux|avantageuse|avantageuses","« stratégie » : féminin singulier."],
+["Des prix ___ attirent les clients.","compétitifs","compétitif|compétitifs|compétitive|compétitives","« prix » : masculin pluriel."],
+["La performance ___ prend en compte trois dimensions.","globale","global|globale|globales|globaux","« performance » : féminin singulier."],
+["Les données ___ sont protégées.","personnelles","personnel|personnelle|personnels|personnelles","« données » : féminin pluriel."],
+["Des décisions ___ engagent l'entreprise à long terme.","stratégiques","stratégique|stratégiques","« décisions » : pluriel."],
+["Les coûts ___ ne dépendent pas de l'activité.","fixes","fixe|fixes","« coûts » : pluriel."],
+["Un client ___ revient plus souvent.","fidèle","fidèle|fidèles","« client » : singulier."],
+["Les nouveaux modes de consommation sont ___ de l'environnement.","respectueux","respectueux|respectueuse|respectueuses","« modes » : masculin pluriel (respectueux ne change pas)."]
+]},
+{id:"er",titre:"é ou er : participe passé, adjectif ou infinitif",astuce:"Remplace par « vendre » ou « prendre » : si ça marche, c'est l'infinitif en -er. Sinon, c'est un participe ou un adjectif en -é, qui s'accorde (é, ée, és, ées).",items:[
+["L'entreprise a ___ d'investir dans de nouvelles machines.","décidé","décidé|décider","« a vendu » : participe passé en -é."],
+["Elle cherche à ___ la qualité de ses produits.","améliorer","améliorer|amélioré","« à vendre » est possible : infinitif en -er."],
+["Les salariés ont ___ une réunion.","organisé","organisé|organiser","« ont vendu » : participe passé en -é."],
+["Pour ___ la productivité, l'entreprise automatise.","augmenter","augmenter|augmenté","« pour vendre » est possible : infinitif."],
+["Une production bien ___ réduit les coûts.","organisée","organisée|organiser|organisé|organisées","Adjectif qui s'accorde avec « production » (féminin singulier)."],
+["Les produits ___ en France sont plus chers.","fabriqués","fabriqués|fabriquer|fabriqué","Participe qui s'accorde avec « produits » (masculin pluriel)."],
+["Il faut ___ les besoins des clients avant de produire.","analyser","analyser|analysé|analysés","« il faut vendre » est possible : infinitif."],
+["L'objectif ___ par la direction est ambitieux.","fixé","fixé|fixer|fixés|fixée","Participe qui s'accorde avec « objectif » (masculin singulier)."],
+["Les ressources ___ par l'entreprise sont limitées.","mobilisées","mobilisées|mobiliser|mobilisés|mobilisée","Participe qui s'accorde avec « ressources » (féminin pluriel)."],
+["L'entreprise vient de ___ un nouveau produit.","lancer","lancer|lancé","« vient de vendre » : infinitif après « venir de »."],
+["Vous devez ___ votre réponse avant de la rendre.","rédiger","rédiger|rédigé","« devez vendre » est possible : infinitif après « devoir »."],
+["Les clients ___ par l'offre ont acheté.","intéressés","intéressés|intéresser|intéressé","Participe qui s'accorde avec « clients » (masculin pluriel)."],
+["La demande a ___ de 5 % ce trimestre.","augmenté","augmenté|augmenter","« a vendu » : participe passé avec « avoir »."]
+]},
+{id:"pc",titre:"Le passé composé",astuce:"Passé composé = auxiliaire (avoir ou être) + participe passé. Avec « être », le participe s'accorde avec le sujet. Avec « avoir », il s'accorde avec le COD seulement s'il est placé avant le verbe.",items:[
+["Les salariés ___ la formation hier.","ont suivi","ont suivi|ont suivis|sont suivi","Avec « avoir », pas d'accord : le COD est placé après."],
+["L'entreprise ___ une nouvelle machine.","a acheté","a acheté|a achetée|a acheter","Avec « avoir », COD placé après : pas d'accord."],
+["Les ressources que l'entreprise ___ sont insuffisantes.","a mobilisées","a mobilisé|a mobilisées|a mobilisée","COD « que » placé avant, qui reprend « les ressources » : accord au féminin pluriel."],
+["Elle ___ à la réunion du comité.","est venue","est venue|est venu|a venu","« venir » se conjugue avec « être » : accord avec « elle »."],
+["Les clients ___ en magasin.","sont venus","sont venus|ont venu|sont venu","« venir » avec « être » : accord avec « les clients »."],
+["Nous ___ le bilan en classe.","avons étudié","avons étudié|avons étudiée|sommes étudié","Avec « avoir », COD placé après : pas d'accord."],
+["La décision ___ à l'unanimité.","a été prise","a été prise|a été pris|a été prises","« a été » + participe accordé avec « décision » (féminin singulier)."],
+["Les salariés ___ de poste.","ont changé","ont changé|sont changés|ont changés","« changer » avec « avoir », sans COD placé avant : pas d'accord."],
+["L'équipe ___ les objectifs fixés.","a atteint","a atteint|a atteints|est atteint","Avec « avoir », COD placé après : pas d'accord."],
+["Elles ___ les résultats aux actionnaires.","ont présenté","ont présenté|ont présentés|sont présenté","Avec « avoir », COD placé après : pas d'accord."],
+["La production ___ de 10 % en un an.","a augmenté","a augmenté|est augmentée|a augmentée","« augmenter » sans COD avec « avoir » : pas d'accord."],
+["Les marchandises ___ hier.","sont arrivées","sont arrivées|ont arrivé|sont arrivé","« arriver » avec « être » : accord avec « les marchandises »."],
+["Les offres que le service commercial ___ plaisent aux clients.","a conçues","a conçues|a conçu|a conçue|ont conçu","COD « que » (= les offres) placé avant : accord au féminin pluriel."]
+]}
+];
+const EC_N=10,EC_MIX=15;
+const EC={mode:"hub",id:null,qs:[],i:0,picked:null,res:[]};
+function ecShuf(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=ri(0,i);[a[i],a[j]]=[a[j],a[i]];}return a;}
+function ecCap(s,on){return on?s.charAt(0).toUpperCase()+s.slice(1):s;}
+function ecHome(){EC.mode="hub";EC.id=null;}
+function ecProg(id){return (S.prog.ecr&&S.prog.ecr[id])||null;}
+function ecStart(id){
+  let pool=[],titre;
+  if(id==="mix"){titre="Tout mélanger";EC_AT.forEach(a=>a.items.forEach(it=>pool.push({it,a})));pool=ecShuf(pool).slice(0,EC_MIX);}
+  else{const a=EC_AT.find(x=>x.id===id);titre=a.titre;pool=ecShuf(a.items.map(it=>({it,a}))).slice(0,EC_N);}
+  EC.id=id;EC.titre=titre;EC.i=0;EC.picked=null;EC.res=[];
+  EC.qs=pool.map(({it,a})=>({t:it[0],ok:it[1],opts:ecShuf(it[2].split("|")),note:it[3],astuce:a.astuce,at:a.titre}));
+  EC.mode="run";nav("ecrit");
+}
+function ecFill(q,val,cls){
+  const start=q.t.startsWith("___");
+  const txt=esc(q.t).replace("___",`<span style="${cls}">${esc(ecCap(val,start))}</span>`);
+  return txt;
+}
+function ecPick(j){
+  if(EC.picked!==null)return;
+  const q=EC.qs[EC.i],v=q.opts[j];
+  EC.picked=j;EC.res[EC.i]=(v===q.ok);
+  render();
+}
+function ecNext(){
+  if(EC.i+1<EC.qs.length){EC.i++;EC.picked=null;render();}
+  else{ecEnd();}
+}
+function ecEnd(){
+  const n=EC.qs.length,good=EC.res.filter(Boolean).length,score=Math.round(good/n*100);
+  S.prog.ecr=S.prog.ecr||{};
+  const prev=S.prog.ecr[EC.id]||{};
+  S.prog.ecr[EC.id]={best:Math.max(score,prev.best||0),last:score,n:(prev.n||0)+1,date:new Date().toLocaleDateString("fr-FR")};
+  saveProgress(S.prog);EC.mode="end";render();
+}
+function pageEcRun(){
+  const q=EC.qs[EC.i],n=EC.qs.length,answered=EC.picked!==null;
+  const pct=Math.round((EC.i+(answered?1:0))/n*100);
+  const start=q.t.startsWith("___");
+  let sentence,opts;
+  if(!answered){
+    sentence=esc(q.t).replace("___",`<span style="display:inline-block;min-width:60px;border-bottom:3px solid #1773B0;margin:0 2px">&nbsp;</span>`);
+    opts=q.opts.map((o,j)=>`<button class="btn" style="background:#F2F6F7;color:#1C2434;border:2px solid #DCE5E8;margin-top:6px;font-weight:700" onclick="ecPick(${j})">${esc(ecCap(o,start))}</button>`).join("");
+  }else{
+    const ok=EC.res[EC.i];
+    sentence=ecFill(q,q.ok,"font-weight:900;color:#2E7D5B;border-bottom:3px solid #2E7D5B");
+    opts=q.opts.map((o,j)=>{
+      const isOk=o===q.ok,isPick=j===EC.picked;
+      const bg=isOk?"#2E7D5B":isPick?"#C03221":"#DCE5E8",tx=isOk||isPick?"#fff":"#1C2434";
+      return `<button disabled class="btn" style="background:${bg};color:${tx};margin-top:6px;font-weight:700">${esc(ecCap(o,start))}</button>`;
+    }).join("");
+    opts+=`<div class="al ${ok?"al-ok":"al-ko"}" style="margin-top:10px;font-size:.8rem;line-height:1.5"><b>${ok?"Bien vu !":"Pas tout à fait."}</b> ${esc(q.note)}<div style="margin-top:6px"><b>Astuce :</b> ${esc(q.astuce)}</div></div>
+      <div style="margin-top:10px">${btn(EC.i+1<n?"Question suivante →":"Voir mes résultats 🏁","ecNext()")}</div>`;
+  }
+  return `<div class="page"><div class="hdr">
+    <button onclick="ecHome();nav('ecrit')" style="font-weight:700;color:#5C6B76">← Ateliers</button>
+    <div style="font-size:.82rem;font-weight:700">${esc(EC.titre)} · ${EC.i+1}/${n}</div><div></div>
+  </div><div class="wrap" style="padding-top:14px">
+    <div class="pbar"><div class="pfill" style="width:${pct}%;background:#1773B0"></div></div>
+    ${card(`<div style="font-size:.66rem;font-weight:700;color:#5C6B76;margin-bottom:4px">Choisis la bonne forme</div>
+      <p style="font-weight:700;font-size:1rem;line-height:1.5;margin:6px 0 10px">${sentence}</p>${opts}`,{style:"border-top:4px solid #1773B0"})}
+  </div>${bnav("plus")}</div>`;
+}
+function pageEcEnd(){
+  const n=EC.qs.length,good=EC.res.filter(Boolean).length,score=Math.round(good/n*100);
+  const wrong=EC.qs.map((q,i)=>({q,i})).filter(x=>!EC.res[x.i]);
+  const msg=score>=90?"Excellent ! Tu écris juste.":score>=70?"Bien ! Encore un peu d'entraînement.":score>=50?"À consolider : relis les astuces et recommence.":"Pas de panique : relis l'astuce de la règle, puis refais l'atelier.";
+  const list=wrong.length?`<div style="margin-top:10px;font-weight:900;font-size:.85rem">À retenir</div>`+wrong.map(({q})=>`<div class="al al-ko" style="margin-top:6px;font-size:.78rem;line-height:1.5">${ecFill(q,q.ok,"font-weight:900;text-decoration:underline")}<div style="margin-top:4px;color:#1C2434"><b>${esc(q.at)} :</b> ${esc(q.astuce)}</div></div>`).join(""):"";
+  return `<div class="page"><div class="hdr">
+    <button onclick="ecHome();nav('ecrit')" style="font-weight:700;color:#5C6B76">← Ateliers</button>
+    <div class="hdr-logo">${esc(EC.titre)}</div><div></div>
+  </div><div class="wrap" style="padding-top:14px">
+    ${card(`<div style="text-align:center"><div style="font-size:2.2rem;font-weight:900;color:${score>=70?"#2E7D5B":"#B07900"}">${good}/${n}</div>
+      <div style="font-weight:700;margin-top:4px">${msg}</div></div>${list}`,{style:"border-top:4px solid #1773B0"})}
+    <div style="display:flex;gap:8px;margin-top:12px">${btn("🔁 Rejouer","ecStart('"+EC.id+"')")}${btn("Tous les ateliers","ecHome();nav('ecrit')",{out:true,bg:"#fff",tx:"#1773B0"})}</div>
+  </div>${bnav("plus")}</div>`;
+}
+
+/* ===== TEXTES À TROUS : la question à 15 points ===== */
+/* tx : paragraphes [rôle, texte avec {0}{1}…] ; b : [bonne réponse, "distracteurs séparés par |"] */
+const EC_TX=[
+{id:"x1",p:"P1",rub:"r1",titre:"Valeur et parties prenantes",q:"En une quinzaine de lignes, à l'aide de vos connaissances et en vous inspirant d'exemples d'organisations dont celui de Fruits Péi, montrer que l'organisation crée de la valeur pour ses parties prenantes.",
+ctx:"« Fruits Péi » est une société commerciale réunionnaise fictive qui transforme des fruits locaux en jus. Elle emploie 25 salariés et achète ses fruits à des agriculteurs de l'île.",
+tx:[["Cadrage","Fruits Péi est une société commerciale dont la finalité principale est {0}. Elle {1} de la valeur lorsque son offre répond à un besoin, et cette valeur profite à plusieurs parties prenantes."],
+["Définition","Les parties prenantes sont les {2} ou les groupes qui sont concernés par l'activité de l'organisation ou qui peuvent l'influencer. On distingue les parties prenantes {3} (salariés, dirigeants, associés) et les parties prenantes externes (clients, fournisseurs, État)."],
+["Idée développée 1","{4}, les clients bénéficient d'une valeur perçue : ils achètent un jus de qualité, produit localement, qui correspond à leurs attentes."],
+["Idée développée 2","{5}, les salariés reçoivent un salaire et les agriculteurs des revenus réguliers : la valeur créée est donc {6} entre plusieurs acteurs."],
+["Conclusion","Ainsi, l'organisation ne crée pas de valeur {7} pour ses clients : cette valeur est partagée, ce qui suppose des arbitrages entre des attentes parfois divergentes."]],
+b:[["économique","sociale|politique|culturelle"],["crée","créent|créer|créée"],["individus","marchés|produits|bilans"],["internes","financières|publiques|commerciales"],["D'une part","En conclusion|Cependant|Sinon"],["D'autre part","Pour conclure|Néanmoins|Sinon"],["partagée","partagé|partager|partagées"],["seulement","jamais|toujours|rarement"]]},
+
+{id:"x2",p:"P1",rub:"r1",titre:"Marché et étude de marché",q:"En une quinzaine de lignes, à l'aide de vos connaissances et en vous inspirant d'exemples d'organisations dont celui de Bulles Péi, montrer que l'étude de marché aide une organisation à décider de lancer une nouvelle offre.",
+ctx:"« Bulles Péi », PME réunionnaise fictive, hésite à lancer une boisson pétillante sans sucre ajouté.",
+tx:[["Cadrage","Avant de lancer une offre, l'organisation doit connaître son {0}, c'est-à-dire le lieu de rencontre entre l'offre des entreprises et la {1} des consommateurs."],
+["Définition","Le besoin est un sentiment de manque ; il devient une demande lorsqu'il est {2} et que le consommateur a les moyens de l'acheter. Un besoin non exprimé constitue une {3} pour l'entreprise qui sait le détecter."],
+["Idée développée 1","{4}, l'enquête quantitative, menée par questionnaire auprès d'un grand échantillon, permet de {5} les résultats en pourcentages et de mesurer par exemple l'intention d'achat."],
+["Idée développée 2","{6}, l'enquête qualitative (entretiens, groupes de discussion) permet de comprendre les motivations et les freins des consommateurs, que les chiffres {7} pas toujours."],
+["Conclusion","L'étude de marché {8} donc les décisions sur l'offre (produit, prix, distribution, communication), même si elle ne supprime pas totalement le risque d'échec."]],
+b:[["marché","bilan|résultat|stock"],["demande","offre|production|trésorerie"],["exprimé","supprimé|calculé|financé"],["opportunité","menace|faiblesse|charge"],["Tout d'abord","En revanche|En définitive|Pourtant"],["chiffrer","ressentir|imaginer|supprimer"],["Ensuite","Pour conclure|Alors que|Sinon"],["n'expliquent","n'explique|ne expliquent|expliquent"],["éclaire","éclairent|éclairer|éclairé"]]},
+
+{id:"x3",p:"P1",rub:"r1",titre:"Données, information et big data",q:"En une quinzaine de lignes, à l'aide de vos connaissances et en vous inspirant d'exemples d'organisations dont celui de la chaîne de supermarchés, montrer que l'exploitation du big data est un enjeu majeur pour les entreprises.",
+ctx:"Une chaîne de supermarchés fictive collecte les achats de ses clients grâce à sa carte de fidélité.",
+tx:[["Cadrage","Le big data désigne des {0} très volumineuses, produites en continu et sous des formes variées, que les outils classiques ne peuvent pas traiter."],
+["Définition","Une donnée est un élément brut ; elle devient une {1} lorsqu'elle est mise en contexte et traitée, puis une connaissance quand l'utilisateur sait l'{2} pour décider."],
+["Idée développée 1","{3}, l'exploitation des données permet de mieux connaître les clients (habitudes d'achat, panier moyen, préférences) et de personnaliser les offres."],
+["Idée développée 2","{4}, elle permet d'anticiper la demande et d'optimiser les stocks, ce qui {5} les coûts et améliore la performance financière."],
+["Limite","{6}, la collecte de données personnelles doit respecter le RGPD : l'entreprise doit informer les clients et {7} leurs données."],
+["Conclusion","Le big data est donc un enjeu majeur, car il {8} un avantage concurrentiel à l'entreprise qui sait l'exploiter dans le respect de la réglementation."]],
+b:[["données","charges|stocks|immobilisations"],["information","immobilisation|marge|dette"],["exploiter","exploité|exploitée|exploités"],["Premièrement","Pour terminer|Cependant|À l'inverse"],["Deuxièmement","Cependant|Toutefois|À l'inverse"],["réduit","réduire|réduits|réduite"],["Toutefois","Pour commencer|Par exemple|Ainsi"],["protéger","protégé|protégés|protégée"],["procure","procurent|procurer|procuré"]]},
+
+{id:"x4",p:"P1",rub:"r2",titre:"Innovation et avantage concurrentiel",q:"En une quinzaine de lignes, à l'aide de vos connaissances et en vous inspirant d'exemples d'organisations dont celui de Savon Péi, montrer que l'innovation permet à une entreprise de se constituer un avantage concurrentiel.",
+ctx:"« Savon Péi », PME fictive, a lancé un savon solide dans un emballage sans plastique.",
+tx:[["Cadrage","Une innovation est une nouveauté (produit, service, procédé, organisation) {0} sur le marché ou dans l'entreprise. L'innovation de {1} concerne l'offre elle-même."],
+["Définition","Un avantage concurrentiel est un atout qui permet à l'entreprise de {2} ses concurrents durablement, par exemple grâce à la différenciation ou à la maîtrise des coûts."],
+["Idée développée 1","{3}, l'emballage sans plastique différencie le savon : le client perçoit une valeur supérieure et accepte de payer un prix plus {4}."],
+["Idée développée 2","{5}, une innovation de procédé peut réduire les coûts de production ; l'entreprise {6} alors une stratégie de domination par les coûts."],
+["Conclusion","Cependant, l'avantage obtenu {7} souvent temporaire, car les concurrents peuvent imiter l'innovation ; l'entreprise doit donc innover {8}."]],
+b:[["introduite","introduire|introduit|introduites"],["produit","procédé|marché|prix"],["surpasser","surpassé|surpassés|surpassée"],["D'abord","En conclusion|Néanmoins|Sinon"],["élevé","élevés|élever|élevée"],["Ensuite","Pour conclure|En revanche|Sinon"],["adopte","adoptent|adopter|adopté"],["est","et|es|ait"],["continuellement","jamais|rarement|difficilement"]]},
+
+{id:"x5",k:"calc",p:"P1",rub:"r2",titre:"Analyser un modèle économique",q:"Calculer la valeur captée par Péi Fit chaque mois, puis analyser son modèle économique (proposition de valeur, revenus, rentabilité). Commenter les résultats.",
+ctx:"« Péi Fit » est une application fictive de coaching sportif vendue par abonnement : 9 € par mois. Coût moyen par abonné : 6 € par mois. Nombre d'abonnés : 40 000.",
+tx:[["Cadrage","Un modèle économique décrit comment une organisation {0} de la valeur et comment elle la {1} sous forme de revenus."],
+["Proposition de valeur","La proposition de valeur de Péi Fit est de permettre à ses clients de s'entraîner {2} et à tout moment, sans se déplacer en salle."],
+["Revenus","Le modèle repose sur l'{3} : le client verse un montant régulier pour accéder au service, ce qui assure à l'entreprise des revenus {4}."],
+["Valeur captée","La valeur captée correspond aux revenus moins les coûts : (9 € − 6 €) × 40 000 abonnés = {5} € par mois."],
+["Conclusion","Ce modèle est {6}, puisque les revenus {7} les coûts. Pour créer davantage de valeur, l'entreprise peut augmenter le nombre d'abonnés ou réduire ses coûts."]],
+b:[["crée","crées|créer|créé"],["capte","captes|capter|capté"],["partout","jamais|rarement|ailleurs"],["abonnement","investissement|actionnariat|amortissement"],["prévisibles","prévisible|prévoir|prévu"],["120 000","360 000|240 000|15 000"],["rentable","déficitaire|gratuit|saisonnier"],["dépassent","dépasse|dépasser|dépassé"]]},
+
+{id:"x6",k:"calc",p:"P1",rub:"r5",titre:"Apprécier l'équilibre financier",q:"Calculer la trésorerie nette de l'entreprise, puis commenter son équilibre financier.",
+ctx:"Données de l'entreprise : FRNG = 120 000 € ; BFR = 90 000 €. Trésorerie nette = FRNG − BFR.",
+tx:[["Cadrage","L'équilibre financier d'une entreprise {0} atteint lorsque ses ressources stables financent ses emplois stables et une partie du cycle d'exploitation."],
+["Définition","Le fonds de roulement net global (FRNG) est la différence entre les ressources {1} et les emplois stables ; le besoin en fonds de roulement (BFR) correspond au {2} financier généré par le cycle d'exploitation."],
+["Calcul","Ici, la trésorerie nette est égale à FRNG − BFR, soit 120 000 − 90 000 = {3} €."],
+["Interprétation","Le FRNG {4} supérieur au BFR : la trésorerie nette est positive, l'entreprise peut donc régler ses dettes à court terme sans {5} à des concours bancaires."],
+["Levier","Si l'entreprise {6} les délais accordés à ses clients, son BFR diminuerait et sa trésorerie s'améliorerait encore."],
+["Conclusion","La situation financière est donc {7}, mais elle doit être suivie dans le temps."]],
+b:[["est","et|es|ait"],["stables","variables|courantes|bancaires"],["décalage","dividende|bénéfice|capital"],["30 000","210 000|−30 000|90 000"],["est","et|es|ait"],["recourir","recouru|recourt|recouvrir"],["réduisait","réduisez|réduire|réduit"],["saine","saint|sain|seine"]]},
+
+{id:"x7",p:"P1",rub:"r5",titre:"Justifier un mode de financement",q:"En une quinzaine de lignes, à l'aide de vos connaissances et en vous inspirant d'exemples d'organisations dont celui de cette PME, justifier le choix d'un mode de financement pour un investissement de 80 000 €.",
+ctx:"Une PME fictive veut acheter une machine de 80 000 €. Elle peut autofinancer 20 000 € et solliciter un emprunt bancaire sur 5 ans.",
+tx:[["Cadrage","Un investissement est une dépense destinée à acquérir des {0} qui serviront durablement à l'activité ; ici, la machine est une immobilisation {1}."],
+["Solutions","L'entreprise peut recourir à l'{2}, en utilisant ses bénéfices mis en réserve, ou à l'{3}, en s'adressant à une banque."],
+["Idée développée 1","{4}, l'autofinancement préserve l'indépendance de l'entreprise et n'engendre aucun {5}, mais 20 000 € ne suffisent pas à couvrir la dépense."],
+["Idée développée 2","{6}, l'emprunt permet de financer le reste (60 000 €) et d'étaler la dépense, mais il augmente l'endettement et oblige à {7} des intérêts."],
+["Conclusion","Il est donc préférable de {8} les deux solutions : 20 000 € d'autofinancement et un emprunt de 60 000 €."]],
+b:[["immobilisations","stocks|créances|dettes"],["corporelle","incorporelle|financière|fiscale"],["autofinancement","actionnariat|amortissement|escompte"],["emprunt","épargne|apport|achat"],["D'un côté","Pour conclure|Autrement dit|Donc"],["intérêt","investissement|dividende|chiffre d'affaires"],["D'un autre côté","Pour conclure|Tout d'abord|Par conséquent"],["verser","versé|versés|versée"],["combiner","combiné|combinée|combinés"]]},
+
+{id:"x8",p:"P1",rub:"r4",titre:"La GEPP et la performance globale",q:"En une quinzaine de lignes, à l'aide de vos connaissances et en vous inspirant d'exemples d'organisations dont celui de la clinique, montrer en quoi la GEPP contribue à la performance globale de l'organisation.",
+ctx:"Une clinique fictive anticipe le départ à la retraite de 12 infirmiers dans cinq ans et le développement de la télémédecine.",
+tx:[["Cadrage","La gestion des emplois et des parcours professionnels (GEPP) consiste à {0} les besoins en emplois et en compétences de l'organisation et à y {1}."],
+["Définition","La performance globale associe la performance {2}, la performance sociale et la performance environnementale."],
+["Idée développée 1","{3}, en prévoyant les départs et les besoins, la clinique {4} recruter ou former à temps, ce qui évite les pénuries de personnel et préserve la qualité des soins."],
+["Idée développée 2","{5}, la formation développe les compétences des salariés et leur offre une évolution de carrière, ce qui {6} leur motivation et réduit le turnover."],
+["Limite","Cependant, la GEPP représente un {7} (budget de formation, temps consacré) et suppose un dialogue avec les représentants du personnel."],
+["Conclusion","La GEPP contribue donc à la performance {8} : elle sécurise la performance financière tout en améliorant la performance sociale."]],
+b:[["anticiper","anticipé|anticipés|anticipées"],["répondre","répondu|répondue|répondres"],["financière","financier|financières|financiers"],["D'une part","En conclusion|Toutefois|À l'inverse"],["peut","peu|peux|peuvent"],["D'autre part","Pour terminer|Néanmoins|Sinon"],["renforce","renforcent|renforcer|renforcé"],["coût","cou|coup|coude"],["globale","global|globales|globaux"]]},
+
+{id:"x9",p:"P1",rub:"r6",titre:"La qualité, enjeu concurrentiel",q:"En une quinzaine de lignes, à l'aide de vos connaissances et en vous inspirant d'exemples d'organisations dont celui du fabricant de meubles, montrer que la qualité est un enjeu concurrentiel pour l'entreprise.",
+ctx:"Un fabricant fictif de meubles en bois local dispose d'une certification et d'un contrôle qualité à chaque étape de fabrication.",
+tx:[["Cadrage","La qualité est l'aptitude d'un produit ou d'un service à {0} les attentes des clients et à respecter les normes en vigueur."],
+["Définition","Un enjeu concurrentiel est un élément sur lequel l'entreprise {1} se différencier de ses concurrents et attirer les clients."],
+["Idée développée 1","{2}, un produit de qualité renforce la valeur perçue : le client accepte {3} un prix plus élevé et devient plus fidèle."],
+["Idée développée 2","{4}, la qualité réduit les coûts de non-qualité (retours, réparations, réclamations) : le contrôle {5} les défauts avant la vente."],
+["Amélioration","L'amélioration continue, qui consiste à {6} régulièrement les processus, permet de maintenir cet avantage dans le temps."],
+["Conclusion","La qualité est donc un {7} concurrentiel, à condition que son coût {8} maîtrisé."]],
+b:[["satisfaire","satisfait|satisfaits|satisfaite"],["peut","peu|peux|peuvent"],["Premièrement","Pour conclure|Cependant|Sinon"],["de payer","de payé|à payé|de payée"],["Deuxièmement","En conclusion|Néanmoins|Pour terminer"],["détecte","détectent|détecter|détecté"],["corriger","corrigé|corrigés|corrigée"],["enjeu","enjeux|jeux|jeu"],["soit","soient|est|sera"]]},
+
+{id:"x10",k:"calc",p:"P1",rub:"r6",titre:"Innovation de procédé et productivité",q:"Calculer l'évolution de la productivité du travail, puis montrer que l'innovation de procédé améliore la performance de l'entreprise.",
+ctx:"Un atelier fictif de découpe a acquis un robot de découpe numérique. Avant : 50 pièces par heure et par salarié. Après : 80 pièces par heure et par salarié.",
+tx:[["Cadrage","Une innovation de {0} est une nouveauté qui modifie la façon de produire ; elle peut porter sur les machines, les méthodes ou l'organisation du travail."],
+["Définition","La productivité du travail est le rapport entre la production obtenue et la quantité de {1} utilisée, ici le nombre d'heures travaillées."],
+["Calcul","Avant l'innovation, un salarié réalisait 50 pièces par heure ; après, il en réalise 80. La productivité du travail a donc augmenté de {2} %."],
+["Idée développée 1","{3} cette hausse, l'entreprise produit davantage avec les mêmes ressources : son coût de production unitaire {4} et sa marge s'améliore."],
+["Idée développée 2","{5}, le robot permet de changer rapidement de modèle de pièce : la production devient plus {6}, ce qui facilite l'adaptation à la demande."],
+["Conclusion","Toutefois, cette innovation exige un investissement et la formation des salariés. L'innovation de procédé est donc un levier de productivité, {7} elle doit être financièrement {8}."]],
+b:[["procédé","produit|marché|prix"],["travail","capital|stock|crédit"],["60","30|37,5|160"],["Grâce à","À cause de|Malgré|Sans"],["diminue","diminuent|diminuer|diminué"],["De plus","Pour conclure|En revanche|Sinon"],["flexible","flexibles|flexibilité|flexiblement"],["mais","mets|mes|met"],["rentable","rentables|rentabilité|rentablement"]]},
+
+{id:"x11",p:"P1",rub:"r7",titre:"Pourquoi contrôler les coûts ?",q:"En une quinzaine de lignes, à l'aide de vos connaissances et en vous inspirant d'exemples d'organisations dont celui de l'atelier de confection, montrer que le contrôle des coûts est indispensable à la performance de l'entreprise.",
+ctx:"Un atelier de confection fictif fabrique deux produits (des robes et des chemises). Il doit répartir ses charges directes et indirectes entre les deux.",
+tx:[["Cadrage","Le coût d'un produit est la somme des {0} nécessaires pour le produire et le vendre. Le coût complet inclut les charges {1} et les charges indirectes."],
+["Définition","Une charge directe est affectée directement à un produit, tandis qu'une charge indirecte {2} d'abord être répartie entre les produits à l'aide d'un tableau de répartition."],
+["Idée développée 1","{3}, calculer le coût de revient permet de fixer un prix de vente supérieur au coût et de dégager une {4} sur chaque produit."],
+["Idée développée 2","{5}, la marge sur coût spécifique (MSCS) mesure ce que chaque produit {6} à la couverture des charges fixes communes et aide à décider de le maintenir ou de l'abandonner."],
+["Idée développée 3","{7}, le développement durable influence les coûts : le recyclage des déchets ou la loi AGEC peuvent {8} certaines charges tout en réduisant l'impact environnemental."],
+["Conclusion","Le contrôle des coûts éclaire donc les décisions de prix et de gamme, et soutient la performance de l'entreprise."]],
+b:[["charges","produits|capitaux|recettes"],["directes","directs|directe|direct"],["doit","doigt|dois|doivent"],["Premièrement","Pour conclure|Cependant|Sinon"],["marge","marche|marché|charge"],["Deuxièmement","En revanche|Pour terminer|À l'inverse"],["apporte","apportent|apporter|apporté"],["Par ailleurs","En conclusion|Sinon|Néanmoins"],["modifier","modifié|modifiés|modifiée"]]},
+
+{id:"x12",p:"P1",rub:"r8",titre:"Données, IA et avantage concurrentiel",q:"En une quinzaine de lignes, à l'aide de vos connaissances et en vous inspirant d'exemples d'organisations dont celui du fabricant de vélos électriques, montrer que l'exploitation des données et le recours à l'intelligence artificielle contribuent à l'avantage concurrentiel d'une entreprise.",
+ctx:"Un fabricant fictif de vélos électriques équipe ses vélos de capteurs et utilise une intelligence artificielle (IA) pour prévoir les pannes.",
+tx:[["Cadrage (avantage)","Un avantage concurrentiel est un atout qui place l'entreprise dans une position {0} à celle de ses concurrents ; l'exploitation des données par l'IA peut en constituer un."],
+["Moyen 1","{1}, l'IA analyse les données issues des capteurs pour prévoir les pannes ; l'entreprise peut ainsi {2} ses clients avant la défaillance, ce qui améliore la qualité du service."],
+["Moyen 2","{3}, ces données permettent de {4} la production : l'entreprise adapte ses volumes à la demande et {5} les stocks inutiles."],
+["Limite","{6}, ces outils {7} un investissement, des compétences numériques et la protection des données personnelles."],
+["Conclusion","L'exploitation des données et l'IA {8} donc un avantage concurrentiel durable à l'entreprise qui les maîtrise."]],
+b:[["supérieure","inférieure|identique|nulle"],["Premièrement","Pour conclure|Cependant|À l'inverse"],["prévenir","prévenu|prévenus|prévenue"],["Deuxièmement","En résumé|Cependant|Pourtant"],["planifier","planifié|planifiés|planifiée"],["évite","évitent|éviter|évité"],["Toutefois","Premièrement|Ainsi|Pour commencer"],["nécessitent","nécessite|nécessiter|nécessité"],["procurent","procure|procurer|procuré"]]},
+
+{id:"x13",p:"P1",rub:"r9",titre:"Division du travail et polyvalence",q:"En une quinzaine de lignes, à l'aide de vos connaissances et en vous inspirant d'exemples d'organisations dont celui de l'entreprise de logistique, montrer que la division du travail et la polyvalence sont deux modes complémentaires d'organisation du travail.",
+ctx:"Une entreprise fictive de logistique organise son activité autour de trois postes : réception, préparation des commandes et expédition.",
+tx:[["Cadrage","La division du travail consiste à répartir les tâches entre les salariés. Elle est {0} lorsque les tâches sont réparties entre postes de même niveau, et verticale lorsqu'on sépare la conception, l'exécution et le contrôle."],
+["Idée développée 1","{1}, la spécialisation des salariés sur un poste augmente la productivité : chacun {2} mieux sa tâche et gagne du temps."],
+["Limite","Cependant, les tâches répétitives {3} lasser les salariés et rendent l'organisation rigide en cas d'absence."],
+["Idée développée 2","{4}, la polyvalence consiste à former les salariés à plusieurs postes ; elle rend l'entreprise plus {5} et permet de remplacer un salarié absent. Elle {6} toutefois un effort de formation."],
+["Conclusion","Les deux modes sont donc {7} : l'entreprise combine la spécialisation, pour la productivité, et la polyvalence, pour la {8}."]],
+b:[["horizontale","diagonale|hiérarchique|circulaire"],["D'une part","En conclusion|Sinon|Mais"],["maîtrise","maîtrisent|maîtriser|maîtrisé"],["peuvent","peut|peu|peux"],["D'autre part","Pour conclure|Néanmoins|Sinon"],["flexible","flexibles|flexibilité|flexion"],["demande","demandent|demander|demandé"],["complémentaires","complémentaire|complémentairement|compliments"],["flexibilité","flexible|flexibles|flexibilités"]]},
+
+{id:"x14",p:"P1",rub:"r6",titre:"La logistique, source de création de valeur",q:"En une quinzaine de lignes, à l'aide de vos connaissances et en vous inspirant d'exemples d'organisations dont celui du distributeur de produits frais, montrer que la logistique contribue à la création de valeur.",
+ctx:"Un distributeur fictif de produits frais à La Réunion importe une partie de ses produits par bateau et gère ses stocks en flux tendus.",
+tx:[["Cadrage","La logistique regroupe l'ensemble des activités qui permettent de {0} le bon produit, au bon endroit, au bon moment et au meilleur coût."],
+["Définition","La supply chain, ou chaîne logistique, est l'ensemble des {1} de produits, d'informations et d'argent entre les fournisseurs, l'entreprise et les clients."],
+["Idée développée 1","{2}, la gestion en flux tendus réduit les stocks et les coûts de stockage, mais elle {3} des livraisons très fiables."],
+["Idée développée 2","{4}, des produits livrés rapidement et en bon état augmentent la satisfaction : la valeur perçue par le client {5} donc, ce qui favorise la fidélisation."],
+["Limite","À La Réunion, l'insularité {6} les délais d'approvisionnement ; l'entreprise doit donc {7} des stocks de sécurité."],
+["Conclusion","La logistique crée donc de la valeur en réduisant les coûts et en améliorant le {8} rendu au client."]],
+b:[["livrer","livré|livrée|livrés"],["flux","fluxs|flus|flou"],["Premièrement","Pour conclure|Néanmoins|Sinon"],["exige","exigent|exiger|exigé"],["Deuxièmement","En résumé|Toutefois|Sinon"],["augmente","augmentent|augmenter|augmenté"],["allonge","allongent|allonger|allongé"],["conserver","conservé|conservée|conservés"],["service","services|servir|servi"]]},
+
+{id:"x15",k:"calc",p:"P1",rub:"r11",titre:"Mesurer la performance : indicateurs et taux d'évolution",q:"Calculer les taux d'évolution du chiffre d'affaires et du résultat net entre 2025 et 2026, puis commenter les résultats.",
+ctx:"Chiffre d'affaires : 400 000 € en 2025 et 460 000 € en 2026. Résultat net : 20 000 € en 2025 et 18 000 € en 2026.",
+tx:[["Cadrage","La performance d'une organisation est sa capacité à atteindre ses objectifs ; elle se mesure à l'aide d'{0}, par exemple le chiffre d'affaires et le résultat net."],
+["Calcul 1","Le taux d'évolution du chiffre d'affaires est égal à (valeur finale − valeur initiale) ÷ valeur initiale × 100, soit (460 000 − 400 000) ÷ 400 000 × 100 = {1} %."],
+["Calcul 2","Le résultat net passe de 20 000 € à 18 000 € : le taux d'évolution est de {2} %."],
+["Interprétation","Le chiffre d'affaires {3} de 15 % alors que le résultat net {4} de 10 %. Cela signifie que la croissance des ventes ne s'est pas accompagnée d'une hausse du résultat : les charges ont progressé {5} vite que le chiffre d'affaires."],
+["Conclusion","La performance commerciale est donc {6}, mais la performance financière {7} ; l'entreprise doit maîtriser ses {8}."]],
+b:[["indicateurs","indicateur|indicatrices|indicatifs"],["15","13|60|87"],["− 10","10|− 11,1|− 2 000"],["augmente","diminue|stagne|disparaît"],["diminue","augmente|stagne|double"],["plus","moins|aussi|si"],["bonne","bon|bons|bonnes"],["se dégrade","se dégradent|dégrader|dégradé"],["charges","chargés|chargeurs|marges"]]},
+{id:"x16",p:"P1",rub:"r4",titre:"GPEC et transition numérique",q:"En une quinzaine de lignes, à l'aide de vos connaissances et en vous inspirant d'exemples d'organisations dont celui de Maison Lagon, montrer que l'organisation doit mettre en œuvre une gestion prévisionnelle des emplois et des compétences (GPEC) pour accompagner sa transition numérique.",
+ctx:"« Maison Lagon » est une entreprise fictive de vente d'objets de décoration. Elle ouvre un site marchand et installe un PGI. Les salariés de l'accueil et de la logistique devront changer de métier ou acquérir de nouvelles compétences.",
+tx:[["Cadrage","La transition numérique transforme les métiers : certains postes évoluent ou disparaissent, d'autres apparaissent. Cette transformation doit donc être {0}, ce qui est le rôle de la GPEC."],
+["Définition","La GPEC est une démarche qui consiste à comparer les {1} en emplois et en compétences de l'organisation avec ses ressources actuelles, puis à mettre en œuvre des {2} pour combler les écarts (recrutement, formation, mobilité)."],
+["Idée développée 1","{3}, l'accompagnement par la formation permet aux salariés d'acquérir de nouvelles compétences numériques (utilisation du PGI, gestion du site marchand), ce qui {4} leur employabilité et évite des licenciements."],
+["Idée développée 2","{5}, la GPEC permet d'anticiper le recrutement de compétences rares, comme un spécialiste des données ou un community manager, que l'organisation ne {6} pas en interne."],
+["Idée développée 3","{7}, elle favorise le dialogue avec les salariés : en les informant des évolutions, l'organisation limite les résistances au changement et maintient leur {8}."],
+["Conclusion","Sans GPEC, l'organisation risque un décalage entre ses compétences et ses besoins ; avec elle, la transition numérique devient un levier de performance globale."]],
+b:[["anticipée","anticipé|anticiper|anticipées"],["besoins","bénéfices|dividendes|impôts"],["actions","dettes|stocks|marges"],["D'abord","En conclusion|Cependant|Sinon"],["renforce","renforcent|renforcer|renforcé"],["Ensuite","Pour conclure|Néanmoins|Sinon"],["possède","possèdent|posséder|possédé"],["Enfin","Pourtant|En revanche|Sinon"],["motivation","motivations|motiver|motivé"]]},
+
+{id:"x17",k:"calc",p:"P1",rub:"r3",titre:"Coût de revient et prix de vente",q:"Calculer le coût de revient d'un pot de confiture de 250 g, puis retrouver le prix de vente hors taxes permettant de garantir un taux de marge de 25 % sur le coût de revient. Commenter les résultats.",
+ctx:"« Confiture Péi » est une entreprise fictive. Pour un pot de 250 g : ingrédients 1,20 € ; main-d'œuvre de fabrication 0,80 € ; emballage 0,30 € ; distribution 0,70 €. Les pots des concurrents sont vendus 3,50 € HT.",
+tx:[["Cadrage","Le coût de revient d'un produit est la somme de tous les {0} nécessaires pour le fabriquer et le distribuer."],
+["Calcul 1","Coût de revient du pot = 1,20 + 0,80 + 0,30 + 0,70 = {1} €."],
+["Calcul 2","La marge unitaire est égale au coût de revient multiplié par le taux de marge : 3,00 × 25 % = {2} €."],
+["Calcul 3","Le prix de vente hors taxes est égal au coût de revient augmenté de la marge : 3,00 + 0,75 = {3} € HT."],
+["Commentaire 1","Le prix obtenu est {4} à celui des concurrents (3,50 € HT) : l'entreprise est donc {5} chère qu'eux, ce qui peut freiner la demande."],
+["Commentaire 2","{6}, elle peut justifier cet écart par une qualité supérieure (fruits locaux), qui augmente la {7} perçue par le client, ou {8} ses coûts pour baisser son prix."]],
+b:[["coûts","prix|bénéfices|chiffres d'affaires"],["3,00","2,30|3,50|2,00"],["0,75","0,25|7,50|3,75"],["3,75","3,25|4,00|0,75"],["supérieur","inférieur|égal|identique"],["plus","moins|aussi|si"],["Cependant","Pour conclure|Premièrement|Sinon"],["valeur","valeurs|valoir|valu"],["réduire","réduit|réduite|réduits"]]},
+
+{id:"x18",p:"P1",rub:"r6",titre:"Changer de mode de production : une décision stratégique",q:"En une quinzaine de lignes, à l'aide de vos connaissances et en vous inspirant d'exemples d'organisations dont celui d'Atelier Péi, montrer que la décision de modifier son mode de production relève du management stratégique.",
+ctx:"« Atelier Péi » est un fabricant fictif de meubles. Il passe d'une production à l'unité, sur mesure, à une production en série pour répondre à une demande croissante.",
+tx:[["Cadrage","La production à l'unité fabrique un produit {0} pour chaque client, alors que la production en série fabrique des lots de produits identiques."],
+["Définition","Le management stratégique concerne les décisions qui engagent l'organisation à {1} terme, qui mobilisent des ressources importantes et qui visent à lui donner un avantage {2}."],
+["Idée développée 1","{3}, le changement de mode de production est une décision engageante : il suppose un investissement important en machines, qui ne peut pas être {4} facilement."],
+["Idée développée 2","{5}, il modifie la position de l'entreprise sur son marché : en produisant en série, elle réduit son coût unitaire grâce aux économies d'{6} et peut proposer des prix plus compétitifs."],
+["Idée développée 3","{7}, la décision engage les ressources humaines et l'organisation du travail : formation des salariés, nouveaux postes, {8} des flux de production."],
+["Conclusion","Cette décision relève donc bien du management stratégique, car elle engage durablement l'entreprise et conditionne son avantage concurrentiel."]],
+b:[["unique","standardisé|identique|répétitif"],["long","court|moyen|bref"],["concurrentiel","concurrentielle|concurrentiels|concurrents"],["D'abord","En conclusion|Sinon|Toutefois"],["remis en cause","remise en cause|remis en causes|remit en cause"],["Ensuite","Pour conclure|Néanmoins|Sinon"],["échelle","échelles|échelon|échéance"],["Enfin","Cependant|En revanche|Sinon"],["planification","planifier|planifié|planifiée"]]},
+
+{id:"x19",p:"P1",rub:"r8",titre:"Nouvelles technologies et amélioration continue de la qualité",q:"En une quinzaine de lignes, à l'aide de vos connaissances et en vous inspirant d'exemples d'organisations dont celui de Répar'Péi, montrer que les nouvelles technologies utilisées par une organisation participent à l'amélioration continue de la qualité du service rendu.",
+ctx:"« Répar'Péi » est une enseigne fictive de réparation de smartphones. Elle utilise une application de suivi des réparations et un outil d'enquêtes de satisfaction envoyées aux clients.",
+tx:[["Cadrage","L'amélioration continue consiste à {0} régulièrement les processus pour mieux satisfaire le client : on planifie, on réalise, on {1}, puis on corrige."],
+["Définition","La qualité de service est la capacité de l'organisation à répondre aux attentes du client : {2}, fiabilité, information, réactivité."],
+["Idée développée 1","{3}, l'application de suivi informe le client en temps réel de l'avancement de la réparation, ce qui {4} l'attente et améliore la transparence."],
+["Idée développée 2","{5}, l'outil d'enquêtes de satisfaction permet de {6} les points faibles du service (délais, accueil) et de les corriger rapidement."],
+["Idée développée 3","{7}, l'analyse des données de réparation permet d'anticiper les pièces les plus demandées et d'éviter les {8} de stock."],
+["Conclusion","Toutefois, ces outils exigent des investissements et des salariés formés. Ils contribuent néanmoins à une amélioration continue de la qualité du service, source de fidélisation."]],
+b:[["améliorer","amélioré|améliorés|améliorée"],["contrôle","contrôlent|contrôler|contrôlé"],["rapidité","rapides|rapidement|rapidités"],["Premièrement","En conclusion|Cependant|Sinon"],["réduit","réduisent|réduire|réduite"],["Deuxièmement","Pour conclure|Néanmoins|Sinon"],["repérer","repéré|repérés|repérée"],["Troisièmement","Pour terminer|Cependant|Sinon"],["ruptures","rupture|ruptés|rupteur"]]}
+
+];
+
+const EC_GRILLE=[
+["Orthographe","Erreurs très fréquentes, notamment sur des règles simples (accords sujet-verbe, accords dans le groupe nominal, etc.).","Erreurs fréquentes et/ou répétées (accords, conjugaison, homophones, etc.).","Erreurs ponctuelles, lexicales ou grammaticales (accords, homophones grammaticaux, etc.), mais qui ne se répètent pas de façon systématique.","Orthographe lexicale et grammaticale maîtrisée ; erreurs rares, isolées, sans caractère systématique."],
+["Syntaxe / construction des phrases","Syntaxe très défaillante : nombreuses phrases mal construites, incorrectes, incompréhensibles ou à la ponctuation inopérante.","Construction de phrases fragile : maladresses récurrentes, phrases parfois mal structurées.","Phrases globalement bien construites malgré quelques maladresses syntaxiques ponctuelles.","Phrases correctement construites, syntaxe maîtrisée voire riche (subordination, coordination, etc.)."],
+["Lexique","Le lexique, notamment celui de la discipline, est employé à mauvais escient ou très pauvre.","Le lexique, notamment celui de la discipline, est pauvre et parfois employé à mauvais escient.","Le lexique, notamment celui de la discipline, est globalement correct.","Le lexique, notamment celui de la discipline, est riche et correctement utilisé."],
+["Mise en forme et organisation de la réflexion","Le propos n'est pas organisé.","Le propos est organisé de manière peu pertinente.","Le propos est organisé de manière globalement cohérente.","Le propos est organisé de manière cohérente. Il suit un fil conducteur perceptible et pertinent."]
+];
+const EC_NIV=[["Très insuffisant","#C03221"],["Insuffisant","#B07900"],["Satisfaisant","#1773B0"],["Très satisfaisant","#2E7D5B"]];
+function ecDoneAt(){return EC_AT.filter(a=>ecProg(a.id)).length;}
+function ecDoneTx(){return EC_TX.filter(t=>ecProg("tx_"+t.id)).length;}
+function ecTxStart(id){
+  const t=EC_TX.find(x=>x.id===id);
+  EC.mode="tx";
+  EC.tx={id,sel:t.b.map(()=>""),ord:t.b.map(b=>ecShuf((b[1]+"|"+b[0]).split("|"))),checked:false};
+  nav("ecrit");
+}
+function ecTxSet(i,v){if(EC.tx&&!EC.tx.checked)EC.tx.sel[i]=v;}
+function ecTxCheck(){
+  const t=EC_TX.find(x=>x.id===EC.tx.id);
+  const n=t.b.length,good=t.b.filter((b,i)=>EC.tx.sel[i]===b[0]).length,score=Math.round(good/n*100);
+  S.prog.ecr=S.prog.ecr||{};
+  const k="tx_"+t.id,prev=S.prog.ecr[k]||{};
+  S.prog.ecr[k]={best:Math.max(score,prev.best||0),last:score,n:(prev.n||0)+1,date:new Date().toLocaleDateString("fr-FR")};
+  saveProgress(S.prog);
+  EC.tx.checked=true;EC.tx.good=good;
+  render();
+  try{window.scrollTo(0,0);}catch(e){}
+}
+function pageEcTx(){
+  const t=EC_TX.find(x=>x.id===EC.tx.id),st=EC.tx,n=t.b.length;
+  const blank=i=>{
+    const ok=t.b[i][0],v=st.sel[i];
+    if(!st.checked){
+      const opts=`<option value="">…</option>`+st.ord[i].map(o=>`<option value="${esc(o)}"${v===o?" selected":""}>${esc(o)}</option>`).join("");
+      return `<select class="ec-sel" onchange="ecTxSet(${i},this.value)">${opts}</select>`;
+    }
+    if(v===ok)return `<span style="font-weight:900;color:#2E7D5B;border-bottom:2px solid #2E7D5B">${esc(ok)}</span>`;
+    return `<span style="font-weight:900;color:#C03221;text-decoration:line-through">${esc(v||"…")}</span> <span style="font-weight:900;color:#2E7D5B;border-bottom:2px solid #2E7D5B">${esc(ok)}</span>`;
+  };
+  const paras=t.tx.map(([role,txt])=>`<div style="margin-top:10px"><span style="display:inline-block;font-size:.6rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase;background:#E3F0F8;color:#1773B0;border-radius:6px;padding:2px 7px">${esc(role)}</span>
+    <p style="font-size:.88rem;line-height:2;margin:4px 0 0">${esc(txt).replace(/\{(\d+)\}/g,(m,i)=>blank(+i))}</p></div>`).join("");
+  let res="",foot="";
+  if(st.checked){
+    const sc=Math.round(st.good/n*100);
+    res=`<div class="al ${sc>=80?"al-ok":sc>=50?"al-w":"al-ko"}" style="margin-top:12px;font-size:.82rem;line-height:1.5"><b>${st.good}/${n} bonnes réponses.</b> ${sc>=90?"Excellent : ta réponse est bien construite et bien écrite.":sc>=70?"Bien ! Relis les mots corrigés en rouge puis recommence.":"À consolider : relis le texte corrigé en entier, puis refais-le dans quelques jours."}<br><span style="font-size:.74rem">Relis maintenant le texte corrigé : repère le <b>cadrage</b>, la <b>définition</b>, les <b>idées développées</b>, reliées par des connecteurs, la <b>conclusion</b>. C'est la structure attendue pour une question à 15 points.</span></div>`;
+    foot=`<div style="display:flex;gap:8px;margin-top:12px">${btn("🔁 Refaire ce texte","ecTxStart('"+t.id+"')")}${btn("Tous les textes","ecHome();nav('ecrit')",{out:true,bg:"#fff",tx:"#1773B0"})}</div>`;
+  }else{
+    foot=`<div style="margin-top:14px">${btn("✔️ Vérifier mes réponses","ecTxCheck()")}</div>`;
+  }
+  return `<div class="page"><div class="hdr">
+    <button onclick="ecHome();nav('ecrit')" style="font-weight:700;color:#5C6B76">← Écrire juste</button>
+    <div style="font-size:.82rem;font-weight:700">Texte à trous · ${esc(t.p)}</div><div></div>
+  </div><div class="wrap" style="padding-top:14px">
+    ${card(`<div style="font-size:.64rem;font-weight:900;letter-spacing:.07em;text-transform:uppercase;color:#C03221">Question à 15 points · ${t.k==="calc"?"calculs préalables et commentaire":"rédaction en une quinzaine de lignes"}</div>
+      <div style="font-weight:900;font-size:.95rem;line-height:1.4;margin:4px 0 8px">${esc(t.q)}</div>
+      <div style="font-size:.74rem;line-height:1.5;color:#5C6B76;background:#F2F6F7;border-radius:10px;padding:8px 10px"><b>Situation :</b> ${esc(t.ctx)}</div>
+      ${st.checked?"":`<div style="font-size:.72rem;color:#5C6B76;margin-top:8px">Complète la réponse en choisissant, pour chaque trou, le mot ou le groupe de mots qui convient (vocabulaire, connecteur, orthographe).</div>`}`,{style:"border-top:4px solid #C03221"})}
+    ${card(`<div style="font-weight:900;font-size:.85rem">📝 Réponse à compléter</div>${paras}${res}${foot}`,{style:"margin-top:10px"})}
+  </div>${bnav("plus")}</div>`;
+}
+function pageEcrit(){
+  if(EC.mode==="run")return pageEcRun();
+  if(EC.mode==="end")return pageEcEnd();
+  if(EC.mode==="tx"&&EC.tx)return pageEcTx();
+  const rows=EC_AT.map(a=>{
+    const p=ecProg(a.id),b=p?p.best:null;
+    const col=b===null?"#DCE5E8":b>=80?"#2E7D5B":b>=50?"#B07900":"#C03221";
+    return `<div class="card" style="margin-bottom:8px;padding:12px 14px;border-left:4px solid ${col};cursor:pointer" onclick="ecStart('${a.id}')">
+      <div style="display:flex;align-items:center;gap:10px">
+        <div style="flex:1"><div style="font-weight:900;font-size:.88rem">${esc(a.titre)}</div>
+          <div style="font-size:.68rem;color:#5C6B76;margin-top:2px">${Math.min(EC_N,a.items.length)} questions · ${b===null?"pas encore fait":"meilleur score "+b+" %"}</div></div>
+        <div style="font-weight:900;color:#1773B0">›</div></div></div>`;
+  }).join("");
+  const txRows=EC_TX.map(t=>{
+    const p=ecProg("tx_"+t.id),b=p?p.best:null;
+    const col=b===null?"#DCE5E8":b>=80?"#2E7D5B":b>=50?"#B07900":"#C03221";
+    return `<div class="card" style="margin-bottom:8px;padding:12px 14px;border-left:4px solid ${col};cursor:pointer" onclick="ecTxStart('${t.id}')">
+      <div style="display:flex;align-items:center;gap:10px">
+        <div style="flex:1"><div style="font-weight:900;font-size:.86rem">${esc(t.titre)}</div>
+          <div style="font-size:.68rem;color:#5C6B76;margin-top:2px">${t.b.length} trous · ${b===null?"pas encore fait":"meilleur score "+b+" %"}</div></div>
+        <div style="font-weight:900;color:#C03221">›</div></div></div>`;
+  }).join("");
+  const grille=EC_GRILLE.map(g=>`<details style="border-top:1px solid #DCE5E8;padding:8px 0"><summary style="font-weight:900;font-size:.8rem;cursor:pointer">${esc(g[0])}</summary>
+    ${EC_NIV.map((n,k)=>`<div style="margin-top:6px;font-size:.74rem;line-height:1.45"><span style="display:inline-block;font-size:.62rem;font-weight:900;color:#fff;background:${n[1]};border-radius:6px;padding:1px 7px;margin-right:4px">${n[0]}</span>${esc(g[k+1])}</div>`).join("")}</details>`).join("");
+  return `<div class="page"><div class="hdr">
+    <button onclick="nav('plus')" style="font-weight:700;color:#5C6B76">← Plus</button>
+    <div class="hdr-logo">✍️ Écrire juste</div><div></div>
+  </div><div class="wrap" style="padding-top:14px">
+    ${card(`<div style="font-weight:900;font-size:1rem">Écrire juste pour l'épreuve de MSDGN</div>
+      <div style="font-size:.78rem;line-height:1.5;margin-top:6px">Une réponse de quinze lignes bien construite doit aussi être bien écrite. Tu t'entraînes ici de deux façons : en travaillant les <b>fautes les plus fréquentes</b>, puis en <b>complétant des réponses entières</b> à des questions à 15 points.</div>
+      <div style="font-size:.72rem;color:#5C6B76;margin-top:6px">${ecDoneAt()}/${EC_AT.length} ateliers · ${ecDoneTx()}/${EC_TX.length} textes à trous</div>`,{style:"border-top:4px solid #1773B0"})}
+    ${card(`<div style="font-weight:900;font-size:.9rem;margin-bottom:6px">📜 Ce que dit le BO de septembre 2026</div>
+      <div style="font-size:.76rem;line-height:1.55">
+        <b>La maîtrise de la langue est évaluée de deux façons complémentaires :</b><br>
+        <b>1.</b> <b>2 points sur 20</b> sont spécifiquement dédiés à la maîtrise des normes <b>orthographiques et syntaxiques</b>.<br>
+        <b>2.</b> L'organisation de la réflexion, la mise en forme du raisonnement, la structuration de la pensée et l'utilisation d'un <b>vocabulaire précis, riche et adapté</b> sont prises en compte dans l'évaluation de <b>l'ensemble de la copie</b>.<br><br>
+        <b>Ce que l'épreuve évalue :</b> exploiter une documentation, caractériser des situations managériales et/ou de gestion, <b>proposer, présenter et justifier</b> une solution, mettre en œuvre des méthodes et outils, et <b>montrer leur intérêt et leurs limites</b>.<br><br>
+        <b>Cadre :</b> écrit de 4 heures, noté sur 20, plusieurs dossiers de documents avec des questions. Le programme est celui de l'enseignement commun de terminale ; les notions de première peuvent être mobilisées.</div>
+      <div style="font-size:.66rem;color:#5C6B76;margin-top:8px;line-height:1.5">Source : BO spécial n° 4 du 17 septembre 2026, note de service du 11-9-2026 (NOR MENE2622652N), en vigueur à compter de la session 2027.</div>`,{style:"border-left:4px solid #2E7D5B;margin-top:12px"})}
+    ${card(`<div style="font-weight:900;font-size:.9rem;margin-bottom:2px">🧾 La grille officielle de correction de l'écrit</div>
+      <div style="font-size:.72rem;color:#5C6B76;margin-bottom:6px">Annexe de la note de service : touche un critère pour voir les quatre niveaux.</div>${grille}`,{style:"margin-top:10px"})}
+    <div style="margin:18px 0 8px;font-weight:900;font-size:1rem">🔎 Les fautes les plus fréquentes</div>
+    <div style="margin:0 0 12px">${btn("🔀 Tout mélanger ("+EC_MIX+" questions)","ecStart('mix')")}</div>
+    ${rows}
+    <div style="margin:10px 0 8px;font-weight:900;font-size:1rem">📝 Textes à trous : la question à 15 points</div>
+    <div class="al al-w" style="font-size:.76rem;line-height:1.5;margin-bottom:8px"><b>À savoir :</b> les questions à 15 points peuvent être des questions qu'il faut <b>rédiger en une quinzaine de lignes</b>, ou encore des questions qui demandent de faire des <b>calculs préalables</b> et un <b>commentaire</b>.</div>
+    <div style="font-size:.74rem;color:#5C6B76;margin-bottom:8px;line-height:1.5">Chaque texte est une réponse construite : cadrage, définition, idées développées reliées par des connecteurs, conclusion. Les consignes reprennent les formulations des sujets du baccalauréat (sessions 2023 à 2025). Dans les textes avec calculs, les résultats sont suivis de leur commentaire. Complète les trous (notions du programme, connecteurs, orthographe).</div>
+    <div style="font-size:.68rem;font-weight:900;letter-spacing:.07em;text-transform:uppercase;color:#1773B0;margin-bottom:6px">Période 1 · chapitres étudiés depuis la rentrée</div>
+    ${txRows}
+    <div style="font-size:.72rem;color:#5C6B76;margin:2px 0 14px">Les textes des périodes 2 et 3 seront ajoutés au fil de l'année.</div>
+    ${card(`<div style="font-weight:900;font-size:.85rem;margin-bottom:6px">🔁 Relis ta copie avant de la rendre</div>
+      <div style="font-size:.76rem;line-height:1.6">
+        ☐ Chaque verbe est accordé avec son sujet.<br>
+        ☐ Les adjectifs s'accordent avec leur nom.<br>
+        ☐ Je vérifie a / à, est / et, on / ont, son / sont, ces / ses.<br>
+        ☐ Je vérifie é ou er avec « vendre ».<br>
+        ☐ Mes phrases commencent par une majuscule et finissent par un point.<br>
+        ☐ Mon propos suit un fil conducteur : cadrage, définition, idées développées, conclusion.<br>
+        ☐ J'emploie le vocabulaire précis du programme.</div>`,{style:"margin-top:8px"})}
+  </div>${bnav("plus")}</div>`;
+}
+[["r10","Compléter des textes à trous : réponses à des questions à 15 points (cadrage, définition, idées développées, conclusion)"],["r20","Refaire les textes à trous et vérifier la grille de correction de l'écrit (orthographe, syntaxe, lexique, organisation)"]].forEach(([id,t])=>{const r=PL_RUB.find(x=>x.id===id);if(r)r.items.push({t:t,cov:2,go:[["✍️ Écrire juste","ecHome();nav('ecrit')"]]});});
+/* liens vers le plan de révision : un texte à trous par chapitre */
+EC_TX.forEach(t=>{const r=PL_RUB.find(x=>x.id===t.rub);if(r)r.items.push({t:"Texte à trous (question à 15 points) : "+t.titre,cov:2,go:[["📝 Compléter le texte","ecTxStart('"+t.id+"')"]]});});
+
+/* ===== INFOGRAPHIES (période 1 + rappels de Première) ===== */
+const IGX=[
+{id:"carte",g:"P1",ic:"🗺️",c:"#1773B0",bg:"#E3F0F8",titre:"La période 1 en un coup d'œil",sous:"Les 9 étapes pour créer de la valeur",
+go:[["✅ QCM Thème 1","startQcm('1.1')"],["📅 Mon plan de révision","PL.p='t1';nav('plan')"]],
+bl:[
+{t:"hero",ic:"🗺️",h:"Comment une organisation crée-t-elle de la valeur ?",p:"Neuf étapes à relier, du besoin du client jusqu'à la coordination du travail. Ce n'est pas une liste de chapitres : chaque étape alimente la suivante."},
+{t:"flow",num:1,items:[
+{ic:"🛒",h:"Comprendre le besoin et le marché",p:"Besoin, demande, étude de marché, démarche marketing."},
+{ic:"💡",h:"Imaginer l'offre",p:"Innovation, modèle économique, valeur créée et valeur captée."},
+{ic:"🧮",h:"Fixer le prix",p:"Coût de revient, marge, taux de marge, prix de vente HT et TTC."},
+{ic:"👥",h:"Mobiliser les ressources humaines",p:"GEPP, compétences, flexibilité du travail."},
+{ic:"💶",h:"Mobiliser les ressources financières",p:"FRNG, BFR, trésorerie nette, financement d'un investissement."},
+{ic:"🏭",h:"Produire",p:"Modes de production, productivité, flexibilité, qualité, flux."},
+{ic:"⚖️",h:"Contrôler les coûts",p:"Coût complet, coût spécifique, MSCS, développement durable."},
+{ic:"💻",h:"Utiliser le numérique",p:"PGI, workflow, cloud, intelligence artificielle."},
+{ic:"🔗",h:"Coordonner le travail",p:"Division du travail, polyvalence, flexibilité, réactivité, agilité."}]},
+{t:"sec",ic:"🧵",h:"Le fil conducteur"},
+{t:"note",k:"retenir",h:"À retenir",p:"Tous les chapitres répondent à la même question : comment créer de la valeur et améliorer la performance globale (financière, commerciale, sociale, environnementale) ?"},
+{t:"note",k:"exemple",h:"Exemple de lien entre deux chapitres",p:"Le numérique (chapitre 8) rend l'organisation plus réactive (chapitre 9), ce qui améliore sa performance commerciale (chapitre 1)."},
+{t:"note",k:"bac",h:"Pour la question à 15 points",p:"Relie toujours deux notions : une idée, son explication, un exemple, puis le lien avec la performance."},
+{t:"chips",items:["Besoin","Valeur","Marge","Compétences","FRNG · BFR","Productivité","Qualité","Coûts","PGI · IA","Agilité","Performance globale"]}]},
+
+{id:"mkt",g:"P1",ic:"🛒",c:"#1773B0",bg:"#E3F0F8",titre:"Besoin, marché et démarche marketing",sous:"De l'information sur le marché aux décisions sur l'offre",
+go:[["✅ QCM 1.1","startQcm('1.1')"],["🗂️ Flashcards 1.1","startFlash('1.1')"]],
+bl:[
+{t:"hero",ic:"🛒",h:"Du besoin à la décision marketing",p:"Avant de produire, l'organisation cherche à savoir qui veut quoi, combien, à quel prix. C'est le rôle de la démarche marketing."},
+{t:"sec",ic:"🎯",h:"Besoin, demande, marché"},
+{t:"flow",items:[
+{ic:"😮",h:"Le besoin",p:"Un sentiment de manque. Il peut être exprimé (« je cherche un vélo ») ou non exprimé (le client n'y a pas pensé)."},
+{ic:"🛍️",h:"La demande",p:"Le besoin exprimé qui se traduit par un achat : le consommateur a les moyens et l'envie d'acheter."},
+{ic:"🤝",h:"Le marché",p:"Le lieu de rencontre de l'offre (les entreprises) et de la demande (les consommateurs), avec la concurrence."}]},
+{t:"note",k:"exemple",h:"Une opportunité",p:"Le marché de la seconde main : un besoin de payer moins cher et de consommer autrement, que de nouvelles organisations ont su détecter."},
+{t:"sec",ic:"🔎",h:"Collecter l'information"},
+{t:"vs",a:{ic:"📊",h:"Enquête quantitative",c:"#1773B0",l:["Questionnaire fermé","Grand échantillon","Résultats chiffrés (pourcentages)","Mesure : combien ? quelle part ?"]},b:{ic:"💬",h:"Enquête qualitative",c:"#B07900",l:["Entretiens, groupes de discussion","Petit nombre de personnes","Paroles, opinions, ressentis","Comprend : pourquoi ? quels freins ?"]}},
+{t:"note",k:"retenir",h:"La veille commerciale",p:"Surveiller en continu les concurrents, les clients et les tendances : presse, salons, sites, réseaux sociaux, données ouvertes (open data)."},
+{t:"sec",ic:"🧭",h:"La démarche marketing"},
+{t:"flow",items:[
+{ic:"📥",h:"Collecter l'information",p:"Études ponctuelles (enquêtes) et veille."},
+{ic:"🧠",h:"Analyser le marché",p:"Repérer les opportunités et les menaces, connaître les clients et les concurrents."},
+{ic:"🎛️",h:"Décider sur l'offre",p:"Produit, prix, distribution, communication."},
+{ic:"📈",h:"Contrôler les résultats",p:"Ventes, satisfaction, part de marché, puis ajuster."}]},
+{t:"sec",ic:"🧩",h:"Les quatre approches marketing"},
+{t:"grid",items:[
+{ic:"↩️",h:"Réactive",p:"Répond à un besoin déjà exprimé par les clients.",c:"#1773B0"},
+{ic:"🔭",h:"Anticipatrice",p:"Prévoit un besoin futur grâce à la veille et aux tendances.",c:"#2E7D5B"},
+{ic:"✨",h:"Créative",p:"Crée un besoin nouveau par une innovation.",c:"#7B3FA0"},
+{ic:"⚖️",h:"Médiatrice",p:"Concilie l'intérêt du client, de l'entreprise et de la société.",c:"#B07900"}]},
+{t:"note",k:"bac",h:"Pour justifier",p:"Identifie l'approche (verbe d'action du document), puis justifie avec un exemple tiré du cas : « elle crée un besoin nouveau, donc approche créative »."}]},
+
+{id:"modele",g:"P1",ic:"💡",c:"#7B3FA0",bg:"#F1E7F7",titre:"Modèle économique et création de valeur",sous:"Proposition de valeur, valeur captée, innovation",
+go:[["✅ QCM 1.2","startQcm('1.2')"],["🗂️ Flashcards 1.2","startFlash('1.2')"],["🧭 Plan de réponse","nav('infog')"]],
+bl:[
+{t:"hero",ic:"💡",h:"Comment l'organisation gagne-t-elle sa vie ?",p:"Le modèle économique décrit comment elle crée de la valeur pour ses clients, avec qui elle la produit, et comment elle en capte une partie."},
+{t:"sec",ic:"🧱",h:"Les trois questions du modèle"},
+{t:"flow",items:[
+{ic:"🎁",h:"Proposition de valeur",p:"Quoi ? Pour qui ? Quel besoin satisfait-on, et pourquoi le client choisit-il cette offre ?"},
+{ic:"🕸️",h:"Chaîne ou réseau de valeur",p:"Comment ? Avec quels partenaires et quelles activités (fournisseurs, production, distribution, plateformes) ?"},
+{ic:"💰",h:"Valeur captée",p:"Combien l'organisation garde-t-elle ? Les revenus moins les coûts."}]},
+{t:"formula",items:[{h:"Valeur captée",f:"Revenus − Coûts",p:"Exemple : 40 000 abonnés × 9 € = 360 000 € de revenus ; moins 240 000 € de coûts = 120 000 € captés."}]},
+{t:"sec",ic:"🧾",h:"Quatre modèles à reconnaître"},
+{t:"grid",items:[
+{ic:"🆓",h:"Gratuit",p:"Le client ne paie pas ; l'organisation se finance autrement (publicité, données).",c:"#2E7D5B"},
+{ic:"🔓",h:"Freemium",p:"Une version de base gratuite, des options payantes.",c:"#1773B0"},
+{ic:"🏷️",h:"Low cost",p:"Prix bas, services réduits, coûts maîtrisés pour vendre beaucoup.",c:"#B07900"},
+{ic:"🔁",h:"Abonnement / location",p:"Un paiement régulier pour utiliser sans posséder. Revenus prévisibles.",c:"#7B3FA0"}]},
+{t:"sec",ic:"🚀",h:"L'innovation, source d'avantage concurrentiel"},
+{t:"grid",items:[
+{ic:"📦",h:"De produit",p:"Un produit ou un service nouveau ou amélioré."},
+{ic:"⚙️",h:"De procédé",p:"Une nouvelle façon de produire : machines, méthodes."},
+{ic:"🧑‍🤝‍🧑",h:"D'organisation",p:"Une nouvelle façon de s'organiser ou de travailler."},
+{ic:"📣",h:"De commercialisation",p:"Une nouvelle façon de vendre ou de communiquer."}]},
+{t:"note",k:"retenir",h:"Le lien à faire",p:"Innovation → offre différente ou coûts plus bas → avantage concurrentiel. Mais l'avantage peut être temporaire : les concurrents imitent."},
+{t:"sec",ic:"📏",h:"Mesurer la valeur"},
+{t:"grid",cols:1,items:[
+{ic:"➕",h:"Valeur ajoutée (VA)",p:"La richesse créée : production moins consommations intermédiaires. Elle se partage entre salariés, État, apporteurs de capitaux et l'entreprise."},
+{ic:"👀",h:"Valeur perçue",p:"Ce que le client est prêt à payer : qualité, image, service, rapidité."},
+{ic:"🏦",h:"Valeur financière",p:"La valeur de l'entreprise estimée à partir de son patrimoine ou de son résultat."}]},
+{t:"note",k:"bac",h:"Question type",p:"« Analysez le modèle économique de… » : proposition de valeur, revenus, valeur captée, rentabilité, puis une piste pour créer plus de valeur."}]},
+
+{id:"calculs",g:"P1",ic:"🧮",c:"#B07900",bg:"#FBF3DC",titre:"Marges, prix et coût de revient",sous:"Les formules à connaître, avec un exemple",
+go:[["🧮 Ateliers de calcul","nav('calc')"],["✅ QCM 1.3","startQcm('1.3')"]],
+bl:[
+{t:"hero",ic:"🧮",h:"Les calculs du prix et de la marge",p:"Un exemple fil rouge : un produit acheté 40 € HT, vendu 50 € HT, avec une TVA de 20 %."},
+{t:"sec",ic:"📐",h:"La marge"},
+{t:"formula",items:[
+{h:"Marge unitaire",f:"Prix de vente HT − Coût d'achat HT",p:"50 − 40 = 10 €"},
+{h:"Taux de marge",f:"Marge ÷ Coût d'achat HT × 100",p:"10 ÷ 40 × 100 = 25 %"},
+{h:"Prix de vente HT à partir du taux de marge",f:"Coût d'achat × (1 + taux de marge)",p:"40 × 1,25 = 50 € HT"}]},
+{t:"note",k:"piege",h:"Piège",p:"Le taux de marge se calcule sur le coût d'achat HT, pas sur le prix de vente. Relis toujours la base indiquée dans l'énoncé."},
+{t:"sec",ic:"🧾",h:"La TVA"},
+{t:"formula",items:[
+{h:"Prix de vente TTC",f:"PV HT × (1 + taux de TVA)",p:"50 × 1,20 = 60 € TTC"},
+{h:"Retrouver le prix HT",f:"PV TTC ÷ (1 + taux de TVA)",p:"60 ÷ 1,20 = 50 € HT"}]},
+{t:"sec",ic:"📦",h:"Du produit à l'activité"},
+{t:"formula",items:[
+{h:"Chiffre d'affaires",f:"Prix de vente × quantité vendue",p:"50 € × 200 = 10 000 €"},
+{h:"Marge globale",f:"Marge unitaire × quantité vendue",p:"10 € × 200 = 2 000 €"}]},
+{t:"sec",ic:"🏷️",h:"Le coût de revient"},
+{t:"flow",items:[
+{ic:"🧺",h:"Coût d'achat ou de production",p:"Matières, composants, main-d'œuvre de fabrication."},
+{ic:"🚚",h:"+ Charges de distribution",p:"Transport, emballage, commercialisation."},
+{ic:"🏷️",h:"= Coût de revient",p:"Tout ce que coûte le produit pour être livré au client."}]},
+{t:"formula",items:[{h:"Résultat",f:"Chiffre d'affaires − Coût de revient total",p:"Le résultat est positif si le prix couvre tous les coûts."}]},
+{t:"sec",ic:"🎯",h:"Rentabilité prévisionnelle"},
+{t:"note",k:"retenir",h:"Comparer à un taux de référence",p:"Pour apprécier une offre, on calcule le résultat attendu ramené à la somme investie, puis on compare avec le taux de référence : au-dessus, l'offre est rentable ; en dessous, elle l'est moins qu'attendu."},
+{t:"note",k:"bac",h:"Rédige le commentaire",p:"Un calcul ne suffit pas : donne le résultat avec son unité, puis écris une phrase d'interprétation (« la marge est correcte / insuffisante parce que… »)."}]},
+
+{id:"rh",g:"P1",ic:"👥",c:"#2E7D5B",bg:"#E2F3EA",titre:"Ressources humaines : GEPP, compétences, flexibilité",sous:"Anticiper les emplois et les compétences",
+go:[["✅ QCM 1.2","startQcm('1.2')"],["📝 Texte à trous GEPP","ecTxStart('x8')"]],
+bl:[
+{t:"hero",ic:"👥",h:"Avoir les bonnes personnes, avec les bonnes compétences",p:"La GEPP (gestion des emplois et des parcours professionnels, anciennement GPEC) anticipe les besoins de l'organisation pour éviter les décalages."},
+{t:"sec",ic:"🧭",h:"La démarche GEPP"},
+{t:"flow",num:1,items:[
+{ic:"🔮",h:"Anticiper les besoins",p:"Besoins quantitatifs (combien de salariés ?) et qualitatifs (quelles compétences ? métiers qui évoluent avec le numérique, la loi, l'environnement)."},
+{ic:"↔️",h:"Comparer à l'existant",p:"Effectifs et compétences actuels, départs en retraite, compétences individuelles : où sont les écarts ?"},
+{ic:"🛠️",h:"Agir",p:"Recruter, former, proposer une mobilité interne, aménager la fin de carrière ; en dernier recours, licencier."},
+{ic:"📋",h:"Évaluer et ajuster",p:"Suivre les résultats, adapter le plan à la stratégie."}]},
+{t:"sec",ic:"🔀",h:"La flexibilité du travail"},
+{t:"grid",items:[
+{ic:"⏰",h:"Temps de travail",p:"Horaires variables, temps partiel, annualisation.",c:"#2E7D5B"},
+{ic:"🎓",h:"Compétences",p:"Polyvalence, formation pour changer de poste.",c:"#1773B0"},
+{ic:"👨‍👩‍👧",h:"Effectif",p:"CDD, intérim, sous-traitance pour ajuster le nombre de personnes.",c:"#B07900"},
+{ic:"🏠",h:"Lieu de travail",p:"Télétravail, travail hybride, bureaux partagés.",c:"#7B3FA0"}]},
+{t:"vs",a:{ic:"✅",h:"Pour l'organisation",c:"#2E7D5B",l:["S'adapte à la demande","Réduit certains coûts","Gagne en réactivité"]},b:{ic:"⚠️",h:"Pour les salariés",c:"#C03221",l:["Plus d'autonomie possible","Mais précarité ou intensification","Équilibre vie privée / travail à surveiller"]}},
+{t:"note",k:"retenir",h:"Lien avec la performance globale",p:"La GEPP sécurise la performance financière (bonnes compétences, moins de recrutements en urgence) et améliore la performance sociale (motivation, évolution de carrière)."},
+{t:"note",k:"bac",h:"Question à 15 points",p:"« En quoi la GEPP contribue-t-elle à la performance globale ? » Définis la GEPP, développe deux idées (financière, sociale), ajoute une limite (coût, temps), conclus."}]},
+
+{id:"fin",g:"P1",ic:"💶",c:"#0F7B8A",bg:"#DDF1F4",titre:"Ressources financières : équilibre et financement",sous:"FRNG, BFR, trésorerie nette",
+go:[["🧮 Ateliers de calcul","nav('calc')"],["✅ QCM 1.2","startQcm('1.2')"],["📝 Texte à trous équilibre","ecTxStart('x6')"]],
+bl:[
+{t:"hero",ic:"💶",h:"L'entreprise peut-elle payer ce qu'elle doit ?",p:"L'équilibre financier compare ce qui finance durablement l'entreprise (ressources stables) à ce qu'elle possède durablement (emplois stables)."},
+{t:"sec",ic:"⚖️",h:"Le bilan condensé"},
+{t:"stack",l:{h:"EMPLOIS",s:[{h:"Emplois stables",d:"Immobilisations : machines, locaux, brevets",w:3,c:"#1773B0"},{h:"Actif circulant d'exploitation",d:"Stocks et créances clients",w:2,c:"#E08A00"},{h:"Trésorerie active",d:"Banque, caisse",w:1,c:"#2E7D5B"}]},r:{h:"RESSOURCES",s:[{h:"Ressources stables",d:"Capitaux propres et dettes financières",w:3.2,c:"#0B4F7A"},{h:"Passif circulant d'exploitation",d:"Dettes fournisseurs",w:1.6,c:"#B26A00"},{h:"Trésorerie passive",d:"Concours bancaires",w:1.2,c:"#1F5F43"}]}},
+{t:"sec",ic:"🧮",h:"Les trois indicateurs"},
+{t:"formula",items:[
+{h:"Fonds de roulement net global",f:"FRNG = Ressources stables − Emplois stables",p:"Une marge de sécurité durable."},
+{h:"Besoin en fonds de roulement",f:"BFR = Actif circulant d'exploitation − Passif circulant d'exploitation",p:"Le besoin de financement créé par le cycle d'exploitation : on paie les fournisseurs avant d'être payé par les clients."},
+{h:"Trésorerie nette",f:"TN = FRNG − BFR",p:"Ce qui reste en banque, ou ce qui manque."}]},
+{t:"vs",a:{ic:"🟢",h:"FRNG > BFR",c:"#2E7D5B",l:["TN positive","Situation saine","Dettes à court terme payables"]},b:{ic:"🔴",h:"FRNG < BFR",c:"#C03221",l:["TN négative","Recours aux concours bancaires","Risque de difficultés de paiement"]}},
+{t:"sec",ic:"🎚️",h:"Agir sur le BFR"},
+{t:"grid",items:[
+{ic:"⏩",h:"Réduire le délai clients",p:"Les clients paient plus vite : le BFR diminue et la trésorerie augmente.",c:"#2E7D5B"},
+{ic:"⏳",h:"Allonger le délai fournisseurs",p:"L'entreprise paie plus tard : le BFR diminue (mais attention aux relations fournisseurs).",c:"#1773B0"}]},
+{t:"sec",ic:"🏗️",h:"Financer un investissement"},
+{t:"grid",items:[
+{ic:"🐷",h:"Autofinancement",p:"Bénéfices mis en réserve. Indépendance, mais capacité limitée.",c:"#2E7D5B"},
+{ic:"🏦",h:"Emprunt",p:"Montants importants, mais intérêts et endettement.",c:"#C03221"},
+{ic:"🤝",h:"Apport en capital",p:"Nouveaux associés ou actionnaires. Pas de remboursement, mais partage du pouvoir.",c:"#7B3FA0"},
+{ic:"📃",h:"Crédit-bail",p:"Location avec option d'achat : on étale la dépense.",c:"#B07900"}]},
+{t:"formula",items:[{h:"Taux d'évolution",f:"(Valeur finale − Valeur initiale) ÷ Valeur initiale × 100",p:"CA de 400 000 € à 460 000 € : 60 000 ÷ 400 000 × 100 = + 15 %."}]},
+{t:"note",k:"bac",h:"Méthode du commentaire",p:"Calcule FRNG, BFR, TN → compare FRNG et BFR → conclus sur l'équilibre → propose une action (réduire le délai clients, emprunter…)."}]},
+
+{id:"prod",g:"P1",ic:"🏭",c:"#D2691E",bg:"#FBEBDD",titre:"Organiser la production",sous:"Modes de production, productivité, innovation de procédé",
+go:[["✅ QCM 1.3","startQcm('1.3')"],["📝 Texte à trous productivité","ecTxStart('x10')"],["📝 Texte à trous mode de production","ecTxStart('x18')"]],
+bl:[
+{t:"hero",ic:"🏭",h:"Produire plus et mieux avec les mêmes ressources",p:"Choisir son mode de production, c'est arbitrer entre coût, variété et rapidité."},
+{t:"sec",ic:"🏗️",h:"Les modes de production"},
+{t:"vs",a:{ic:"🪑",h:"À l'unité",c:"#7B3FA0",l:["Un produit unique, sur mesure","Coût unitaire élevé","Très adapté au client","Ex. : meuble sur mesure, bâtiment"]},b:{ic:"📦",h:"En série",c:"#D2691E",l:["Lots de produits identiques (grande série)","Coût unitaire plus bas","Moins de variété","Ex. : électroménager, vêtements"]}},
+{t:"note",k:"retenir",h:"Services automatisés",p:"Un service peut aussi être produit en série grâce au numérique : réservation en ligne, caisses automatiques, chatbots."},
+{t:"sec",ic:"📈",h:"La productivité"},
+{t:"formula",items:[
+{h:"Productivité du travail",f:"Production ÷ Quantité de travail (heures, salariés)",p:"Atelier : 50 pièces/h, puis 80 pièces/h → + 60 %."},
+{h:"Productivité globale",f:"Production ÷ ensemble des ressources utilisées",p:"Elle tient compte de tous les moyens : travail, machines, matières."}]},
+{t:"sec",ic:"📉",h:"Les économies d'échelle"},
+{t:"note",k:"retenir",h:"Plus on produit, moins chaque unité coûte",p:"Les coûts fixes (loyer, machines) sont répartis sur plus d'unités : le coût unitaire baisse, donc la marge s'améliore."},
+{t:"sec",ic:"⚙️",h:"L'innovation de procédé"},
+{t:"flow",items:[
+{ic:"🤖",h:"Nouveau procédé",p:"Robot, logiciel, nouvelle méthode de fabrication."},
+{ic:"⏱️",h:"Gain de productivité",p:"Plus de produits par heure, moins de pertes."},
+{ic:"💲",h:"Coût unitaire en baisse",p:"Marge plus forte ou prix plus compétitif."},
+{ic:"🏆",h:"Avantage concurrentiel",p:"Domination par les coûts ou meilleure réactivité."}]},
+{t:"sec",ic:"🔀",h:"La flexibilité de l'organisation"},
+{t:"note",k:"retenir",h:"Capacité à s'adapter",p:"Faire varier les volumes ou changer de modèle rapidement, grâce à des machines modulables et des salariés polyvalents. Elle a un coût d'investissement et de formation."},
+{t:"note",k:"bac",h:"Question « Montrez que… »",p:"Montre que la décision engage l'entreprise : investissement, ressources humaines, avantage concurrentiel. C'est le signe d'une décision de management stratégique."}]},
+
+{id:"qualite",g:"P1",ic:"✅",c:"#6B7F00",bg:"#EEF3D6",titre:"Qualité, flux et logistique",sous:"Flux poussés ou tendus, supply chain, amélioration continue",
+go:[["✅ QCM 1.3","startQcm('1.3')"],["📝 Texte à trous qualité","ecTxStart('x9')"],["📝 Texte à trous logistique","ecTxStart('x14')"]],
+bl:[
+{t:"hero",ic:"✅",h:"Livrer le bon produit, au bon moment, de bonne qualité",p:"La qualité et la logistique créent de la valeur : elles satisfont le client et réduisent les coûts."},
+{t:"sec",ic:"🌊",h:"Piloter les flux"},
+{t:"vs",a:{ic:"➡️",h:"Flux poussés",c:"#D2691E",l:["On produit à l'avance, selon des prévisions","Stocks importants","Risque d'invendus","Stable, prévisible"]},b:{ic:"🎯",h:"Flux tendus",c:"#1773B0",l:["On produit à la commande (juste à temps)","Peu de stocks","Réduit les coûts de stockage","Exige des fournisseurs très fiables"]}},
+{t:"sec",ic:"🚚",h:"La supply chain"},
+{t:"flow",items:[
+{ic:"🌱",h:"Fournisseurs",p:"Matières et composants."},
+{ic:"🏭",h:"Production",p:"Fabrication ou prestation."},
+{ic:"📦",h:"Stockage et transport",p:"Entrepôts, livraison."},
+{ic:"🛍️",h:"Client",p:"Livré à temps, en bon état."}]},
+{t:"note",k:"retenir",h:"Trois flux circulent",p:"Les produits, les informations et l'argent. La logistique crée de la valeur : délais courts, moins de stocks, service rendu au client."},
+{t:"sec",ic:"🏅",h:"La qualité"},
+{t:"grid",cols:1,items:[
+{ic:"🎯",h:"Définition",p:"L'aptitude d'un produit ou d'un service à satisfaire les attentes du client et à respecter les normes."},
+{ic:"🔍",h:"Le contrôle",p:"Vérifier les produits en cours ou en fin de fabrication pour détecter les défauts."},
+{ic:"🔄",h:"L'amélioration continue",p:"Planifier, réaliser, vérifier, corriger, puis recommencer : on améliore sans cesse les processus."}]},
+{t:"vs",a:{ic:"💸",h:"Ce que coûte la qualité",c:"#C03221",l:["Contrôles et formation","Matières de meilleure qualité","Certifications"]},b:{ic:"💎",h:"Ce qu'elle rapporte",c:"#2E7D5B",l:["Moins de retours et de réclamations","Valeur perçue plus forte","Clients plus fidèles"]}},
+{t:"sec",ic:"📊",h:"Deux performances à distinguer"},
+{t:"grid",items:[
+{ic:"🛒",h:"Performance commerciale",p:"Chiffre d'affaires, part de marché, satisfaction, fidélité.",c:"#1773B0"},
+{ic:"💰",h:"Performance financière",p:"Résultat, rentabilité, équilibre financier.",c:"#2E7D5B"}]},
+{t:"note",k:"bac",h:"Un enjeu concurrentiel",p:"Pour montrer que la qualité est un enjeu concurrentiel : différenciation (valeur perçue), réduction des coûts de non-qualité, fidélisation."}]},
+
+{id:"couts",g:"P1",ic:"⚖️",c:"#8A4B14",bg:"#F4E8DC",titre:"Pourquoi contrôler les coûts ?",sous:"Coût complet, coût spécifique, développement durable",
+go:[["✅ QCM 1.3","startQcm('1.3')"],["📝 Texte à trous coûts","ecTxStart('x11')"],["🧮 Ateliers de calcul","nav('calc')"]],
+bl:[
+{t:"hero",ic:"⚖️",h:"Connaître ses coûts pour fixer ses prix et décider",p:"Sans coûts maîtrisés, une entreprise vend peut-être à perte sans le savoir."},
+{t:"sec",ic:"🧱",h:"Comment se forme un coût"},
+{t:"flow",items:[
+{ic:"📜",h:"Nomenclature",p:"La liste des composants nécessaires pour fabriquer un produit."},
+{ic:"🛠️",h:"Gamme de fabrication",p:"La suite des opérations, avec le temps et les machines nécessaires."},
+{ic:"🧮",h:"Calcul du coût",p:"On valorise les composants et les opérations."}]},
+{t:"sec",ic:"🔗",h:"Charges directes et indirectes"},
+{t:"vs",a:{ic:"🎯",h:"Charges directes",c:"#2E7D5B",l:["Affectées directement au produit","Ex. : matière première, main-d'œuvre de fabrication"]},b:{ic:"🧩",h:"Charges indirectes",c:"#B07900",l:["Communes à plusieurs produits","Ex. : loyer, électricité de l'atelier","Doivent être réparties"]}},
+{t:"flow",items:[
+{ic:"🗂️",h:"Tableau de répartition",p:"Les charges indirectes sont réparties entre des centres d'analyse avec des clés de répartition."},
+{ic:"➗",h:"Unité d'œuvre",p:"On divise le coût du centre par l'unité d'œuvre pour obtenir un coût unitaire à imputer."},
+{ic:"🏷️",h:"Coût de revient complet",p:"Charges directes + charges indirectes imputées."}]},
+{t:"sec",ic:"🔬",h:"Coût spécifique et MSCS"},
+{t:"formula",items:[
+{h:"Marge sur coût spécifique (MSCS)",f:"Chiffre d'affaires du produit − Coûts spécifiques",p:"Ce que le produit rapporte, avant de couvrir les charges fixes communes."},
+{h:"Résultat",f:"Somme des MSCS − Charges fixes communes",p:"Un produit à MSCS positive contribue à payer les charges communes."}]},
+{t:"sec",ic:"🌍",h:"Développement durable et coûts"},
+{t:"grid",items:[
+{ic:"♻️",h:"Recyclage des déchets",p:"Réduit des achats et des coûts de traitement.",c:"#2E7D5B"},
+{ic:"📜",h:"Loi AGEC",p:"Loi anti-gaspillage pour une économie circulaire : contraintes mais aussi économies.",c:"#1773B0"},
+{ic:"🔄",h:"Cycle de vie du produit",p:"Penser conception, usage, fin de vie : réparer, réutiliser, recycler.",c:"#B07900"}]},
+{t:"note",k:"bac",h:"Argumenter une décision",p:"Situation → coût et prix de vente → décision → proposition. Compare le taux de marge du produit à celui du secteur."}]},
+
+{id:"num",g:"P1",ic:"💻",c:"#3A56C5",bg:"#E4E9FA",titre:"Le numérique dans la production",sous:"PGI, workflow, cloud, intelligence artificielle",
+go:[["✅ QCM 1.4","startQcm('1.4')"],["📝 Texte à trous données et IA","ecTxStart('x12')"],["📝 Texte à trous technologies et qualité","ecTxStart('x19')"]],
+bl:[
+{t:"hero",ic:"💻",h:"Produire mieux grâce au numérique",p:"Les technologies automatisent, relient les acteurs et exploitent les données pour décider plus vite."},
+{t:"sec",ic:"🧰",h:"Les outils à connaître"},
+{t:"grid",items:[
+{ic:"🧩",h:"PGI",p:"Progiciel de gestion intégré : une seule base de données pour les achats, la production, les ventes, la comptabilité et les RH.",c:"#3A56C5"},
+{ic:"🔀",h:"Workflow",p:"Le circuit automatisé des tâches et des documents entre les acteurs (validation d'une commande, d'un congé).",c:"#7B3FA0"},
+{ic:"☁️",h:"Cloud computing",p:"Stocker et utiliser des logiciels via internet : accès partout, coûts variables, mises à jour automatiques.",c:"#0F7B8A"},
+{ic:"🌐",h:"Écosystème d'affaires",p:"Clients, fournisseurs, partenaires, plateformes reliés par le numérique pour créer de la valeur ensemble.",c:"#2E7D5B"}]},
+{t:"note",k:"piege",h:"Les limites du cloud",p:"Dépendance à la connexion et au prestataire, sécurité et protection des données à surveiller."},
+{t:"sec",ic:"🧠",h:"Les données et l'IA"},
+{t:"flow",items:[
+{ic:"📡",h:"Collecter les données",p:"Capteurs, ventes, site web, réseaux sociaux."},
+{ic:"🤖",h:"L'IA les analyse",p:"Elle repère des régularités, prévoit la demande ou les pannes, personnalise."},
+{ic:"🎛️",h:"Décisions optimisées",p:"Production, stocks, offre adaptée à chaque client."},
+{ic:"🏆",h:"Avantage concurrentiel",p:"Coûts plus bas, qualité, rapidité, offre sur mesure."}]},
+{t:"sec",ic:"📊",h:"Ce que le numérique améliore"},
+{t:"grid",items:[
+{ic:"⚡",h:"Réactivité",p:"Réagir plus vite à une commande ou un aléa.",c:"#C03221"},
+{ic:"🤸",h:"Agilité",p:"S'adapter vite et durablement à un environnement changeant.",c:"#7B3FA0"},
+{ic:"📈",h:"Productivité",p:"Plus de production avec les mêmes ressources.",c:"#2E7D5B"},
+{ic:"🎯",h:"Efficacité et efficience",p:"Atteindre l'objectif ; l'atteindre en consommant moins de ressources.",c:"#1773B0"}]},
+{t:"note",k:"bac",h:"Question à 15 points",p:"« Montrez que l'exploitation des données et l'IA contribuent à l'avantage concurrentiel » : avantage, moyen 1, moyen 2, limite, conclusion."}]},
+
+{id:"coord",g:"P1",ic:"🔗",c:"#C03221",bg:"#FAE6E2",titre:"Coordonner le travail : flexibilité, réactivité, agilité",sous:"Division du travail, polyvalence et le lien entre les trois notions",
+go:[["📝 Texte à trous division du travail","ecTxStart('x13')"],["✅ QCM 1.3","startQcm('1.3')"]],
+bl:[
+{t:"hero",ic:"🔗",h:"Répartir le travail, puis faire travailler ensemble",p:"Plus l'organisation divise les tâches, plus elle doit les coordonner. Et pour s'adapter, elle doit être flexible, réactive et agile."},
+{t:"sec",ic:"✂️",h:"La division du travail"},
+{t:"vs",a:{ic:"↔️",h:"Horizontale",c:"#1773B0",l:["Les tâches sont réparties entre postes de même niveau","Spécialisation : chacun maîtrise sa tâche","Ex. : réception, préparation, expédition"]},b:{ic:"↕️",h:"Verticale",c:"#7B3FA0",l:["On sépare concevoir, décider, exécuter, contrôler","Hiérarchie et niveaux de responsabilité","Ex. : direction, encadrement, opérateurs"]}},
+{t:"vs",a:{ic:"👍",h:"Avantages",c:"#2E7D5B",l:["Productivité","Maîtrise des tâches","Gain de temps"]},b:{ic:"👎",h:"Limites",c:"#C03221",l:["Tâches répétitives, démotivation","Rigidité en cas d'absence","Coordination plus complexe"]}},
+{t:"note",k:"retenir",h:"La polyvalence",p:"Former les salariés à plusieurs postes : l'organisation remplace plus facilement un absent et s'adapte aux variations de la demande. Elle demande de la formation."},
+{t:"sec",ic:"🧩",h:"Trois notions à ne pas confondre"},
+{t:"grid",cols:1,items:[
+{ic:"🔀",h:"Flexibilité : les moyens de s'adapter",p:"Capacité de l'organisation à s'ajuster aux variations (volume, variété, horaires, lieu) grâce à des salariés polyvalents, des horaires modulables, des machines adaptables.",c:"#1773B0"},
+{ic:"⚡",h:"Réactivité : la vitesse de réponse",p:"Rapidité avec laquelle l'organisation répond à une commande, à un aléa ou à un changement. Elle se mesure en délais.",c:"#C03221"},
+{ic:"🤸",h:"Agilité : s'adapter vite et durablement",p:"Capacité à changer d'organisation en continu : équipes autonomes, décisions proches du terrain, cycles courts, ajustements permanents.",c:"#7B3FA0"}]},
+{t:"svg",s:'<svg viewBox="0 0 340 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Flexibilité et réactivité forment l\'agilité, soutenues par le numérique"><circle cx="118" cy="92" r="82" fill="#1773B0" fill-opacity=".25" stroke="#1773B0" stroke-width="2"/><circle cx="222" cy="92" r="82" fill="#C03221" fill-opacity=".25" stroke="#C03221" stroke-width="2"/><text x="82" y="88" text-anchor="middle" font-size="11" font-weight="800" fill="#0B4F7A">FLEXIBILITÉ</text><text x="82" y="103" text-anchor="middle" font-size="10" fill="#0B4F7A">les moyens</text><text x="258" y="88" text-anchor="middle" font-size="11" font-weight="800" fill="#8F2417">RÉACTIVITÉ</text><text x="258" y="103" text-anchor="middle" font-size="10" fill="#8F2417">la vitesse</text><text x="170" y="84" text-anchor="middle" font-size="11" font-weight="900" fill="#5E2A7E">AGILITÉ</text><text x="170" y="98" text-anchor="middle" font-size="8" fill="#5E2A7E">s\'adapter</text><text x="170" y="109" text-anchor="middle" font-size="8" fill="#5E2A7E">en continu</text><rect x="30" y="188" width="280" height="44" rx="12" fill="#E4E9FA" stroke="#3A56C5" stroke-width="2"/><text x="170" y="208" text-anchor="middle" font-size="12" font-weight="800" fill="#2B3F94">💻 Le numérique les renforce</text><text x="170" y="224" text-anchor="middle" font-size="10" fill="#2B3F94">workflow · cloud · PGI · IA · outils collaboratifs</text><path d="M170 176 L170 186" stroke="#3A56C5" stroke-width="3" fill="none"/><path d="M164 180 L170 188 L176 180" fill="#3A56C5"/></svg>'},
+{t:"sec",ic:"🪜",h:"Comment elles s'enchaînent"},
+{t:"flow",num:1,items:[
+{ic:"🎓",h:"La polyvalence et l'organisation flexible",p:"Salariés formés à plusieurs postes, horaires et lieux modulables."},
+{ic:"🔀",h:"…rendent l'organisation flexible",p:"Elle absorbe les variations de la demande."},
+{ic:"⚡",h:"…donc réactive",p:"Elle répond plus vite, avec des délais courts."},
+{ic:"🤸",h:"…et finit par devenir agile",p:"Elle s'adapte en continu, pas seulement une fois."}]},
+{t:"note",k:"exemple",h:"Un exemple",p:"Un atelier forme ses salariés à deux machines (polyvalence) : il passe vite d'un modèle à l'autre (flexibilité), livre en quelques jours (réactivité) et réorganise ses équipes à chaque nouvelle série (agilité)."},
+{t:"note",k:"piege",h:"À vérifier avec ton cours",p:"Utilise les définitions vues en classe. Ici : flexibilité = moyens d'adaptation ; réactivité = rapidité de réponse ; agilité = capacité d'adaptation durable qui combine les deux."}]},
+
+{id:"diag",g:"1RE",ic:"🧭",c:"#2B5C8F",bg:"#E3EDF7",titre:"Les diagnostics de l'entreprise",sous:"PESTEL, diagnostic interne, SWOT et choix stratégiques",
+go:[["🗂️ Flashcards Première","startFlash('P1')"],["✅ QCM Première","startQcm('P1')"]],
+bl:[
+{t:"hero",ic:"🧭",h:"Avant de choisir une stratégie : faire le diagnostic",p:"On observe l'environnement (diagnostic externe), puis l'entreprise elle-même (diagnostic interne), et on synthétise dans la matrice SWOT."},
+{t:"sec",ic:"🌍",h:"1. Diagnostic externe : le PESTEL"},
+{t:"letters",items:[
+{L:"P",h:"Politique",p:"Stabilité, politiques publiques, subventions, fiscalité.",c:"#7B3FA0"},
+{L:"E",h:"Économique",p:"Croissance, inflation, pouvoir d'achat, taux d'intérêt.",c:"#B07900"},
+{L:"S",h:"Socioculturel",p:"Modes de vie, démographie, valeurs, nouvelles attentes.",c:"#2E7D5B"},
+{L:"T",h:"Technologique",p:"Innovations, numérique, intelligence artificielle.",c:"#3A56C5"},
+{L:"E",h:"Écologique",p:"Climat, ressources, normes et attentes environnementales.",c:"#6B7F00"},
+{L:"L",h:"Légal",p:"Lois, normes, RGPD, droit du travail et de la consommation.",c:"#C03221"}]},
+{t:"note",k:"retenir",h:"Et le micro-environnement",p:"Le marché, les clients, les concurrents, les fournisseurs. Résultat du diagnostic externe : des opportunités (à saisir) et des menaces (à éviter)."},
+{t:"sec",ic:"🏢",h:"2. Diagnostic interne"},
+{t:"grid",items:[
+{ic:"👥",h:"Ressources humaines",p:"Effectifs, compétences, motivation.",c:"#2E7D5B"},
+{ic:"💶",h:"Ressources financières",p:"Équilibre, capacité de financement.",c:"#0F7B8A"},
+{ic:"🏭",h:"Ressources matérielles",p:"Locaux, machines, outils numériques.",c:"#D2691E"},
+{ic:"🧠",h:"Immatériel et compétences clés",p:"Marque, brevets, savoir-faire distinctifs.",c:"#7B3FA0"}]},
+{t:"note",k:"retenir",h:"Résultat du diagnostic interne",p:"Des forces (ce que l'entreprise fait mieux que les autres) et des faiblesses (ce qui la fragilise)."},
+{t:"sec",ic:"🧱",h:"3. La matrice SWOT : la synthèse"},
+{t:"swot",F:["Compétence distinctive","Marque reconnue","Équilibre financier sain"],W:["Dépendance à un fournisseur","Équipe peu formée au numérique"],O:["Marché en croissance","Nouvelle attente écologique"],T:["Concurrents puissants","Hausse du coût des matières"]},
+{t:"note",k:"exemple",h:"Comment l'utiliser",p:"On croise : s'appuyer sur ses forces pour saisir les opportunités ; corriger ses faiblesses pour résister aux menaces."},
+{t:"sec",ic:"♟️",h:"4. Les choix stratégiques"},
+{t:"grid",items:[
+{ic:"💲",h:"Domination par les coûts",p:"Produire moins cher que les concurrents pour vendre à bas prix ou gagner plus.",c:"#B07900"},
+{ic:"✨",h:"Différenciation",p:"Proposer une offre perçue comme unique : qualité, innovation, image.",c:"#7B3FA0"},
+{ic:"🎯",h:"Spécialisation",p:"Se concentrer sur un segment précis de clients.",c:"#2E7D5B"}]},
+{t:"note",k:"retenir",h:"Avantage concurrentiel",p:"Il repose sur des ressources stratégiques et des compétences clés difficiles à imiter. Une décision qui engage l'entreprise sur le long terme relève du management stratégique."},
+{t:"note",k:"bac",h:"Question type",p:"« Présenter des éléments du diagnostic externe » : cite des facteurs PESTEL tirés des documents, puis classe-les en opportunités ou menaces."}]},
+
+{id:"perf",g:"1RE",ic:"🎯",c:"#2E7D5B",bg:"#E2F3EA",titre:"La performance globale",sous:"Financière, commerciale, sociale, environnementale",
+go:[["🗂️ Flashcards Première","startFlash('P1')"],["🧭 Plan de réponse performance","nav('infog')"],["📝 Texte à trous indicateurs","ecTxStart('x15')"]],
+bl:[
+{t:"hero",ic:"🎯",h:"La performance ne se réduit pas au profit",p:"Une organisation performante atteint ses objectifs sur quatre dimensions, qui se renforcent les unes les autres."},
+{t:"sec",ic:"🧩",h:"Les quatre dimensions"},
+{t:"grid",cols:1,items:[
+{ic:"💰",h:"Performance financière",p:"Profitabilité (résultat par rapport au chiffre d'affaires), rentabilité (résultat par rapport aux capitaux investis), équilibre financier (FRNG, BFR, trésorerie), taux de marge.",c:"#0F7B8A"},
+{ic:"🛒",h:"Performance commerciale",p:"Chiffre d'affaires, taux d'évolution des ventes, part de marché, nombre de clients, satisfaction, fidélisation, notoriété.",c:"#1773B0"},
+{ic:"🤝",h:"Performance sociale",p:"Motivation, qualité de vie au travail, climat social, formation, faible turnover et faible absentéisme.",c:"#7B3FA0"},
+{ic:"🌱",h:"Performance environnementale",p:"Consommation d'énergie, émissions de CO2, déchets et recyclage, labels et certifications, démarche RSE.",c:"#2E7D5B"}]},
+{t:"sec",ic:"🔄",h:"Un cercle vertueux"},
+{t:"flow",items:[
+{ic:"😊",h:"Salariés motivés et formés",p:"Performance sociale."},
+{ic:"✅",h:"Produits de qualité",p:"Moins de défauts, service soigné."},
+{ic:"❤️",h:"Clients satisfaits et fidèles",p:"Performance commerciale."},
+{ic:"📈",h:"Chiffre d'affaires et résultat en hausse",p:"Performance financière."},
+{ic:"🌍",h:"Image responsable",p:"Performance environnementale : attire clients, salariés et partenaires."}]},
+{t:"sec",ic:"📏",h:"Mesurer : les indicateurs"},
+{t:"formula",items:[
+{h:"Taux d'évolution",f:"(Valeur finale − Valeur initiale) ÷ Valeur initiale × 100",p:"CA : 400 000 → 460 000 : + 15 %. Résultat : 20 000 → 18 000 : − 10 %."},
+{h:"Qualité – coût – marge",f:"Qualité + coûts maîtrisés = marge préservée",p:"Les trois se pilotent ensemble."}]},
+{t:"vs",a:{ic:"🎯",h:"Efficacité",c:"#1773B0",l:["Atteindre l'objectif fixé","Ex. : atteindre 5 % de part de marché"]},b:{ic:"🧮",h:"Efficience",c:"#2E7D5B",l:["Atteindre l'objectif avec le moins de ressources","Ex. : y parvenir à budget réduit"]}},
+{t:"note",k:"piege",h:"Piège",p:"Une entreprise peut vendre beaucoup (performance commerciale forte) et perdre de l'argent si ses charges progressent plus vite que son chiffre d'affaires."},
+{t:"note",k:"bac",h:"Question à 15 points",p:"« Montrer que la RSE contribue à la performance globale » : relie les actions (formation, écoconception, achats responsables) à chaque dimension de la performance."}]}
+];
+
+/* ===== INFOGRAPHIES : moteur d'affichage ===== */
+const IGS={id:null};
+const IG_NOTE={retenir:["#2E7D5B","#E2F3EA","📌"],piege:["#C03221","#FAE6E2","⚠️"],exemple:["#1773B0","#E3F0F8","💡"],bac:["#B07900","#FFF4D6","🎓"]};
+function igOpen(id){
+  IGS.id=id;
+  S.prog.igv=S.prog.igv||{};
+  if(!S.prog.igv[id]){S.prog.igv[id]=new Date().toLocaleDateString("fr-FR");saveProgress(S.prog);}
+  nav("infos");
+  try{window.scrollTo(0,0);}catch(e){}
+}
+function igHome(){IGS.id=null;nav("infos");try{window.scrollTo(0,0);}catch(e){}}
+function igBlock(b,g){
+  const c=g.c,bg=g.bg;
+  switch(b.t){
+  case "hero":return `<div style="background:linear-gradient(135deg,${c},${c}D9);color:#fff;border-radius:18px;padding:18px 16px;margin-bottom:12px"><div style="font-size:2.3rem;line-height:1">${b.ic}</div><div style="font-weight:900;font-size:1.15rem;line-height:1.25;margin-top:6px">${esc(b.h)}</div><div style="font-size:.8rem;line-height:1.5;margin-top:6px;opacity:.96">${esc(b.p)}</div></div>`;
+  case "sec":return `<div style="margin:18px 0 8px"><div style="display:flex;align-items:center;gap:8px"><span style="font-size:1.25rem">${b.ic}</span><span style="font-weight:900;font-size:.95rem;color:${c}">${esc(b.h)}</span></div><div style="height:3px;background:${bg};border-radius:3px;margin-top:5px"><div style="width:46px;height:3px;background:${c};border-radius:3px"></div></div></div>`;
+  case "flow":{
+    const arrow=`<div style="text-align:center;color:${c};font-weight:900;line-height:1.1;font-size:.8rem">▼</div>`;
+    return b.items.map((it,i)=>`<div style="display:flex;gap:10px;align-items:flex-start;background:#fff;border:2px solid ${bg};border-radius:14px;padding:10px 12px"><div style="flex:0 0 40px;height:40px;border-radius:50%;background:${bg};display:flex;align-items:center;justify-content:center;font-size:1.35rem;position:relative">${it.ic}${b.num?`<span style="position:absolute;top:-6px;left:-6px;background:${c};color:#fff;font-size:.6rem;font-weight:900;width:17px;height:17px;border-radius:50%;display:flex;align-items:center;justify-content:center">${i+1}</span>`:""}</div><div style="flex:1"><div style="font-weight:900;font-size:.84rem;line-height:1.3">${esc(it.h)}</div><div style="font-size:.76rem;line-height:1.45;color:#3A4651;margin-top:2px">${esc(it.p)}</div></div></div>`).join(arrow)+`<div style="height:4px"></div>`;}
+  case "grid":{
+    const cols=b.cols===1?1:2;
+    return `<div style="display:grid;grid-template-columns:${cols===1?"1fr":"1fr 1fr"};gap:8px;margin-bottom:6px">${b.items.map(it=>`<div style="background:#fff;border:2px solid ${bg};border-top:5px solid ${it.c||c};border-radius:14px;padding:10px"><div style="font-size:1.5rem;line-height:1">${it.ic}</div><div style="font-weight:900;font-size:.8rem;line-height:1.25;margin-top:4px;color:${it.c||c}">${esc(it.h)}</div><div style="font-size:.73rem;line-height:1.45;color:#3A4651;margin-top:3px">${esc(it.p)}</div></div>`).join("")}</div>`;}
+  case "formula":return b.items.map(it=>`<div style="background:#fff;border:2px solid ${bg};border-radius:14px;padding:10px 12px;margin-bottom:8px"><div style="font-size:.66rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:${c}">${esc(it.h)}</div><div style="background:${bg};border-radius:10px;padding:9px 10px;margin:5px 0;font-weight:900;font-size:.88rem;line-height:1.4;color:#1C2434">${esc(it.f)}</div><div style="font-size:.74rem;line-height:1.45;color:#3A4651">${esc(it.p)}</div></div>`).join("");
+  case "vs":{
+    const col=x=>`<div style="flex:1;min-width:0;background:#fff;border:2px solid ${x.c}33;border-radius:14px;overflow:hidden"><div style="background:${x.c};color:#fff;padding:7px 8px;font-weight:900;font-size:.78rem;line-height:1.25">${x.ic} ${esc(x.h)}</div><ul style="margin:0;padding:8px 8px 8px 22px;font-size:.72rem;line-height:1.45;color:#3A4651">${x.l.map(i=>`<li style="margin-bottom:3px">${esc(i)}</li>`).join("")}</ul></div>`;
+    return `<div style="display:flex;gap:8px;margin-bottom:8px">${col(b.a)}${col(b.b)}</div>`;}
+  case "letters":return b.items.map(it=>`<div style="display:flex;gap:10px;align-items:center;background:#fff;border:2px solid ${bg};border-radius:14px;padding:8px 10px;margin-bottom:6px"><div style="flex:0 0 40px;height:40px;border-radius:12px;background:${it.c};color:#fff;font-weight:900;font-size:1.4rem;display:flex;align-items:center;justify-content:center">${it.L}</div><div><div style="font-weight:900;font-size:.82rem;color:${it.c}">${esc(it.h)}</div><div style="font-size:.73rem;line-height:1.4;color:#3A4651">${esc(it.p)}</div></div></div>`).join("");
+  case "swot":{
+    const cell=(h,l,col,bgc)=>`<div style="background:${bgc};border:2px solid ${col};border-radius:12px;padding:8px;min-height:96px"><div style="font-weight:900;font-size:.78rem;color:${col}">${h}</div><ul style="margin:4px 0 0;padding-left:16px;font-size:.7rem;line-height:1.4;color:#1C2434">${l.map(i=>`<li>${esc(i)}</li>`).join("")}</ul></div>`;
+    const lab=t=>`<div style="writing-mode:vertical-rl;transform:rotate(180deg);text-align:center;font-size:.64rem;font-weight:900;letter-spacing:.1em;color:#5C6B76;display:flex;align-items:center;justify-content:center">${t}</div>`;
+    const top=t=>`<div style="text-align:center;font-size:.64rem;font-weight:900;letter-spacing:.08em;color:#5C6B76">${t}</div>`;
+    return `<div style="display:grid;grid-template-columns:22px 1fr 1fr;gap:6px;align-items:stretch;margin-bottom:8px"><div></div>${top("POSITIF")}${top("NÉGATIF")}${lab("INTERNE")}${cell("💪 Forces",b.F,"#2E7D5B","#E2F3EA")}${cell("🩹 Faiblesses",b.W,"#C03221","#FAE6E2")}${lab("EXTERNE")}${cell("🌅 Opportunités",b.O,"#1773B0","#E3F0F8")}${cell("⛈️ Menaces",b.T,"#B07900","#FFF4D6")}</div>`;}
+  case "stack":{
+    const side=x=>`<div style="flex:1;min-width:0"><div style="text-align:center;font-weight:900;font-size:.72rem;letter-spacing:.08em;color:#5C6B76;margin-bottom:4px">${x.h}</div><div style="display:flex;flex-direction:column;gap:3px;height:290px">${x.s.map(s=>`<div style="flex:${s.w};background:${s.c};color:#fff;border-radius:8px;padding:6px 7px;display:flex;flex-direction:column;justify-content:center;min-height:42px"><div style="font-weight:900;font-size:.72rem;line-height:1.2">${esc(s.h)}</div><div style="font-size:.64rem;line-height:1.3;opacity:.95;margin-top:2px">${esc(s.d)}</div></div>`).join("")}</div></div>`;
+    return `<div style="display:flex;gap:8px;margin-bottom:8px">${side(b.l)}${side(b.r)}</div>`;}
+  case "svg":return `<div style="background:#fff;border:2px solid ${bg};border-radius:14px;padding:6px;margin:8px 0">${b.s}</div>`;
+  case "chips":return `<div style="display:flex;flex-wrap:wrap;gap:6px;margin:6px 0">${b.items.map(i=>`<span style="background:${bg};color:${c};font-weight:800;font-size:.72rem;border-radius:999px;padding:4px 10px">${esc(i)}</span>`).join("")}</div>`;
+  case "note":{const n=IG_NOTE[b.k];return `<div style="background:${n[1]};border-left:5px solid ${n[0]};border-radius:12px;padding:9px 11px;margin:8px 0"><div style="font-weight:900;font-size:.76rem;color:${n[0]}">${n[2]} ${esc(b.h)}</div><div style="font-size:.76rem;line-height:1.5;color:#1C2434;margin-top:2px">${esc(b.p)}</div></div>`;}
+  }
+  return "";
+}
+function pageInfos(){
+  if(IGS.id){
+    const i=IGX.findIndex(x=>x.id===IGS.id),g=IGX[i];
+    if(g){
+      const prev=IGX[i-1],next=IGX[i+1];
+      const goBtns=(g.go||[]).map(x=>btn(x[0],x[1],{sm:true,out:true,bg:"#fff",tx:g.c,style:`border:2px solid ${g.c};margin:3px 0`})).join("");
+      return `<div class="page"><div class="hdr">
+        <button onclick="igHome()" style="font-weight:700;color:#5C6B76">← Infographies</button>
+        <div style="font-size:.78rem;font-weight:700">${i+1} / ${IGX.length}</div><div></div>
+      </div><div class="wrap" style="padding-top:14px">
+        ${g.bl.map(b=>igBlock(b,g)).join("")}
+        ${g.go&&g.go.length?card(`<div style="font-weight:900;font-size:.85rem;margin-bottom:6px">🏋️ Pour t'entraîner</div>${goBtns}`,{style:"margin-top:14px"}):""}
+        <div style="display:flex;gap:8px;margin-top:12px">
+          ${prev?btn("← Précédente","igOpen('"+prev.id+"')",{sm:true,out:true,bg:"#fff",tx:"#5C6B76"}):""}
+          ${next?btn("Suivante "+next.ic+" →","igOpen('"+next.id+"')",{sm:true,bg:g.c}):""}
+        </div>
+      </div>${bnav("plus")}</div>`;
+    }
+  }
+  const groups=[["P1","Période 1 · chapitres étudiés depuis la rentrée"],["1RE","Rappels de Première"]];
+  const seen=S.prog.igv||{};
+  const list=groups.map(([k,t])=>`<div style="font-size:.68rem;font-weight:900;letter-spacing:.07em;text-transform:uppercase;color:#1773B0;margin:16px 0 6px">${t}</div>`+IGX.filter(g=>g.g===k).map(g=>`<div class="card" style="margin-bottom:8px;padding:12px 14px;border-left:5px solid ${g.c};cursor:pointer" onclick="igOpen('${g.id}')"><div style="display:flex;align-items:center;gap:12px"><div style="font-size:1.7rem">${g.ic}</div><div style="flex:1"><div style="font-weight:900;font-size:.86rem;line-height:1.25">${esc(g.titre)}</div><div style="font-size:.68rem;color:#5C6B76;margin-top:2px">${esc(g.sous)}</div></div><div style="text-align:right"><div style="font-weight:900;color:${g.c}">›</div>${seen[g.id]?`<div style="font-size:.6rem;font-weight:800;color:#2E7D5B">✓ vue</div>`:""}</div></div></div>`).join("")).join("");
+  const nvu=IGX.filter(g=>seen[g.id]).length;
+  return `<div class="page"><div class="hdr">
+    <button onclick="nav('accueil')" style="font-weight:700;color:#5C6B76">← Accueil</button>
+    <div class="hdr-logo">🖼️ Infographies</div><div></div>
+  </div><div class="wrap" style="padding-top:14px">
+    ${card(`<div style="font-weight:900;font-size:1rem">Réviser en images</div>
+      <div style="font-size:.78rem;line-height:1.5;margin-top:6px">Une infographie par chapitre : schémas, formules, exemples et pièges à éviter. Lis-la avant de faire les QCM, puis reviens-y quand tu hésites. La première te donne la carte de toute la période 1.</div>
+      <div style="font-size:.72rem;color:#5C6B76;margin-top:6px">${nvu}/${IGX.length} infographies consultées</div>`,{style:"border-top:4px solid #1773B0"})}
+    ${list}
+  </div>${bnav("plus")}</div>`;
+}
+/* liens du plan de révision vers les infographies */
+[["r1","carte","Infographie : la période 1 en un coup d'œil"],["r1","mkt","Infographie : besoin, marché et démarche marketing"],["r2","modele","Infographie : modèle économique et création de valeur"],["r3","calculs","Infographie : marges, prix et coût de revient"],["r4","rh","Infographie : GEPP, compétences et flexibilité"],["r5","fin","Infographie : FRNG, BFR, trésorerie nette et financement"],["r6","prod","Infographie : organiser la production"],["r6","qualite","Infographie : qualité, flux et logistique"],["r7","couts","Infographie : coût complet, MSCS et développement durable"],["r8","num","Infographie : PGI, workflow, cloud et IA"],["r9","coord","Infographie : coordonner le travail, flexibilité, réactivité, agilité"],["r11","diag","Infographie de Première : PESTEL, SWOT et choix stratégiques"],["r11","perf","Infographie de Première : la performance globale"]].forEach(([r,id,t])=>{const R=PL_RUB.find(x=>x.id===r);if(R)R.items.push({t:t,cov:2,go:[["🖼️ Voir l'infographie","igOpen('"+id+"')"]]});});
+
 /* ===== RENDER ===== */
 function render(){
   let html="";
@@ -2752,6 +3919,8 @@ function render(){
     else if(S.view==="meth")html=pageMeth();
     else if(S.view==="memo")html=pageMemo();
     else if(S.view==="plan")html=pagePlan();
+    else if(S.view==="ecrit")html=pageEcrit();
+    else if(S.view==="infos")html=pageInfos();
     else if(S.view==="notions")html=pageNotions();
     else if(S.view==="atelier")html=pageAtelier();
     else if(S.view==="diplome")html=pageDiplome();
@@ -2888,7 +4057,7 @@ function resultsBlock(){
     <div style="overflow-x:auto;background:#fff;border-radius:12px;border:1.5px solid #DCE5E8"><table style="width:100%;border-collapse:collapse;font-size:.75rem;min-width:420px">
       <thead><tr style="font-size:.62rem;text-transform:uppercase;letter-spacing:.05em;color:#5C6B76"><th style="padding:6px 5px;text-align:left">Élève</th><th>Global</th><th>QCM</th><th>Calculs</th><th>Infog.</th><th>Flash</th><th>Activité</th></tr></thead>
       <tbody>${trs}</tbody></table></div>
-    <div style="font-size:.66rem;color:#5C6B76;margin-top:4px">Touche une ligne pour voir le détail par sous-thème et par atelier. Les infographies n'ont pas de note : on compte celles que l'élève a travaillées.</div>
+    <div style="font-size:.66rem;color:#5C6B76;margin-top:4px">Touche une ligne pour voir le détail par sous-thème et par atelier. Les plans de réponse n'ont pas de note : on compte celles que l'élève a travaillées.</div>
     <button class="btn btn-sm" style="background:#DCE5E8;color:#1C2434;margin-top:8px" onclick="copyResults()">📋 Copier le tableau (se colle dans Excel / Sheets)</button>`;
 }
 function copyResults(){
