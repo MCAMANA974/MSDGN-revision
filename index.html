@@ -1271,8 +1271,9 @@ function mastery(prog){
   const atAvg=Math.round(ats.reduce((a,b)=>a+b,0)/EC_AT.length),txAvg=Math.round(txs.reduce((a,b)=>a+b,0)/EC_TX.length);
   const eAvg=Math.round((atAvg+txAvg)/2);
   const pDone=INFOG.filter(g=>prog.infogDone&&prog.infogDone[g.id]).length,pAvg=Math.round(pDone/INFOG.length*100);
-  /* pondération : QCM 35 % · calculs 25 % · écrire juste 25 % · plan de réponse 15 % */
-  return{mastery:Math.round(qAvg*0.35+cAvg*0.25+eAvg*0.25+pAvg*0.15),qAvg,cAvg,eAvg,atAvg,txAvg,pAvg,pDone,pTotal:INFOG.length,
+  const rDone=AT_CASES.filter(c=>prog.atelier&&prog.atelier[c.id]&&prog.atelier[c.id].modelSeen).length,rAvg=Math.round(rDone/AT_CASES.length*100);
+  /* pondération : QCM 30 % · calculs 20 % · écrire juste 20 % · plan de réponse 10 % · rédaction 20 % */
+  return{mastery:Math.round(qAvg*0.30+cAvg*0.20+eAvg*0.20+pAvg*0.10+rAvg*0.20),qAvg,cAvg,eAvg,atAvg,txAvg,pAvg,pDone,pTotal:INFOG.length,rAvg,rDone,rTotal:AT_CASES.length,
     qDone:qs.filter(x=>x>0).length,cDone:cs.filter(x=>x>0).length,atDone:ats.filter(x=>x>0).length,txDone:txs.filter(x=>x>0).length};
 }
 
@@ -1601,12 +1602,14 @@ function pageAccueil(){
     ${plAccueilCard()}
     <div class="card" style="border-left:4px solid #1773B0;cursor:pointer;display:flex;align-items:center;gap:12px" onclick="nav('notions')"><div style="font-size:1.6rem">📋</div><div style="flex:1"><div style="font-weight:900;font-size:.9rem">Notions à réviser</div><div style="font-size:.72rem;color:#5C6B76">${ntCounts().ok}/${ntCounts().total} acquises · Première + Terminale</div></div><div style="font-weight:900;color:#1773B0">→</div></div>
     <div class="card" style="border-left:4px solid #2E7D5B;cursor:pointer;display:flex;align-items:center;gap:12px" onclick="ecHome();nav('ecrit')"><div style="font-size:1.6rem">✍️</div><div style="flex:1"><div style="font-weight:900;font-size:.9rem">Écrire juste</div><div style="font-size:.72rem;color:#5C6B76">${ecDoneTx()}/${EC_TX.length} textes à trous · ${ecDoneAt()}/${EC_AT.length} ateliers · 2 points de maîtrise de la langue</div></div><div style="font-weight:900;color:#2E7D5B">→</div></div>
+    <div class="card" style="border-left:4px solid #FF9F1C;cursor:pointer;display:flex;align-items:center;gap:12px" onclick="atHome()"><div style="font-size:1.6rem">📝</div><div style="flex:1"><div style="font-weight:900;font-size:.9rem">Rédiger en 15 lignes</div><div style="font-size:.72rem;color:#5C6B76">${m.rDone}/${m.rTotal} réponses rédigées · cadrer, construire, écrire, comparer avec le modèle</div></div><div style="font-weight:900;color:#FF9F1C">→</div></div>
     ${card(`<div style="display:flex;align-items:center;gap:14px">
       ${spiralSVG(m.mastery,110)}
       <div style="flex:1">
         <div style="font-size:.65rem;font-weight:900;text-transform:uppercase;letter-spacing:.08em;color:#5C6B76">Maîtrise globale</div>
         <div style="font-size:.82rem;margin-top:4px">QCM : <b>${m.qAvg} %</b> <span style="color:#5C6B76">(${m.qDone}/8)</span></div>
         <div style="font-size:.82rem">Calculs : <b>${m.cAvg} %</b> <span style="color:#5C6B76">(${m.cDone}/${CALCS.length})</span></div>
+        <div style="font-size:.82rem">Rédaction (15 lignes) : <b>${m.rAvg} %</b> <span style="color:#5C6B76">(${m.rDone}/${m.rTotal})</span></div>
         <div style="font-size:.82rem">Plan de réponse : <b>${m.pAvg} %</b> <span style="color:#5C6B76">(${m.pDone}/${m.pTotal})</span></div>
         <div style="font-size:.82rem">Écrire juste : <b>${m.eAvg} %</b> <span style="color:#5C6B76">(ateliers ${m.atAvg} % · textes ${m.txAvg} %)</span></div>
         <div style="font-size:.72rem;font-weight:700;margin-top:4px;color:${m.mastery>=90?C.gold:C.mute}">
@@ -1622,7 +1625,7 @@ function pageAccueil(){
       <div class="tile" style="border-color:#C03221" onclick="nav('infog')"><div class="ic">🧭</div><div class="nm">Plan de réponse</div><div class="ds">Structurer ma réponse</div></div>
       <div class="tile" style="border-color:#2B5C8F" onclick="IGS.id=null;nav('infos')"><div class="ic">🖼️</div><div class="nm">Infographies</div><div class="ds">Réviser en images</div></div>
       ${CFG.API?`<div class="tile" style="border-color:#2E7D5B" onclick="nav('class')"><div class="ic">📊</div><div class="nm">Classement</div><div class="ds">Se situer par rapport aux autres</div></div>`:""}
-      <div class="tile" style="border-color:#5C6B76" onclick="nav('meth')"><div class="ic">🎓</div><div class="nm">Méthode</div><div class="ds">🛠️ Atelier montrer / démontrer</div></div>
+      <div class="tile" style="border-color:#5C6B76" onclick="nav('meth')"><div class="ic">🎓</div><div class="nm">Méthode</div><div class="ds">Méthode de l'épreuve · 🛠️ atelier</div></div>
     </div>
     ${MENTION}
   </div>
@@ -1976,7 +1979,7 @@ function pageClassement(){
 function pageMeth(){
   const brows=Object.entries(BLOOM).map(([k,b])=>`<tr><td style="padding:6px;border-bottom:1px solid #DCE5E8"><span style="display:inline-block;padding:2px 8px;border-radius:6px;background:${b.bg};color:${b.tx};font-size:.72rem;font-weight:700">${b.label}</span></td><td style="padding:6px;border-bottom:1px solid #DCE5E8;font-size:.78rem;color:#5C6B76">${b.v}</td></tr>`).join("");
   const vrows=VERBES.map(([v,a,p],i)=>{const hl=v.startsWith("Montrer");return `<div style="padding:8px 0;border-bottom:1px solid #DCE5E8;${hl?"background:#FFF8E6;margin:0 -8px;padding:8px;border-radius:8px;":""}"><div style="font-weight:900;font-size:.82rem;${hl?"color:#B07900":""}">${esc(v)}${hl?" ⭐":""}</div><div style="font-size:.76rem;line-height:1.45;margin-top:2px">${esc(a)}</div><div style="font-size:.7rem;color:#C03221;margin-top:2px">⚠ ${esc(p)}</div>${hl?`<button onclick="atHome()" style="margin-top:8px;background:#FF9F1C;color:#14110F;font-weight:900;font-size:.78rem;padding:8px 12px;border-radius:10px">👉 S'entraîner dans l'atelier</button>`:""}</div>`;}).join("");
-  const done=AT_CASES.filter(c=>atWords(atProg(c.id).txt||"")>=60).length;
+  const done=AT_CASES.filter(c=>atProg(c.id).modelSeen).length;
   return `<div class="page"><div class="hdr">
     <button onclick="nav('accueil')" style="font-weight:700;color:#5C6B76">← Accueil</button>
     <div class="hdr-logo">🎓 Méthode</div><div></div>
@@ -2059,7 +2062,7 @@ function pageDiplome(){
   </div><div class="wrap" style="padding-top:40px;text-align:center">
     <div style="font-size:3rem">🔒</div>
     <div style="font-weight:900;font-size:1.1rem;margin:10px 0">Diplôme verrouillé</div>
-    <div style="font-size:.85rem;color:#5C6B76">Atteins 90 % de maîtrise globale pour débloquer ton diplôme.<br><span style="font-size:.74rem">La maîtrise globale réunit les QCM (35 %), les calculs (25 %), « Écrire juste » (25 %) et les plans de réponse (15 %).</span><br>Il te reste <b>${90-m.mastery} points</b>.</div>
+    <div style="font-size:.85rem;color:#5C6B76">Atteins 90 % de maîtrise globale pour débloquer ton diplôme.<br><span style="font-size:.74rem">La maîtrise globale réunit les QCM (30 %), les calculs (20 %), « Écrire juste » (20 %), la rédaction en 15 lignes (20 %) et les plans de réponse (10 %).</span><br>Il te reste <b>${90-m.mastery} points</b>.</div>
     ${spiralSVG(m.mastery,100)}
   </div>${bnav("plus")}</div>`;
   return `<div class="page"><div class="hdr">
@@ -2074,7 +2077,7 @@ function pageDiplome(){
       <div style="font-size:1.4rem;font-weight:900;color:#1C2434;margin:4px 0">${esc(p.pseudo)}</div>
       ${p.classe?`<div style="font-size:.82rem;color:#5C6B76">${esc(p.classe)}</div>`:""}
       <div style="font-size:2rem;font-weight:900;color:${C.gold};margin:10px 0">${m.mastery} %</div>
-      <div style="font-size:.75rem;color:#5C6B76">QCM : ${m.qAvg} % · Calculs : ${m.cAvg} % · Plan de réponse : ${m.pAvg} % · Écrire juste : ${m.eAvg} %</div>
+      <div style="font-size:.75rem;color:#5C6B76">QCM : ${m.qAvg} % · Calculs : ${m.cAvg} % · Plan de réponse : ${m.pAvg} % · Écrire juste : ${m.eAvg} % · Rédaction : ${m.rAvg} %</div>
       <div style="font-size:.72rem;color:#5C6B76;margin-top:4px">${new Date().toLocaleDateString("fr-FR")}</div>
       <div style="font-size:.65rem;font-weight:700;color:${C.gold};margin-top:10px;letter-spacing:.08em">✦ Académie de La Réunion · Terminale STMG ✦</div>
     </div>
@@ -2541,7 +2544,7 @@ function pageAtelier(){
   </div>${bnav("plus")}</div>`;
 }
 function pageAtelierHome(){
-  const done=AT_CASES.filter(c=>atWords(atProg(c.id).txt||"")>=60).length;
+  const done=AT_CASES.filter(c=>atProg(c.id).modelSeen).length;
   const list=AT_CASES.map((c,i)=>{
     const p=atProg(c.id),w=atWords(p.txt||"");
     return `<div class="card" style="cursor:pointer;margin-bottom:8px;display:flex;gap:10px;align-items:center" onclick="atStart(${i})">
